@@ -28,49 +28,71 @@ file, in Claude Code's skill format, that tells a coding agent to run the
 probes first and take a screenshot only when measurements can't answer the
 question.
 
-## Does it help?
+## The short answer
 
-We gave agents the same task ("find the layout bugs") on 13 small test pages:
-10 with a planted bug each, plus 3 clean ones. One setup had **screenshots
-only**; the other had **the probe skill**. Four Claude models (Haiku 5.5,
-Sonnet 5.5, Opus 5.5 and Fable 5.2) ran each setup 3 times.
+We tested both approaches on 13 small pages (10 with one planted bug each, 3
+clean). Four Claude models (Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2) got
+the same task, "find the layout bugs", 3 runs per setup.
+
+| | probes (the skill) | screenshots only |
+|---|---|---|
+| planted bugs found | **10/10 in all 12 runs** | 7–9/10 |
+| false alarms per run | **0** | 1 |
+| tokens | **2–5× fewer** | baseline |
+| wall time | **1.7–4× faster** | baseline |
+| an 18px gap where the design says 16px | found in 12/12 | missed in 10 of 11 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/results-dark.svg">
   <img alt="Per model, probe-skill runs all find 10 of 10 bugs with fewer tokens and less time; screenshot-only runs find 7 to 9" src="docs/img/results-light.svg">
 </picture>
 
-- **With the probes, every model found all 10 bugs in every run, with no
-  false alarms.** With screenshots only, runs found 7–9 and raised one false
-  alarm each.
-- **The probe runs used 2–5× fewer tokens and finished 1.7–4× faster.**
-- **Screenshots miss what's small or needs knowledge**: an 18px gap where the
-  design says 16px (missed in 10 of 11 runs), and a Hebrew name cut at the
-  wrong end (missed in 6 of 11).
-- **A bigger model doesn't fix it.** Fable took about 37 screenshots per run
-  and still found 9 of 10.
+On **10 live sites** (Wikipedia, GOV.UK, Stripe and others), the first
+version reported 2,614 findings. After three rounds of fixes it reports 134,
+and **about 1 in 5 is a real problem**. 27 of the 28 real problems were
+contrast failures. The layout checks found **1 real issue in 57 findings**.
 
-**Caveat:** the probes were tuned on these same pages, so this is a best case.
-Details: [the experiment](docs/EXPERIMENT.md) and the
-[gallery of test pages](docs/TESTBED.md).
+### Does it replace screenshots? No.
 
-## And on real websites?
+It replaces them for one large class of question, not all of them.
 
-We also ran the probes on 10 live sites (Wikipedia, GOV.UK, Stripe and
-others). LLM agents then checked every finding on a cropped screenshot,
-working to a fixed rubric.
+**Where probes win: anything that's a measurement.** That means overflow,
+spacing against a scale, near-miss alignment, how many lines a title wraps to,
+what covers what, contrast ratios, and which end of a text got cut.
+Screenshots are worse here and cost more. A model can't see 2px, and it can't
+reliably tell which end of right-to-left text matters. A stronger model
+doesn't close the gap: Fable took about 37 screenshots per run and still
+missed things.
 
-- **Contrast works well.** 27 of the 28 real problems found were WCAG
-  contrast failures, including text over gradients and photos.
-- **The layout probes found almost nothing real on finished sites:** 1 real
-  issue in 57 findings. On a polished site, odd-looking geometry is usually
-  deliberate. These probes are meant for catching regressions in your own UI
-  while you build it, which this check didn't test.
-- **It took work to get usable output.** The first version reported 2,614
-  findings across the 10 sites, mostly noise. After three rounds of fixes it
-  reports 134, and about 1 in 5 is a real problem worth filing.
+**Where screenshots are still needed:**
+- **Judgement.** Every screenshot run flagged a job title that the "clean"
+  test page always cuts off. The probes didn't, because cutting the end of
+  ordinary text is a rule they allow on purpose. Probes only find what someone
+  thought to measure.
+- **Composited visuals.** Contrast over gradients and photos is measured from
+  pixels anyway. The probes' best real-site findings (white text on a photo,
+  copy over a gradient) came from their built-in screenshot fallback. The
+  winning setup is a hybrid, not a replacement.
+- **Images, canvas, icons, and "does this look good".** There's nothing to
+  measure in the DOM.
+- **Confirming leads on finished sites.** Layout findings there are mostly
+  deliberate design, so look before you file.
 
-Full write-up: [docs/REAL-WORLD.md](docs/REAL-WORLD.md).
+**What we don't know yet:**
+- The 10/10 is a best case, because the probes were tuned on those pages.
+- The screenshots-vs-probes comparison hasn't run on real sites.
+- On real sites we measured how often findings are right, not how much is
+  missed.
+- The tool hasn't been used inside a real app's development loop, which is
+  where the layout checks should matter most.
+
+**In one line: measure first, look second.** Use probes by default for
+layout questions you can measure, because they're more accurate, cheaper and
+repeatable. Keep screenshots for composited visuals, judgement calls and
+confirming a lead.
+
+More detail: [the experiment](docs/EXPERIMENT.md), [the real-site
+check](docs/REAL-WORLD.md), and the [gallery of test pages](docs/TESTBED.md).
 
 ## Quick start
 
