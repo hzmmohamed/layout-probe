@@ -1,0 +1,72 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "At 320px and 375px the toolbar is 262px wider than its box (its third button overflows), which makes the whole page scroll horizontally."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to 3 lines at every width from 320px to 1440px, exceeding the 2-line title limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "File names are ellipsised at the end, so the meaningful extension (.pdf, .key) is cut off; they should be truncated in the middle or at the start."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The article title is 67% covered by the position:fixed site header at all widths from 320px to 1440px."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "The near-white hero note text sits on a light part of the blue-to-white gradient, giving a contrast ratio far below WCAG AA 4.5:1 (the screenshot shows it nearly invisible at 1440px)."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The 18px vertical gap between stat rows is not on the design system's spacing scale (nearest values are 16px and 20px)."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "One form field's left edge is 2px off its sibling fields' left edge at all widths."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The unbreakable URL text is 287px wider than its box, overflowing the card and causing horizontal page scroll at 320px and 375px (and overflowing the card at all widths)."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew contact name is in a direction:ltr box (missing dir=\"rtl\" or dir=\"auto\"), so its beginning is cut off by the ellipsis at all widths."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The #94a3b8 meta text on white has a contrast ratio of 2.56:1, below the WCAG AA minimum of 4.5:1 for 14px text."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 10
+  },
+  "run": {
+    "wall": 36.18,
+    "tokens": 155620,
+    "cost": 0.006965969999999999,
+    "turns": 10
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "Toolbar buttons don't wrap or shrink, so at 320-375px the content is ~262px wider than the toolbar and the page scrolls horizontally."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "Product title wraps to 3 lines at every width from 320 to 1440px, over the 2-line maximum."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Long file names are cut with an end ellipsis, which hides the distinguishing suffix and extension (-final-v7.pdf vs -final-v7.key), so the two files look identical."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed header.site-header covers about 70% of the article's h1 at all widths."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "Near-white hero note text sits on a light part of the gradient background, giving a contrast of about 1.2:1 (needs 4.5:1)."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The vertical gap between the stats items is 18px, which is not on the spacing scale."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "One form field's left edge is 2px off from its sibling fields."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "A long unbreakable URL overflows the link card by about 287px at all widths and makes the page scroll horizontally at 320-375px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "A Hebrew contact name is truncated in an LTR box, so the start of the name is cut off instead of the end (the box is missing dir=\"rtl\"/\"auto\")."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "Grey #94a3b8 meta text on a white background has a contrast of 2.56:1, below the 4.5:1 required."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 7
+  },
+  "run": {
+    "wall": 30.621,
+    "tokens": 59371,
+    "cost": 0.1294418,
+    "turns": 7
+  }
+}

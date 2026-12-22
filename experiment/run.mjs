@@ -87,7 +87,7 @@ function runOne({ setup, model, budget, runDir }) {
 function gradeRun(runDir, meta) {
   const fp = join(runDir, 'sandbox/findings.json');
   let findings = [];
-  try { findings = JSON.parse(readFileSync(fp, 'utf8')); } catch (e) { meta.findingsError = String(e.message); }
+  try { findings = JSON.parse(readFileSync(fp, 'utf8')); } catch (e) { meta.findingsError = e.code === 'ENOENT' ? 'findings.json not written' : 'findings.json invalid: ' + e.message.split('\n')[0]; }
   const g = grade(findings);
   if (!meta.wall && existsSync(join(runDir, 'timing.json'))) {
     const t = JSON.parse(readFileSync(join(runDir, 'timing.json'), 'utf8'));

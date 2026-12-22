@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "div.doc > div.toolbar (culprit: button:nth-of-type(3))", "description": "Toolbar buttons do not wrap or shrink, so the toolbar content is 262px wider than its box and the page scrolls horizontally at 320-375px."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "div.grid > article.card > h3.product-title", "description": "Product title \"Ergonomic Mesh Office Chair with Adjustable Lumbar Support\" wraps to 3 lines (max 2) at every width from 320 to 1440px."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "section.files > div.file > span.file-name", "description": "Long file names are end-ellipsized, hiding the distinguishing tail (\"...entation-final-v7.pdf\" vs \".key\") so two files show identically as \"2026-Q3-board-pres…\" at all widths."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "body > main > h1", "description": "The fixed header.site-header covers about 67% of the article h1 at all widths (no top offset for the fixed header)."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "section.hero > p.hero-note", "description": "Near-white hero note text (#f8fafc) sits on a light part of the gradient with a contrast ratio of about 1.18, far below the 4.5 AA minimum, at all widths."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "section.panel > div.stats", "description": "Vertical gap between stat rows is 18px, which is not on the spacing scale (16 or 20 expected), at all widths."},
+  {"file": "c07-form.html", "category": "alignment", "element": "form > div.field (one field, node 14)", "description": "One form field's left edge is 2px off from its sibling fields at all widths."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "div.link-card > p.link-url", "description": "The unbreakable URL text overflows its card by 287px at all widths and causes horizontal page scroll at 320-375px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "ul.contacts > li.rtl-contact > span.contact-name", "description": "The Hebrew (RTL) contact name is ellipsized in a direction:ltr box, so the beginning of the name is cut off instead of the end (missing dir=\"rtl\"/\"auto\"), at all widths."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "div.notice > p.notice-meta", "description": "14px meta text in #94a3b8 on white has a contrast ratio of 2.56, below the 4.5 AA minimum, at all widths."}
+]

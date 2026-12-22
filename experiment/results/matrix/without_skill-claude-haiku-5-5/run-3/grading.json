@@ -1,0 +1,79 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The button row does not wrap at 320px and runs to about 566px, so the page scrolls horizontally past the 320px viewport."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to three lines at both 320px and 1440px, exceeding the two-line limit for titles."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Both board-presentation file names are truncated to the same '2026-Q3-board-pres...' prefix, so the two entries cannot be told apart."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The sticky header covers the article title: at 320px the heading is cut off under the header, and at 1440px it is hidden entirely."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White subtitle text sits on the light end of the blue gradient, so it is nearly invisible and fails WCAG AA contrast."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input are indented about 2px relative to the Full name and Password fields at all widths."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long unbroken URL does not wrap, so it runs past the card's right edge and widens the page to about 587px at 320px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The light grey meta text on white has low contrast and fails WCAG AA."
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 2,
+    "total": 10,
+    "pass_rate": 0.8
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile role line 'Staff engineer, payments infrastructure'",
+      "description": "The role line is cut off with an ellipsis at every width, even though the bio paragraph below wraps normally in the same card."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 72
+  },
+  "run": {
+    "wall": 81.217,
+    "tokens": 387577,
+    "cost": 0.02279433,
+    "turns": 72
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "body > div.doc > div.toolbar > button:nth-of-type(3)", "description": "The third toolbar button is 262px wider than the toolbar at 320 and 375px, which pushes the whole page into horizontal scrolling."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "div.grid > article.card > h3.product-title", "description": "The product title wraps to 3 lines at every viewport width, exceeding the 2-line maximum for titles."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "section.files > div.file > span.file-name", "description": "Long file names are ellipsized at the end, hiding the meaningful extension (.pdf / .key) at all widths; should truncate in the middle or at the start."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "body > main > h1", "description": "The article title is about 70% covered by the position:fixed site header at all widths."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "body > section.hero > p.hero-note", "description": "The light hero note text sits over a gradient that turns near-white on the right, so it is nearly invisible there (contrast about 1.2:1)."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "body > section.panel > div.stats", "description": "The vertical gap between stat rows is 18px, which is not on the design system's spacing scale."},
+  {"file": "c07-form.html", "category": "alignment", "element": "body > form > div.field", "description": "One form field's left edge is 2px off the left edge of its sibling fields."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "body > div.link-card > p.link-url", "description": "The unbreakable URL text is 287px wider than its box and overflows the link card at all widths, causing horizontal page scroll at 320 and 375px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "ul.contacts > li.rtl-contact > span.contact-name", "description": "The Hebrew contact name is in an LTR box (missing dir=\"rtl\"/\"auto\"), so the beginning of the text is cut off at all widths."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "body > div.notice > p.notice-meta", "description": "The grey #94a3b8 meta text on white has a contrast ratio of 2.56:1, below the WCAG AA minimum of 4.5:1 for 14px text."}
+]

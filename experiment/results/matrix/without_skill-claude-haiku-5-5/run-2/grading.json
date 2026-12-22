@@ -1,0 +1,79 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "At 320px the five buttons do not wrap; the row runs to about 566px and the page scrolls horizontally."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title 'Ergonomic Mesh Office Chair with Adjustable Lumbar Support' wraps to three lines at every width, past the two-line limit in the design system."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The sticky 'The Ledger' header covers the article headline; at 320px 'bike lanes' is clipped under the bar and at 1440px the headline is not visible at all."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White text sits on the pale right end of the blue gradient, so it has very low contrast at both widths."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input are offset about 2px to the right of the Full name and Password fields' left edge."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long unbroken URL runs past the card's right border at both widths, and at 320px it also causes horizontal page scroll."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The light grey byline text has roughly 2.5:1 contrast on white, below the WCAG AA minimum of 4.5:1."
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "failed": 3,
+    "total": 10,
+    "pass_rate": 0.7
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile role line ('Staff engineer, payments infrastructure')",
+      "description": "The role line is cut off with an ellipsis at both widths even though the card has room to wrap, as the bio paragraph below it does."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 57
+  },
+  "run": {
+    "wall": 62.791,
+    "tokens": 373933,
+    "cost": 0.01922897,
+    "turns": 57
+  }
+}

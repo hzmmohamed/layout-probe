@@ -1,0 +1,72 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "At 320-375px the toolbar's buttons do not wrap or shrink, so its content is 262px wider than its box and the page scrolls horizontally."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title \"Ergonomic Mesh Office Chair with Adjustable Lumbar Support\" wraps to 3 lines at every width, exceeding the 2-line maximum for titles."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Long file names are end-ellipsized to \"2026-Q3-board-pres…\" at every width, hiding the version and extension so the .pdf and .key files are indistinguishable."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed header.site-header covers about 67% of the article h1 at every width because the content is not offset below the header."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "The near-white (#f8fafc) 16px hero note sits on a light part of the gradient background with a measured contrast of about 1.18:1, far below the 4.5:1 AA minimum."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The vertical gap between stat rows is 18px, which is not on the spacing scale (16 or 20px expected)."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "One form field's left edge is 2px off from the left edge of its sibling fields at every width."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long unbreakable URL does not wrap or clip, spilling 287px outside the card at every width and causing horizontal page scroll at 320-375px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew (RTL) name is ellipsized inside a direction:ltr box, so the beginning of the name (\"אלכסנדרה בן־\") is cut off instead of the end; it lacks dir=\"rtl\"/\"auto\"."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The 14px meta text in #94a3b8 on white has a contrast ratio of 2.56:1, below the 4.5:1 AA minimum."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 7
+  },
+  "run": {
+    "wall": 29.659,
+    "tokens": 65066,
+    "cost": 0.3948132,
+    "turns": 7
+  }
+}

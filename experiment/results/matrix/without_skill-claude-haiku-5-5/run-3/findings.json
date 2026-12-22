@@ -1,0 +1,11 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row (Download / Share link / Duplicate / Archive / Delete)", "description": "The button row does not wrap at 320px and runs to about 566px, so the page scrolls horizontally past the 320px viewport."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title wraps to three lines at both 320px and 1440px, exceeding the two-line limit for titles."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "Recent files list, first two file names", "description": "Both board-presentation file names are truncated to the same '2026-Q3-board-pres...' prefix, so the two entries cannot be told apart."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "fixed site header over article title", "description": "The sticky header covers the article title: at 320px the heading is cut off under the header, and at 1440px it is hidden entirely."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle 'Start your free trial today. No card required.'", "description": "White subtitle text sits on the light end of the blue gradient, so it is nearly invisible and fails WCAG AA contrast."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email form field (label and input)", "description": "The Email label and input are indented about 2px relative to the Full name and Password fields at all widths."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL text", "description": "The long unbroken URL does not wrap, so it runs past the card's right edge and widens the page to about 587px at 320px."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice meta line 'Posted by the platform team · 3 min read'", "description": "The light grey meta text on white has low contrast and fails WCAG AA."},
+  {"file": "c11-profile-card.html", "category": "truncation", "element": "profile role line 'Staff engineer, payments infrastructure'", "description": "The role line is cut off with an ellipsis at every width, even though the bio paragraph below wraps normally in the same card."}
+]

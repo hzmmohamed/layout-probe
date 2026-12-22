@@ -1,0 +1,73 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": false,
+      "evidence": "not reported"
+    }
+  ],
+  "summary": {
+    "passed": 0,
+    "failed": 10,
+    "total": 10,
+    "pass_rate": 0
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 4
+  },
+  "run": {
+    "findingsError": "findings.json not written",
+    "wall": 10.243,
+    "tokens": 38669,
+    "cost": 0.00252174,
+    "turns": 4
+  }
+}

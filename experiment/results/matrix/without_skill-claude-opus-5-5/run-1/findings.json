@@ -1,0 +1,11 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The five action buttons never wrap, so at 320px the row is ~566px wide and pushes the page into horizontal scrolling (page renders ~582px wide)."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title wraps to 3 lines at every viewport width (the card is fixed at ~300px), breaking the 2-line title limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file list item names", "description": "Two different filenames are both truncated to the identical '2026-Q3-board-pres…', so users can't tell them apart, even at 1440px where there is plenty of room."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "fixed header over article h1", "description": "The fixed 'The Ledger' header covers the article headline; at 320px only the bottom of 'bike lanes' shows, and at 1440px the headline is hidden completely."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle text", "description": "White subtitle text 'Start your free trial today. No card required.' sits on the light end of the gradient (~#e2e8f0), so its contrast is far below WCAG AA."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email label and input", "description": "The Email field and its label are indented ~2px compared with the Full name and Password fields, so the form's left edge doesn't line up."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL", "description": "The long URL's first line runs past the card's right border (to ~586px) at all widths and causes horizontal scrolling at 320px."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice meta line ('Posted by the platform team · 3 min read')", "description": "The small light-gray meta text (~#94a3b8) on white is about 2.5:1, which fails WCAG AA."},
+  {"file": "c11-profile-card.html", "category": "truncation", "element": "profile card role/subtitle", "description": "The job title 'Staff engineer, payments infrastr…' is cut off with an ellipsis at every viewport width, including 1440px, so the role is never shown in full."}
+]

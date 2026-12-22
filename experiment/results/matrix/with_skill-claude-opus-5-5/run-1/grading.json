@@ -1,0 +1,72 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "Toolbar buttons don't wrap or shrink, so at 320-375px the content is ~262px wider than the toolbar and the page scrolls horizontally."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "Product title 'Ergonomic Mesh Office Chair with Adjustable Lumbar Support' wraps to 3 lines at every width, exceeding the 2-line title limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Long file names are ellipsized at the end, hiding the distinguishing '-final-v7.pdf' / '-final-v7.key' suffix so the two files look identical."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed site header covers about 67% of the article's h1 at all widths."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "Light #f8fafc note text over the light part of the hero gradient has a contrast of about 1.18:1, well below 4.5:1."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "Vertical gap between stat items is 18px, which is not on the spacing scale (should be 16 or 20)."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "One form field's left edge is 2px off from its sibling fields."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long unbreakable URL runs ~287px past the card, causing horizontal page scroll at 320-375px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew contact name is in an LTR box, so the ellipsis cuts off the beginning of the name instead of the end."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "Meta text #94a3b8 on white has a contrast of 2.56:1, below the 4.5:1 AA requirement."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 7
+  },
+  "run": {
+    "wall": 32.1,
+    "tokens": 59307,
+    "cost": 0.1875192,
+    "turns": 7
+  }
+}

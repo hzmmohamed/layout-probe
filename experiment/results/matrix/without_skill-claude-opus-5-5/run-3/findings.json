@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The five action buttons do not wrap, so at 320px the row is about 566px wide and the page scrolls sideways."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title wraps to 3 lines at every width, which breaks the 2-line title limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file list item names", "description": "Two different long filenames are both cut to the same '2026-Q3-board-pres…', so you can't tell them apart, even at 1440px where there is plenty of room."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "article headline under fixed header", "description": "The fixed 'The Ledger' header covers the article headline: only the bottom of its last line ('bike lanes') shows at 320px, and it is hidden completely at 1440px."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle text", "description": "The white subtitle 'Start your free trial today. No card required.' sits on the pale end of the gradient, so its contrast is far below WCAG AA."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email field (label + input)", "description": "The Email label and input start about 2px to the right of the other fields, so the form's left edge is uneven."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL", "description": "The long URL's first line runs past the card's right border (and past the viewport at 320px) instead of breaking inside the card."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "contact name (Hebrew/RTL entry)", "description": "The right-to-left Hebrew name is cut off at the wrong end, with the ellipsis on the right, so the start of the name is hidden."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice meta line ('Posted by the platform team · 3 min read')", "description": "The light gray meta text on white is about 2.5:1, below the WCAG AA 4.5:1 minimum."},
+  {"file": "c11-profile-card.html", "category": "truncation", "element": "profile role/subtitle line", "description": "The job title 'Staff engineer, payments infra…' is cut off at every viewport width, including 1440px, so the role is never fully shown."}
+]

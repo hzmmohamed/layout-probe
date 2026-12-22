@@ -1,0 +1,62 @@
+[
+  {
+    "file": "c01-toolbar.html",
+    "category": "overflow",
+    "element": "toolbar button row (Download / Share link / Duplicate / Archive / Delete)",
+    "description": "The button row does not wrap or shrink, so at 320px it extends to about 566px and forces horizontal page scroll, with Duplicate, Archive and Delete off-screen."
+  },
+  {
+    "file": "c02-product-card.html",
+    "category": "wrapping",
+    "element": "product card title (\"Ergonomic Mesh Office Chair with Adjustable Lumbar Support\")",
+    "description": "The title wraps to 3 lines at every viewport width because the card stays about 300px wide, exceeding the 2-line title limit."
+  },
+  {
+    "file": "c03-file-list.html",
+    "category": "truncation",
+    "element": "file name labels in the \"Recent files\" list (rows 1 and 2)",
+    "description": "Two different file names are both ellipsized to the identical \"2026-Q3-board-pres…\", so they cannot be told apart at any width, even with ample free space on wide viewports."
+  },
+  {
+    "file": "c04-article.html",
+    "category": "occlusion",
+    "element": "article headline under the \"The Ledger\" header bar",
+    "description": "The fixed header bar covers the article headline: at 320px only the bottom sliver of its last line (\"bike lanes\") shows, and at 768px and 1440px it is hidden entirely."
+  },
+  {
+    "file": "c05-hero.html",
+    "category": "contrast",
+    "element": "hero subtitle (\"Start your free trial today. No card required.\")",
+    "description": "The white subtitle sits on the pale end of the blue-to-light-grey gradient, making it nearly invisible and far below WCAG AA at all widths."
+  },
+  {
+    "file": "c06-stats.html",
+    "category": "spacing",
+    "element": "stat rows (Visitors / Sign-ups / Revenue) in the \"This week\" card",
+    "description": "Rows sit on a 42px pitch, which with 24px-tall rows gives an 18px gap between them, a value that is not on the spacing scale (16 or 20 expected)."
+  },
+  {
+    "file": "c07-form.html",
+    "category": "alignment",
+    "element": "Email field (label and input)",
+    "description": "The Email label and input start 2px to the right of the Full name and Password fields (x=18 vs x=16), breaking the form's left edge while the right edges still line up."
+  },
+  {
+    "file": "c08-link-card.html",
+    "category": "overflow",
+    "element": "URL link text inside the \"Onboarding checklist\" card",
+    "description": "The long URL does not break within the card, so its first line runs out past the card's right border to about 586px and causes horizontal page scroll at 320px."
+  },
+  {
+    "file": "c10-notice.html",
+    "category": "contrast",
+    "element": "meta line (\"Posted by the platform team · 3 min read\")",
+    "description": "The small light grey-blue meta text on the white card is too faint to meet the WCAG AA 4.5:1 contrast ratio."
+  },
+  {
+    "file": "c11-profile-card.html",
+    "category": "truncation",
+    "element": "role line (\"Staff engineer, payments infrastr…\")",
+    "description": "The role/subtitle is forced onto one line and cut off with an ellipsis at every width, hiding part of the job title while the bio below it is allowed to wrap."
+  }
+]

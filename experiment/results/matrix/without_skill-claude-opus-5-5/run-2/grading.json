@@ -1,0 +1,79 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The five action buttons do not wrap or shrink, so at 320px the row extends to ~566px and causes horizontal page overflow."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to 3 lines at every viewport (fixed-width card), exceeding the 2-line title limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Two long file names are truncated to the identical '2026-Q3-board-pres…' at all widths, making them indistinguishable."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed 'The Ledger' header covers the article headline (partly at 320px, fully at 1440px) because content is not offset below it."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White subtitle text sits on the light end of the gradient background, giving contrast far below WCAG AA."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email field and its label are shifted ~2px right of the other fields' left edge."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL's first segment does not break and overflows past the card border and the 320px viewport."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The light gray meta text on white has contrast below the WCAG AA 4.5:1 requirement."
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 2,
+    "total": 10,
+    "pass_rate": 0.8
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile job title",
+      "description": "The job title is clipped to one line with an ellipsis at every viewport, hiding 'infrastructure' even though the card has room to wrap it."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 50
+  },
+  "run": {
+    "wall": 85.953,
+    "tokens": 246547,
+    "cost": 0.4493842,
+    "turns": 50
+  }
+}

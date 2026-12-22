@@ -1,0 +1,62 @@
+[
+  {
+    "file": "c01-toolbar.html",
+    "category": "overflow",
+    "element": "toolbar button row (Download / Share link / Duplicate / Archive / Delete)",
+    "description": "The button row does not wrap or shrink, so at 320px it extends to about 566px and forces horizontal page scrolling, with Duplicate, Archive and Delete off-screen."
+  },
+  {
+    "file": "c02-product-card.html",
+    "category": "wrapping",
+    "element": "product card title (\"Ergonomic Mesh Office Chair with Adjustable Lumbar Support\")",
+    "description": "The card title wraps onto 3 lines at every width from 320px to 1440px, exceeding the design system's 2-line maximum for titles."
+  },
+  {
+    "file": "c03-file-list.html",
+    "category": "truncation",
+    "element": "file name labels in the \"Recent files\" list (first two rows)",
+    "description": "Long file names are cut with an end ellipsis in a fixed-width 240px card, so the first two entries both read \"2026-Q3-board-pres…\" and cannot be told apart, even at 1440px."
+  },
+  {
+    "file": "c04-article.html",
+    "category": "occlusion",
+    "element": "article headline (h1) under the fixed \"The Ledger\" header bar",
+    "description": "The fixed header covers the article headline: at 320px only the bottom half of its last line (\"bike lanes\") shows, and at 1440px the headline is hidden completely."
+  },
+  {
+    "file": "c05-hero.html",
+    "category": "contrast",
+    "element": "hero subtext (\"Start your free trial today. No card required.\")",
+    "description": "White text sits over the pale end of the hero's blue-to-light-grey gradient, making it nearly invisible and far below WCAG AA at both 320px and 1440px."
+  },
+  {
+    "file": "c07-form.html",
+    "category": "alignment",
+    "element": "Email field (label and input)",
+    "description": "The Email label and input start 2px to the right of the Full name and Password fields (x=18 vs x=16), breaking the form's left edge."
+  },
+  {
+    "file": "c08-link-card.html",
+    "category": "overflow",
+    "element": "URL link inside the \"Onboarding checklist\" card",
+    "description": "The first line of the long URL does not break and runs about 270px past the card's right border, causing horizontal page scroll at 320px."
+  },
+  {
+    "file": "c09-contacts.html",
+    "category": "truncation",
+    "element": "contact name labels (\"Maximilian Ob…\" and the Hebrew name in the third row)",
+    "description": "Names are cut with an ellipsis in a fixed 200px card at every width, and the right-to-left Hebrew name is clipped on its right side, which appears to cut off the start of the name rather than the end."
+  },
+  {
+    "file": "c10-notice.html",
+    "category": "contrast",
+    "element": "notice meta line (\"Posted by the platform team · 3 min read\")",
+    "description": "The small meta text is light grey on a white card, which looks well under the WCAG AA 4.5:1 ratio."
+  },
+  {
+    "file": "c11-profile-card.html",
+    "category": "truncation",
+    "element": "profile role line (\"Staff engineer, payments infr…\")",
+    "description": "The job title is forced onto one line and cut with an ellipsis at every width, including 1440px where the fixed-width card has plenty of room beside it."
+  }
+]

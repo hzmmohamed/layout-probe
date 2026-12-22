@@ -1,0 +1,11 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The five action buttons do not wrap or shrink, so at 320px the row extends to ~566px and causes horizontal page overflow."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title wraps to 3 lines at every viewport (fixed-width card), exceeding the 2-line title limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file list item names", "description": "Two long file names are truncated to the identical '2026-Q3-board-pres…' at all widths, making them indistinguishable."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "article headline under fixed header", "description": "The fixed 'The Ledger' header covers the article headline (partly at 320px, fully at 1440px) because content is not offset below it."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle text", "description": "White subtitle text sits on the light end of the gradient background, giving contrast far below WCAG AA."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email label and input", "description": "The Email field and its label are shifted ~2px right of the other fields' left edge."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL", "description": "The long URL's first segment does not break and overflows past the card border and the 320px viewport."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice meta line ('Posted by the platform team')", "description": "The light gray meta text on white has contrast below the WCAG AA 4.5:1 requirement."},
+  {"file": "c11-profile-card.html", "category": "truncation", "element": "profile job title", "description": "The job title is clipped to one line with an ellipsis at every viewport, hiding 'infrastructure' even though the card has room to wrap it."}
+]

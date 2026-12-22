@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "div.toolbar", "description": "Toolbar buttons don't wrap or shrink, so at 320-375px the content is ~262px wider than the toolbar and the page scrolls horizontally."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "article.card > h3.product-title", "description": "Product title 'Ergonomic Mesh Office Chair with Adjustable Lumbar Support' wraps to 3 lines at every width, exceeding the 2-line title limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "div.file > span.file-name", "description": "Long file names are ellipsized at the end, hiding the distinguishing '-final-v7.pdf' / '-final-v7.key' suffix so the two files look identical."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "main > h1", "description": "The fixed site header covers about 67% of the article's h1 at all widths."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "section.hero > p.hero-note", "description": "Light #f8fafc note text over the light part of the hero gradient has a contrast of about 1.18:1, well below 4.5:1."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "section.panel > div.stats", "description": "Vertical gap between stat items is 18px, which is not on the spacing scale (should be 16 or 20)."},
+  {"file": "c07-form.html", "category": "alignment", "element": "form > div.field", "description": "One form field's left edge is 2px off from its sibling fields."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "div.link-card > p.link-url", "description": "The long unbreakable URL runs ~287px past the card, causing horizontal page scroll at 320-375px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "li.rtl-contact > span.contact-name", "description": "The Hebrew contact name is in an LTR box, so the ellipsis cuts off the beginning of the name instead of the end."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "div.notice > p.notice-meta", "description": "Meta text #94a3b8 on white has a contrast of 2.56:1, below the 4.5:1 AA requirement."}
+]

@@ -1,0 +1,10 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "At 320px the five buttons do not wrap; the row runs to about 566px and the page scrolls horizontally."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title 'Ergonomic Mesh Office Chair with Adjustable Lumbar Support' wraps to three lines at every width, past the two-line limit in the design system."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "article headline (h1) under the sticky site header", "description": "The sticky 'The Ledger' header covers the article headline; at 320px 'bike lanes' is clipped under the bar and at 1440px the headline is not visible at all."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero supporting paragraph ('Start your free trial today...')", "description": "White text sits on the pale right end of the blue gradient, so it has very low contrast at both widths."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email field label and input", "description": "The Email label and input are offset about 2px to the right of the Full name and Password fields' left edge."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL", "description": "The long unbroken URL runs past the card's right border at both widths, and at 320px it also causes horizontal page scroll."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice byline ('Posted by the platform team · 3 min read')", "description": "The light grey byline text has roughly 2.5:1 contrast on white, below the WCAG AA minimum of 4.5:1."},
+  {"file": "c11-profile-card.html", "category": "truncation", "element": "profile role line ('Staff engineer, payments infrastructure')", "description": "The role line is cut off with an ellipsis at both widths even though the card has room to wrap, as the bio paragraph below it does."}
+]

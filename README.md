@@ -17,6 +17,13 @@ It has four parts:
 - `experiment/`: an A/B harness. Setup A has screenshots only. Setup B has the
   probe skill, with screenshots allowed as a fallback.
 
+**Result so far.** The A/B experiment ran on Haiku, Sonnet, Opus and Fable, 3
+runs each, with the same "find the layout bugs" prompt for both setups. With
+the probe skill, **every model found 10/10 planted bugs with 0 false alarms in
+every run**, using 2–5× fewer tokens and finishing 1.7–4× faster. With
+screenshots only, models found 7–9/10 and raised one false alarm per run.
+Details and caveats are in [Experiment](#full-matrix-4-models--ab--3-runs).
+
 ## Running it
 
 ```bash
@@ -148,55 +155,80 @@ now names the `layout-probe` command, the CLI takes several pages per call, and
 checked the sandbox before the real rerun. For future harness changes, run a
 smoke test first.
 
-### Sonnet: A (screenshots) vs B (probe skill), 3 runs each
+### Full matrix: 4 models × A/B × 3 runs
 
-`experiment/results/sonnet-A-vs-B/`. The summary table comes from
-skill-creator's `aggregate_benchmark`:
+Per-run gradings, timings and findings are in `experiment/results/matrix/`, and
+skill-creator's aggregate is in `benchmark.md`. Each cell below is the mean over
+the runs that completed.
 
-| | B: probe skill | A: screenshots only |
-|---|---|---|
-| planted bugs found | **10, 10, 10** / 10 | 9, 9, 8 / 10 |
-| false alarms (all on controls) | **0, 0, 0** | 1, 1, 1 |
-| tokens | **73.8k** ± 0.1k | 153k ± 37k |
-| wall time | **26.6 s** ± 1.8 | 45.2 s ± 4.7 |
-| turns | 7 | 31–41 |
-| cost / run | **$0.07** | $0.12–0.18 |
-| screenshots taken | 0 | 13–18 |
+| model | setup | bugs found (per run) | false alarms | tokens | wall time | turns | screenshots | cost* |
+|---|---|---|---|---|---|---|---|---|
+| Haiku 5.5 | **B** probe | **10, 10, 10** | **0** | 145k | **33 s** | 10 | 0 | $0.007 |
+| | A shots | 7, 8 (+1 aborted) | 1 | 381k | 72 s | 65 | 30 | $0.021 |
+| Sonnet 5.5 | **B** probe | **10, 10, 10** | **0** | **74k** | **27 s** | 7 | 0 | **$0.070** |
+| | A shots | 9, 9, 8 | 1 | 153k | 45 s | 35 | 15 | $0.145 |
+| Opus 5.5 | **B** probe | **10, 10, 10** | **0** | **69k** | **39 s** | 8 | 0 | **$0.151** |
+| | A shots | 8, 8, 9 | 1 | 326k | 87 s | 56 | 26 | $0.558 |
+| Fable 5.2 | **B** probe | **10, 10, 10** | **0** | **65k** | **30 s** | 7 | 0 | **$0.305** |
+| | A shots | 9, 9, 9 | 1 | 326k | 122 s | 77 | 37 | $1.442 |
 
-What A missed:
-- **The 18px off-scale gap, in all 3 runs.** A 2px spacing difference can't be
-  read from a screenshot.
-- **The RTL truncation, in 1 of 3 runs.**
+\* Cost is `total_cost_usd` as reported by Claude Code for each session.
 
-A did find the 2px misaligned field every time. It also caught both contrast
-bugs, the occlusion, the 3-line title and the wrong-end truncation.
+**Headline.** All 12 probe-skill runs found all 10 bugs with no false alarms,
+on every model. Without the probes, no screenshot-only run did better than
+9/10. The probe runs used 2–5× fewer tokens and finished 1.7–4× faster. They
+also took no screenshots, even though screenshots were allowed. With the
+probes, Haiku matched Fable's accuracy at about 1/40 of Fable's cost.
 
-A's one false alarm was the same in every run: the control profile card cuts
-the job-title line with an ellipsis on purpose. That's arguably a judgement
-call, not a clear error. The ground truth counts it as intended, and the probe
-treats end-truncated prose as fine.
+**What screenshots miss.** Every model missed the **18px off-scale gap** in
+most A runs (9 of 11). A 2px spacing difference is invisible at screenshot
+resolution. The **Hebrew name cut at its start** was missed in 5 of 11. The
+cut is visible, but which end is "wrong" depends on knowing the text runs
+right to left. A did find the 2px misaligned field reliably, along with both
+contrast bugs, the header occlusion, the 3-line title and the wrong-end file
+names.
 
-So B was more accurate, about half the tokens, 40% faster, and its runs were
-nearly identical. A varied more (token σ ≈ 37k). The caveat above still
-applies: B was tested on the testbed the CLI was tuned on.
+**Stronger models don't close the gap with screenshots.** Fable on A is the
+most thorough: it takes 37 screenshots per run, about 2.5× Sonnet's 15. Its
+accuracy is no better than Sonnet's (9/10), and it costs 10× more.
+
+**The control "false alarm" is a ground-truth question.** All 11 finished A
+runs, across all four models, flagged the same thing: the job title on the
+clean profile-card control is always cut with an ellipsis, even at 1440px. The
+testbed calls this intended, and the probe deliberately doesn't flag
+end-truncated prose. But four models agreeing on it independently suggests
+it's a reasonable UX complaint. B's zero here partly reflects that the probe's
+rule and the ground truth share the same opinion.
+
+**Aborted run.** Haiku A run 1 (`without_skill-claude-haiku-5-5/run-1`) tried
+`ls` first, was denied, and then stopped and asked for permission instead of
+using its `screenshot` tool. It never looked at a page, so it is excluded from
+the means. The other two Haiku A runs used the same sandbox without problems.
+
+**Caveats.**
+- B was tested on the testbed the CLI was tuned on.
+- The testbed is small and synthetic: one component per page, and the bugs
+  were planted by the same author who wrote the probes.
+- Grading matches findings on file and category, so it can't tell a vague
+  finding from a precise one.
 
 ## Next steps
 
-1. **Run the rest of the matrix** (Haiku/Opus/Fable × A/B, 3 runs each; Sonnet
-   is done). It uses Claude usage, so it needs a go-ahead. Weaker models may
-   gain more from B (Haiku reading screenshots), and stronger ones may close
-   the gap.
-2. **Held-out testbed.** Write a second set of planted bugs *after* freezing
+1. **Held-out testbed.** Write a second set of planted bugs *after* freezing
    the CLI, so B is tested on generalisation, not on the bugs it was tuned on.
-3. **Harder testbed.** Real pages are noisy. Add a few real-world pages with
+2. **Harder testbed.** Real pages are noisy. Add a few real-world pages with
    unplanted and planted bugs, and measure how often the lint fires on
    legitimate design (centered content, optical alignment, distributed flex
    space).
-4. **Scroll and state.** Probes only see the page after `load`. Add scroll
+3. **Scroll and state.** Probes only see the page after `load`. Add scroll
    positions (a sticky header over anchored sections) plus hover and focus
    states.
-5. **Warm browser / MCP.** The CLI takes about 0.25–0.5 s per page and width
+4. **Warm browser / MCP.** The CLI takes about 0.25–0.5 s per page and width
    cold. Build an MCP server only if agents loop over many probe calls in a
    session and startup shows up in wall time.
-6. **Contrast precision.** Sample several glyph points per element instead of
+5. **Contrast precision.** Sample several glyph points per element instead of
    the first glyph, and handle `::before`/`::after` backgrounds.
+6. **Revisit the truncation control.** Decide whether an always-truncated
+   role line is a bug. If it is, make the probe flag end truncation that hides
+   text at every width. If not, give the control room to show the text at
+   wide widths.

@@ -1,0 +1,79 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The button row does not wrap or shrink, so at 320px it extends to about 566px and forces horizontal page scrolling, with Duplicate, Archive and Delete off-screen."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The card title wraps onto 3 lines at every width from 320px to 1440px, exceeding the design system's 2-line maximum for titles."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Long file names are cut with an end ellipsis in a fixed-width 240px card, so the first two entries both read \"2026-Q3-board-pres…\" and cannot be told apart, even at 1440px."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed header covers the article headline: at 320px only the bottom half of its last line (\"bike lanes\") shows, and at 1440px the headline is hidden completely."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White text sits over the pale end of the hero's blue-to-light-grey gradient, making it nearly invisible and far below WCAG AA at both 320px and 1440px."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input start 2px to the right of the Full name and Password fields (x=18 vs x=16), breaking the form's left edge."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The first line of the long URL does not break and runs about 270px past the card's right border, causing horizontal page scroll at 320px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "Names are cut with an ellipsis in a fixed 200px card at every width, and the right-to-left Hebrew name is clipped on its right side, which appears to cut off the start of the name rather than the end."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The small meta text is light grey on a white card, which looks well under the WCAG AA 4.5:1 ratio."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "total": 10,
+    "pass_rate": 0.9
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile role line (\"Staff engineer, payments infr…\")",
+      "description": "The job title is forced onto one line and cut with an ellipsis at every width, including 1440px where the fixed-width card has plenty of room beside it."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 61
+  },
+  "run": {
+    "wall": 103.433,
+    "tokens": 291689,
+    "cost": 1.3292130000000002,
+    "turns": 61
+  }
+}

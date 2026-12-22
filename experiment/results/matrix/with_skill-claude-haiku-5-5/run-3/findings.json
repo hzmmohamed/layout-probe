@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "div.toolbar > button:nth-of-type(3)", "description": "The third toolbar button is 262px wider than its toolbar at 320px and 375px, which pushes the whole page into horizontal scrolling."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "article.card > h3.product-title", "description": "The product title wraps to 3 lines at every viewport width, exceeding the 2-line maximum."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "section.files > div.file > span.file-name", "description": "File names are ellipsised at the end, hiding meaningful extensions such as .pdf and .key; they should be truncated in the middle or at the start."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "body > main > h1", "description": "The article title is about 67% covered by the fixed site header at all viewport widths."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "section.hero > p.hero-note", "description": "The light hero note text sits on a gradient background with a measured contrast of about 1.18:1, far below WCAG AA 4.5:1."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "section.panel > div.stats", "description": "The 18px vertical gap between stat items is not on the design system's spacing scale (nearest values are 16 and 20)."},
+  {"file": "c07-form.html", "category": "alignment", "element": "form > div.field", "description": "One form field's left edge is 2px off from its sibling fields at all viewport widths."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "div.link-card > p.link-url", "description": "The unbreakable URL text is 287px wider than its box, causing horizontal page scrolling at 320px and 375px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "ul.contacts > li.rtl-contact > span.contact-name", "description": "The beginning of an RTL (Hebrew) contact name is cut off because the box is LTR and lacks dir=\"rtl\" or dir=\"auto\"."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "div.notice > p.notice-meta", "description": "The notice metadata text (#94a3b8 on white, 14px) has a contrast ratio of 2.56:1, below WCAG AA 4.5:1."}
+]

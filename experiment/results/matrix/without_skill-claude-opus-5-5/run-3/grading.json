@@ -1,0 +1,79 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The five action buttons do not wrap, so at 320px the row is about 566px wide and the page scrolls sideways."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to 3 lines at every width, which breaks the 2-line title limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Two different long filenames are both cut to the same '2026-Q3-board-pres…', so you can't tell them apart, even at 1440px where there is plenty of room."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed 'The Ledger' header covers the article headline: only the bottom of its last line ('bike lanes') shows at 320px, and it is hidden completely at 1440px."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "The white subtitle 'Start your free trial today. No card required.' sits on the pale end of the gradient, so its contrast is far below WCAG AA."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input start about 2px to the right of the other fields, so the form's left edge is uneven."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL's first line runs past the card's right border (and past the viewport at 320px) instead of breaking inside the card."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The right-to-left Hebrew name is cut off at the wrong end, with the ellipsis on the right, so the start of the name is hidden."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The light gray meta text on white is about 2.5:1, below the WCAG AA 4.5:1 minimum."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "total": 10,
+    "pass_rate": 0.9
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile role/subtitle line",
+      "description": "The job title 'Staff engineer, payments infra…' is cut off at every viewport width, including 1440px, so the role is never fully shown."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 61
+  },
+  "run": {
+    "wall": 86.859,
+    "tokens": 390585,
+    "cost": 0.5965625999999999,
+    "turns": 61
+  }
+}

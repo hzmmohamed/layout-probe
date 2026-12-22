@@ -1,0 +1,72 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "Toolbar buttons do not wrap or shrink, so the toolbar content is 262px wider than its box and the page scrolls horizontally at 320-375px."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "Product title \"Ergonomic Mesh Office Chair with Adjustable Lumbar Support\" wraps to 3 lines (max 2) at every width from 320 to 1440px."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Long file names are end-ellipsized, hiding the distinguishing tail (\"...entation-final-v7.pdf\" vs \".key\") so two files show identically as \"2026-Q3-board-pres…\" at all widths."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed header.site-header covers about 67% of the article h1 at all widths (no top offset for the fixed header)."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "Near-white hero note text (#f8fafc) sits on a light part of the gradient with a contrast ratio of about 1.18, far below the 4.5 AA minimum, at all widths."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "Vertical gap between stat rows is 18px, which is not on the spacing scale (16 or 20 expected), at all widths."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "One form field's left edge is 2px off from its sibling fields at all widths."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The unbreakable URL text overflows its card by 287px at all widths and causes horizontal page scroll at 320-375px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew (RTL) contact name is ellipsized in a direction:ltr box, so the beginning of the name is cut off instead of the end (missing dir=\"rtl\"/\"auto\"), at all widths."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "14px meta text in #94a3b8 on white has a contrast ratio of 2.56, below the 4.5 AA minimum, at all widths."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 7
+  },
+  "run": {
+    "wall": 28.856,
+    "tokens": 65082,
+    "cost": 0.2576171,
+    "turns": 7
+  }
+}
