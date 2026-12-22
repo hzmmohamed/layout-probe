@@ -1,7 +1,7 @@
 # Skill Benchmark: layout-probe
 
 **Model**: <model-name>
-**Date**: 2026-12-22T12:49:40Z
+**Date**: 2026-12-22T22:18:53Z
 **Evals**: 0 (3 runs each per configuration)
 
 ## Summary

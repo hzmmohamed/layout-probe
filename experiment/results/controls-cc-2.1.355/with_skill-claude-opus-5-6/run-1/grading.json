@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "At 320 and 375px the toolbar buttons run up to 262px past the toolbar's box, making the whole page scroll horizontally."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title \"Ergonomic Mesh Office Chair with Adjustable Lumbar Support\" wraps to 3 lines at all widths, over the 2-line maximum."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "End ellipsis hides the version and extension, so \"2026-Q3-board-presentation-final-v7.pdf\" and the \".key\" file look identical at all widths."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed header (header.site-header) covers about 67% of the article's h1 at all widths."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "Near-white note text (#f8fafc) sits on the light end of the hero gradient, with a contrast of about 1.18:1 against the required 4.5:1."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The vertical gap between stat rows is 18px, which is not on the design system's spacing scale (16 or 20)."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email field's left edge is 2px to the right of the other form fields."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long unbroken URL spills 287px out of its card at all widths and causes horizontal page scroll at 320 and 375px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew contact name is rendered in an LTR box, so the ellipsis cuts off the beginning of the name instead of the end."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The 14px meta text (#94a3b8 on #ffffff) has a contrast of 2.56:1, below the WCAG AA minimum of 4.5:1."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 20
+  },
+  "run": {
+    "setup": "B",
+    "model": "claude-opus-5-6",
+    "wall": 36.246,
+    "tokens": 103258,
+    "cost": 0.1916814,
+    "turns": 20,
+    "isError": false,
+    "subtype": "success"
+  }
+}

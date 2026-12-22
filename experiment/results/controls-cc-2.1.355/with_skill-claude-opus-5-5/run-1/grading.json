@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "Toolbar buttons don't wrap or shrink, so at 320-375px the content is 262px wider than the toolbar and the page scrolls horizontally."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "Product title wraps to 3 lines at every width from 320 to 1440px, over the 2-line limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "File names are cut with an ellipsis at the end, which hides the distinguishing suffix (-final-v7.pdf vs -final-v7.key), so the two files look identical."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed site header covers about 70% of the article's h1 at every width."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "Near-white hero note text on the light part of the gradient has a contrast of about 1.18:1, far below 4.5:1."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The vertical gap between stat items is 18px, which is not on the spacing scale (16 or 20)."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "One form field's left edge sits 2px off from its sibling fields."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL doesn't break, so it runs 287px past the card at every width and makes the page scroll horizontally at 320-375px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew contact name sits in a direction:ltr box, so the ellipsis cuts off the start of the name instead of the end."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "Gray meta text (#94a3b8) on white has a contrast of 2.56:1, below 4.5:1."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 7
+  },
+  "run": {
+    "setup": "B",
+    "model": "claude-opus-5-5",
+    "wall": 27.895,
+    "tokens": 60674,
+    "cost": 0.126885,
+    "turns": 7,
+    "isError": false,
+    "subtype": "success"
+  }
+}

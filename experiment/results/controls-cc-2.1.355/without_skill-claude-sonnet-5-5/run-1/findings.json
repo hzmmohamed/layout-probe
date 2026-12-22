@@ -1,0 +1,11 @@
+[
+ {"file":"c01-toolbar.html","category":"overflow","element":"toolbar button row","description":"At 320px the buttons don't wrap and the third (Duplicate) is cut off at the viewport edge, causing horizontal overflow."},
+ {"file":"c03-file-list.html","category":"truncation","element":"file list item names","description":"Long file names are ellipsized so two different files look identical ('2026-Q3-board-pres…') and the distinguishing part is lost."},
+ {"file":"c04-article.html","category":"occlusion","element":"fixed/sticky header over article h1","description":"The header covers the top of the article heading, so the first line of the title is hidden."},
+ {"file":"c05-hero.html","category":"contrast","element":"hero subtitle text on gradient","description":"White subtitle text sits over the light end of the gradient and has insufficient contrast (well below WCAG AA)."},
+ {"file":"c07-form.html","category":"alignment","element":"Email field group","description":"The Email label and input are indented about 2px relative to the Full name and Password fields."},
+ {"file":"c08-link-card.html","category":"overflow","element":"card link (long URL)","description":"The long unbroken URL overflows the card and viewport at 320px and is clipped on the right."},
+ {"file":"c09-contacts.html","category":"truncation","element":"contact name labels","description":"Contact names are truncated with ellipsis in an overly narrow card, hiding names such as 'Maximilian Ob…' and the Hebrew name."},
+ {"file":"c10-notice.html","category":"contrast","element":"notice meta line ('Posted by the platform team')","description":"Light grey meta text on white has contrast around 2.5:1, below WCAG AA."},
+ {"file":"c11-profile-card.html","category":"truncation","element":"profile subtitle ('Staff engineer, payments infr…')","description":"The role line is cut off with an ellipsis at narrow widths, losing information that could wrap."}
+]

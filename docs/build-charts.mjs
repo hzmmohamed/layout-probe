@@ -12,7 +12,8 @@ const OUT = join(ROOT, 'docs/img');
 mkdirSync(OUT, { recursive: true });
 const answers = JSON.parse(readFileSync(join(ROOT, 'testbed/answers.json'), 'utf8'));
 
-const MODELS = [['claude-haiku-5-5', 'Haiku 5.5'], ['sonnet', 'Sonnet 5.5'], ['claude-opus-5-5', 'Opus 5.5'], ['claude-fable-5-2', 'Fable 5.2']];
+const MODELS = [['claude-haiku-5-5', 'Haiku 5.5'], ['claude-sonnet-5-5', 'Sonnet 5.5'], ['claude-sonnet-5-6', 'Sonnet 5.6'],
+  ['claude-opus-5-5', 'Opus 5.5'], ['claude-opus-5-6', 'Opus 5.6'], ['claude-fable-5-2', 'Fable 5.2']];
 const runs = [];
 for (const dir of readdirSync(RES)) {
   if (dir.includes('.')) continue;
@@ -104,8 +105,8 @@ const SHORT = {
 };
 function perBugChart(th) {
   const bugs = Object.entries(answers.files).flatMap(([f, s]) => s.bugs.map((b) => ({ file: f, ...b })));
-  const cols = [...MODELS.map(([m, l]) => ({ label: l.replace(' 5.5', '').replace(' 5.2', ''), sub: 'shots', rs: done.filter((r) => r.model === m && r.setup === 'A') })),
-    { label: 'All 4', sub: 'probe', rs: done.filter((r) => r.setup === 'B') }];
+  const cols = [...MODELS.map(([m, l]) => ({ label: l, sub: 'shots', rs: done.filter((r) => r.model === m && r.setup === 'A') })),
+    { label: `All ${MODELS.length}`, sub: 'probe', rs: done.filter((r) => r.setup === 'B') }];
   const left = 330, top = 74, cw = 92, ch = 30, W = left + cols.length * cw + 24, H = top + bugs.length * ch + 40;
   let s = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" ${FONT}>`;
   s += `<title>Share of runs that found each planted bug, screenshots-only per model vs probe skill</title>`;

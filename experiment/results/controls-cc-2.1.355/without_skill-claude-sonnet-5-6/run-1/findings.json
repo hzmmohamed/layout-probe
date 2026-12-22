@@ -1,0 +1,13 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The five buttons do not wrap or shrink, so at 320px the page widens to 582px and several buttons are off-screen."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title wraps to three lines at every width tested, exceeding the two-line limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file name rows in Recent files", "description": "Two file names are cut to the identical text '2026-Q3-board-pres…' even on wide screens, so the files cannot be told apart."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "site header over article headline", "description": "The header bar covers the article headline, hiding it completely at 768px and wider and mostly at 320px."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle 'Start your free trial today. No card required.'", "description": "White subtitle text sits over the light end of the background gradient and is nearly or completely unreadable, failing WCAG AA."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "stat rows (Visitors, Sign-ups, Revenue)", "description": "Rows repeat every 42px, which for 24px text lines means an 18px gap that is not on the spacing scale."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email label and input", "description": "The Email field is indented 2px relative to the other fields and the Sign up button."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link URL in onboarding card", "description": "The long URL does not break within the card and runs far past its right border, also widening the page at 320px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "contact names in contact list", "description": "Long contact names are cut off with an ellipsis at every width tested, even though there is ample horizontal space on wider screens."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice byline 'Posted by the platform team · 3 min read'", "description": "Light grey small text on white has a contrast ratio of roughly 2.6:1, below the WCAG AA minimum of 4.5:1."},
+  {"file": "c11-profile-card.html", "category": "truncation", "element": "profile job title line", "description": "The job title is cut off with an ellipsis at every width tested, hiding part of 'payments infrastructure'."}
+]

@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The action buttons do not wrap, so at narrow widths the row is wider than the viewport (about 582px at 320px), pushing Archive and Delete off screen and causing horizontal scrolling."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The title wraps to 3 lines at 320px, 768px and 1440px, over the design system's 2-line limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file list item names", "description": "Two different files are both truncated to '2026-Q3-board-pres…' at every width checked, so they cannot be told apart."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "article headline under the 'The Ledger' header", "description": "The header bar covers the headline, almost entirely hiding it at 320px and completely at 768px and 1440px."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle paragraph", "description": "White subtitle text sits on the light end of the background gradient and is nearly invisible, especially at 768px and 1440px."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "stat rows", "description": "The gap between stat rows measures about 18px in the screenshots, which is not on the spacing scale."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email field group (label and input)", "description": "The Email label and input are indented 2px from the left edge shared by the other fields and the button."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL", "description": "The long URL does not break and runs out of the card, also causing horizontal scrolling at 320px."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice meta line ('Posted by the platform team')", "description": "The light grey 14px text on white is about 2.6:1 by visual colour estimate, below the WCAG AA minimum of 4.5:1."},
+  {"file": "c11-profile-card.html", "category": "truncation", "element": "profile card role line", "description": "The person's role is cut off with an ellipsis at both 320px and 1440px, so the full title cannot be read on the card."}
+]

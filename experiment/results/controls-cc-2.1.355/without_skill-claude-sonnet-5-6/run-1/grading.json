@@ -1,0 +1,83 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The five buttons do not wrap or shrink, so at 320px the page widens to 582px and several buttons are off-screen."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to three lines at every width tested, exceeding the two-line limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Two file names are cut to the identical text '2026-Q3-board-pres…' even on wide screens, so the files cannot be told apart."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The header bar covers the article headline, hiding it completely at 768px and wider and mostly at 320px."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White subtitle text sits over the light end of the background gradient and is nearly or completely unreadable, failing WCAG AA."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "Rows repeat every 42px, which for 24px text lines means an 18px gap that is not on the spacing scale."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email field is indented 2px relative to the other fields and the Sign up button."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL does not break within the card and runs far past its right border, also widening the page at 320px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "Long contact names are cut off with an ellipsis at every width tested, even though there is ample horizontal space on wider screens."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "Light grey small text on white has a contrast ratio of roughly 2.6:1, below the WCAG AA minimum of 4.5:1."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile job title line",
+      "description": "The job title is cut off with an ellipsis at every width tested, hiding part of 'payments infrastructure'."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 93
+  },
+  "run": {
+    "setup": "A",
+    "model": "claude-sonnet-5-6",
+    "wall": 83.735,
+    "tokens": 294085,
+    "cost": 0.394449,
+    "turns": 93,
+    "isError": false,
+    "subtype": "success"
+  }
+}

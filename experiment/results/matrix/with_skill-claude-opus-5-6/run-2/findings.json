@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "div.toolbar", "description": "Toolbar buttons do not wrap or shrink, so content is 262px wider than the toolbar and the page scrolls horizontally at 320px and/or 375px viewports."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "article.card > h3.product-title", "description": "The title \"Ergonomic Mesh Office Chair with Adjustable Lumbar Support\" wraps to 3 lines, over the 2-line maximum, at all widths."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "div.file > span.file-name", "description": "End ellipsis hides the version and extension, so 2026-Q3-board-presentation-final-v7.pdf and the .key file look identical."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "main > h1", "description": "The fixed header (header.site-header) covers about 67% of the article heading at all widths."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "section.hero > p.hero-note", "description": "Near-white note text sits on the light end of the gradient, with a contrast ratio as low as about 1.18:1 (4.5:1 needed)."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "section.panel > div.stats", "description": "The vertical gap between stat rows is 18px, which is not on the design-system spacing scale (16 or 20 expected)."},
+  {"file": "c07-form.html", "category": "alignment", "element": "form > div.field (Email, second field)", "description": "The Email field's left edge is 2px to the right of its sibling fields."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "div.link-card > p.link-url", "description": "The long URL does not break and spills out of the card at all widths, causing horizontal page scroll at 320px and 375px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "li.rtl-contact > span.contact-name", "description": "The Hebrew name is truncated in an LTR box, so the beginning of the name is hidden instead of the end."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "div.notice > p.notice-meta", "description": "Meta text #94a3b8 on white has a contrast ratio of 2.56:1, below the 4.5:1 WCAG AA minimum."}
+]

@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "div.toolbar (from button:nth-of-type(3))", "description": "The toolbar's buttons don't fit and spill up to 262px past it, making the page scroll horizontally at narrow widths (seen at 320-414px)."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "article.card > h3.product-title", "description": "The product title wraps to 3 lines at every tested width, over the 2-line limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "div.file > span.file-name", "description": "End ellipsis hides the version and extension of both file names (.pdf and .key), so the two look identical at every tested width."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "main > h1", "description": "The fixed header.site-header covers about 70% of the page heading at every tested width."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "section.hero > p.hero-note", "description": "Near-white text runs onto the light end of the gradient, with contrast as low as about 1.1:1, so part of it is unreadable."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "section.panel > div.stats", "description": "The vertical gap between stat rows is 18px, which is not on the design system's spacing scale."},
+  {"file": "c07-form.html", "category": "alignment", "element": "form > div.field (Email)", "description": "The Email field's left edge is 2px off from the other fields."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "div.link-card > p.link-url", "description": "The long URL does not wrap and runs up to 287px past its box, causing horizontal page scrolling at narrow widths."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "li.rtl-contact > span.contact-name", "description": "The Hebrew name is in a left-to-right box, so the ellipsis cuts off the beginning of the name."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "div.notice > p.notice-meta", "description": "Grey #94a3b8 14px text on white has a contrast of 2.56:1, below the WCAG AA minimum of 4.5:1."}
+]

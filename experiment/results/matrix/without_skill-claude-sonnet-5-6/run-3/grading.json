@@ -1,0 +1,83 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "At 320px the action buttons do not wrap, so the row extends to about 566px and forces horizontal scrolling, leaving Delete and part of Archive off screen."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The title wraps to 3 lines (seen at 320px and 768px), exceeding the 2-line limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "End truncation cuts two long file names to the identical text '2026-Q3-board-pres…' at 320px and 1440px, so the files cannot be told apart."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The header bar covers the headline, partly at 320px and completely at 1440px."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White text sits on the pale end of the background gradient and is nearly invisible, failing WCAG AA."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "Rows repeat every 42px with 16px/24px-line text, implying an 18px gap that is not on the spacing scale (inferred from screenshot measurements)."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input are indented 2px (x=18) relative to the other fields and the button (x=16)."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL does not break and spills out past the card's right edge (to about 586px), which also causes horizontal scrolling at 320px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "Long names are cut off with an ellipsis even on wide screens, and the right-to-left Hebrew name is clipped at its beginning."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "Small light-grey text on white is below the WCAG AA 4.5:1 ratio."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile job title line",
+      "description": "The job title is cut off with an ellipsis at every width checked, including 1440px, with no visible way to read the rest."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 86
+  },
+  "run": {
+    "setup": "A",
+    "model": "claude-sonnet-5-6",
+    "wall": 86.338,
+    "tokens": 338555,
+    "cost": 0.3281671,
+    "turns": 86,
+    "isError": false,
+    "subtype": "success"
+  }
+}

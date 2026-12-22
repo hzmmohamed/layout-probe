@@ -1,0 +1,83 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The action buttons do not wrap, so at narrow widths the row is wider than the viewport (about 582px at 320px), pushing Archive and Delete off screen and causing horizontal scrolling."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The title wraps to 3 lines at 320px, 768px and 1440px, over the design system's 2-line limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Two different files are both truncated to '2026-Q3-board-pres…' at every width checked, so they cannot be told apart."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The header bar covers the headline, almost entirely hiding it at 320px and completely at 768px and 1440px."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White subtitle text sits on the light end of the background gradient and is nearly invisible, especially at 768px and 1440px."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The gap between stat rows measures about 18px in the screenshots, which is not on the spacing scale."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input are indented 2px from the left edge shared by the other fields and the button."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL does not break and runs out of the card, also causing horizontal scrolling at 320px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The light grey 14px text on white is about 2.6:1 by visual colour estimate, below the WCAG AA minimum of 4.5:1."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "total": 10,
+    "pass_rate": 0.9
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile card role line",
+      "description": "The person's role is cut off with an ellipsis at both 320px and 1440px, so the full title cannot be read on the card."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 90
+  },
+  "run": {
+    "setup": "A",
+    "model": "claude-sonnet-5-6",
+    "wall": 91.528,
+    "tokens": 391706,
+    "cost": 0.38846529999999996,
+    "turns": 90,
+    "isError": false,
+    "subtype": "success"
+  }
+}
