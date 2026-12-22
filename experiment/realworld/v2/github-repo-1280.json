@@ -1,0 +1,105 @@
+[
+ {
+  "probe": "overflow",
+  "id": 225,
+  "sel": "nav.Nav__rJ6HZw > ul.List__Rak7Mk > li:nth-of-type(1)",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "ul.List__Rak7Mk > li:nth-of-type(1) > div.Container__emC4mW",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280,
+  "crop": "crops/github-repo-1280-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 325,
+  "sel": "nav.Nav__rJ6HZw > ul.List__Rak7Mk > li:nth-of-type(2)",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "ul.List__Rak7Mk > li:nth-of-type(2) > div.Container__emC4mW",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280,
+  "crop": "crops/github-repo-1280-2.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 418,
+  "sel": "nav.Nav__rJ6HZw > ul.List__Rak7Mk > li:nth-of-type(3)",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "ul.List__Rak7Mk > li:nth-of-type(3) > div.Container__emC4mW",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280,
+  "crop": "crops/github-repo-1280-3.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 537,
+  "sel": "nav.Nav__rJ6HZw > ul.List__Rak7Mk > li:nth-of-type(4)",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "ul.List__Rak7Mk > li:nth-of-type(4) > div.Container__emC4mW",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280,
+  "crop": "crops/github-repo-1280-4.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 733,
+  "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 8px taller than its box",
+  "count": 9,
+  "ids": [
+   733,
+   739,
+   746,
+   752,
+   758
+  ],
+  "vw": 1280,
+  "crop": "crops/github-repo-1280-5.png"
+ },
+ {
+  "probe": "truncated",
+  "id": 1392,
+  "sel": "td.react-directory-row-commit-cell > div > div.react-directory-commit-message",
+  "kind": "ellipsis",
+  "side": "end",
+  "visible": "Scaffold layout-probe: package.json with offline playwrig",
+  "hidden": "ht-core 1.58.2",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".2\"); truncate in the middle or start",
+  "count": 2,
+  "ids": [
+   1392,
+   1416
+  ],
+  "vw": 1280,
+  "crop": "crops/github-repo-1280-6.png"
+ },
+ {
+  "probe": "occluded",
+  "id": 994,
+  "sel": "span.pc-AvatarStack--variant > div.pc-AvatarStackBody > img.pc-AvatarItem",
+  "fraction": 0.5,
+  "by": [
+   {
+    "id": 992,
+    "sel": "div.CommitAttributionContainer__AilSky > span.pc-AvatarStack--variant > div.pc-AvatarStackBody",
+    "position": "absolute",
+    "fraction": 0.5
+   }
+  ],
+  "msg": "50% covered",
+  "vw": 1280,
+  "crop": "crops/github-repo-1280-7.png"
+ }
+]

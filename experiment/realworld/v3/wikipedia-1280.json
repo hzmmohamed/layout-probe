@@ -1,0 +1,102 @@
+[
+ {
+  "probe": "overflow",
+  "id": 193,
+  "sel": "li#toc-mw-content-text > a.vector-toc-link",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "li#toc-mw-content-text > a.vector-toc-link > div.vector-toc-text",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280,
+  "crop": "crops/wikipedia-1280-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 554,
+  "sel": "main#content > header.mw-body-header",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "main#content > header.mw-body-header > nav.vector-toc-landmark",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280,
+  "crop": "crops/wikipedia-1280-2.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 5280,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "count": 17,
+  "ids": [
+   5280,
+   5287,
+   5290,
+   5293,
+   5295
+  ],
+  "vw": 1280,
+  "crop": "crops/wikipedia-1280-3.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 5304,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "count": 8,
+  "ids": [
+   5304,
+   5381,
+   5571,
+   5790,
+   5792
+  ],
+  "vw": 1280,
+  "crop": "crops/wikipedia-1280-4.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 5324,
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "count": 14,
+  "ids": [
+   5324,
+   5390,
+   5397,
+   5446,
+   5469
+  ],
+  "vw": 1280,
+  "crop": "crops/wikipedia-1280-5.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 5868,
+  "sel": "ul > li:nth-of-type(1) > a.new",
+  "fg": "#bf3c2c",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.07,
+  "msg": "contrast 4.07 < 4.5",
+  "vw": 1280,
+  "crop": "crops/wikipedia-1280-6.png"
+ }
+]

@@ -22,7 +22,7 @@ for (const [file, spec] of Object.entries(answers.files)) {
   await page.context().close();
   const matched = new Set();
   const found = spec.bugs.map((b) => {
-    const hits = fails.filter((f) => f.probe === b.probe && (!b.rule || f.rule === b.rule) && idsByBug[b.id].has(f.id) && (!b.widths || f.vw.some((w) => b.widths.includes(w))));
+    const hits = fails.filter((f) => f.probe === b.probe && (!b.rule || f.rule === b.rule) && (f.ids || [f.id]).some((i) => idsByBug[b.id].has(i)) && (!b.widths || f.vw.some((w) => b.widths.includes(w))));
     hits.forEach((h) => matched.add(h));
     return { ...b, found: hits.length > 0 };
   });

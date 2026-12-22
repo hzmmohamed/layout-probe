@@ -22,13 +22,16 @@ export const FIXTURES = {
   emoji: '👩‍👩‍👧‍👦 👨🏽‍💻 🏳️‍🌈 Family 🧑‍🤝‍🧑 👍🏿',
 };
 
+// Universal probes (overflow, truncated, occluded, contrast) always run.
+// House rules (lines, lint) run only when a config sets their parameters,
+// because on real sites "title <= 2 lines" or a spacing scale is project-specific.
 export const DEFAULTS = {
-  maxLines: 2,
+  maxLines: null,
   titleSelector: 'h1,h2,h3,h4,h5,h6,[class*="title"]',
   occludedMin: 0.05,
-  maxFontSizes: 6,
-  alignTolerance: 3,
-  spacingScale: [0, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128],
+  maxFontSizes: null,
+  alignTolerance: null,
+  spacingScale: null,
   colorTokens: null,
   allowStartTruncation: null,
   slot: '[data-slot]',
@@ -72,12 +75,27 @@ export async function launch() {
 export const toUrl = (page) => (/^[a-z]+:\/\//i.test(page) ? page : pathToFileURL(resolve(page)).href);
 
 export async function openPage(browser, url, width, height) {
-  const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1 });
+  const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, bypassCSP: true, reducedMotion: 'reduce' });
   const page = await ctx.newPage();
   await page.goto(url, { waitUntil: 'load' });
   await page.evaluate(() => document.fonts && document.fonts.ready);
   await page.addScriptTag({ content: INPAGE });
   return page;
+}
+
+// Collapse repeats: the same contrast colour pair, or the same probe+selector+message,
+// becomes one record with count and up to 5 ids. Real pages repeat components a lot.
+export function group(fails) {
+  const m = new Map();
+  for (const f of fails) {
+    const k = f.probe === 'contrast' && !f.ok
+      ? JSON.stringify(['contrast', f.fg, f.bg ?? f.fgRendered, f.need, !!f.pixelBased])
+      : JSON.stringify([f.probe, f.rule, f.sel, f.msg && f.msg.replace(/[\d.]+/g, '#'), f.ok]);
+    const g = m.get(k);
+    if (!g) m.set(k, { ...f, count: 1, ids: f.id != null ? [f.id] : [] });
+    else { g.count++; if (f.id != null && g.ids.length < 5) g.ids.push(f.id); }
+  }
+  return [...m.values()].map((g) => { if (g.count === 1) { delete g.count; delete g.ids; } return g; });
 }
 
 // One pass of all requested probes on an open page.
@@ -93,7 +111,7 @@ export async function probe(page, cfg, probes, opts = {}) {
     const sels = await page.evaluate((ids) => Object.fromEntries(ids.map((id) => [id, window.__lp.selOf(id)])), scope);
     results.push(...lint(nodes, scope, { ...cfg, selOf: (id) => sels[id] }));
   }
-  return results;
+  return opts.raw ? results : group(results);
 }
 
 const keyOf = (f) => JSON.stringify([f.probe, f.rule, f.sel, f.axis, f.side, f.msg && f.msg.replace(/[\d.]+/g, '#'), f.fixture]);

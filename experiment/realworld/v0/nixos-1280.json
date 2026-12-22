@@ -1,0 +1,271 @@
+[
+ {
+  "probe": "overflow",
+  "id": 119,
+  "sel": "div.px-4 > div.flex > h1.sr-only",
+  "axis": "x",
+  "by": 302,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 302px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 119,
+  "sel": "div.px-4 > div.flex > h1.sr-only",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 121,
+  "sel": "div.flex > span.font-heading > span.flex",
+  "axis": "y",
+  "by": 229,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 229px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 127,
+  "sel": "div.flex > span.font-heading > span.text-secondary-argentinian-blue-85",
+  "axis": "y",
+  "by": 382,
+  "clipped": true,
+  "culprit": "span.font-heading > span.text-secondary-argentinian-blue-85 > ul.block",
+  "msg": "content is 382px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 369,
+  "sel": "form.flex > label.relative > span.sr-only",
+  "axis": "x",
+  "by": 258,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 258px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 369,
+  "sel": "form.flex > label.relative > span.sr-only",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 391,
+  "sel": "body.text-primary-black-15 > footer > h2.sr-only",
+  "axis": "x",
+  "by": 45,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 45px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 391,
+  "sel": "body.text-primary-black-15 > footer > h2.sr-only",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 493,
+  "sel": "a#scroll-to-top > span.sr-only",
+  "axis": "x",
+  "by": 84,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 84px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 493,
+  "sel": "a#scroll-to-top > span.sr-only",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 135,
+  "sel": "div.px-4 > div.flex > h3.font-heading",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Take control.",
+   "Every package.",
+   "Every dependency.",
+   "Every machine."
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 119,
+  "sel": "div.px-4 > div.flex > h1.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "NixOS - Reproducible, Declarative, Reliable",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 369,
+  "sel": "form.flex > label.relative > span.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Search NixOS Packages and Options",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 391,
+  "sel": "body.text-primary-black-15 > footer > h2.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Footer",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 493,
+  "sel": "a#scroll-to-top > span.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Scroll to top",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 57,
+  "sel": "div.my-2 > a.grid > img.col-start-1",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 53,
+    "sel": "header#site-header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 140,
+  "sel": "div.flex > h3.font-heading > span.block",
+  "fg": "#ffffff",
+  "need": 3,
+  "size": 39.056,
+  "reasons": [
+   "image"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#ffffff",
+  "ratio": 1.05,
+  "worst": 1,
+  "bgLumRange": [
+   0.09,
+   1
+  ],
+  "msg": "contrast ~1.05 < 3 (pixel-based: image)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 141,
+  "sel": "h3.font-heading > span.block > span.text-secondary-argentinian-blue-85",
+  "fg": "#a4d5f7",
+  "need": 3,
+  "size": 39.056,
+  "reasons": [
+   "image"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#a4d5f7",
+  "ratio": 1,
+  "worst": 1,
+  "bgLumRange": [
+   0.09,
+   0.09
+  ],
+  "msg": "contrast ~1.00 < 3 (pixel-based: image)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 166,
+  "sel": "main.flex-1 > div.inline-svg-landing-search-top > h2.font-heading",
+  "fg": "#4d6fb7",
+  "need": 3,
+  "size": 39.056,
+  "reasons": [
+   "image"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8fa4d2",
+  "ratio": 2.5,
+  "worst": 2.5,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.50 < 3 (pixel-based: image)",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "font-sizes",
+  "count": 7,
+  "max": 6,
+  "sizes": [
+   "14px",
+   "19.2px",
+   "16px",
+   "61.04px",
+   "39.056px",
+   "22.4px",
+   "26px"
+  ],
+  "msg": "7 distinct font sizes (max 6)",
+  "vw": 1280
+ }
+]

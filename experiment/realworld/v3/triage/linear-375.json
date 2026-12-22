@@ -1,0 +1,142 @@
+[
+ {
+  "crop": "crops/linear-375-1.png",
+  "probe": "overflow",
+  "sel": "div._7bwwmq_root > div.Fzcv4W_inset > h1.Text",
+  "verdict": "debatable",
+  "reason": "Hero H1 content 30px taller than its box (animated title-line spans); both lines render cleanly with nothing clipped or overlapping.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-2.png",
+  "probe": "overflow",
+  "sel": "div._1pOi_G_body > div.MwJdiW_logos > a.MR81zG_logosLink",
+  "verdict": "noise",
+  "cause": "marquee",
+  "reason": "Customer logo strip is an intentional mobile marquee whose track is wider than the link box; logos scroll past the edge by design.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-3.png",
+  "probe": "overflow",
+  "sel": "div._7bwwmq_root > section.b-30Va_root > div:nth-of-type(2)",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Decorative app-icon grid in the Integrations illustration deliberately bleeds 16px past the edge; no horizontal page scroll is flagged.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-4.png",
+  "probe": "overflow",
+  "sel": "a.I_mUeq_root > div.Ey56KW_mobileCard > div.ImRUSq_root",
+  "verdict": "debatable",
+  "reason": "Testimonial card logo span is 11px taller than its row, but the logo and name/company render cleanly with no visible spill.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-5.png",
+  "probe": "overflow",
+  "sel": "div.NAY0wa_inner > div.Ey56KW_mobileCard > div.ImRUSq_root",
+  "verdict": "debatable",
+  "reason": "Same testimonial card pattern (Replit logo) 11px taller than its row; nothing visibly cut or overlapping.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-6.png",
+  "probe": "overflow",
+  "sel": "div._3_H5eq_featureLockupLinked > a.qqCMlG_root > span.Text",
+  "verdict": "debatable",
+  "reason": "Arrow after 'Learn more' is 4px taller than its span; no visible effect.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-7.png",
+  "probe": "contrast",
+  "sel": "a.QI8oKG_newFeatureLink > span._1pOi_G_enter > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Grey arrow glyph after the 'Workbench' link (3.45); a decorative icon beside a readable label.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-8.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_project > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Last project label in the mockup is practically invisible (~1.06); the crop box is essentially empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-9.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "'ENG-812' near the bottom of the mockup fade (~1.14); barely visible by design.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-10.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "'Refresh navig...' near the bottom of the mockup fade (~1.14); barely visible by design.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-11.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "'ENG-812' near the bottom of the mockup fade (~1.14); barely visible by design.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-12.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "'Refresh navig...' near the bottom of the mockup fade (~1.14); barely visible by design.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-13.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "'ENG-812' near the bottom of the mockup fade (~1.14); barely visible by design.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-14.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "'Refresh navig...' near the bottom of the mockup fade (~1.14); barely visible by design.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-15.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_project > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Last project label in the mockup is practically invisible (~1.06); the crop box is essentially empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-375-16.png",
+  "probe": "contrast",
+  "sel": "a.qqCMlG_root > span.Text > span",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Grey arrow glyph after 'Learn more' (3.45); a decorative icon beside a readable label.",
+  "carried": "v3b"
+ }
+]

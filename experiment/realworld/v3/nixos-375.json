@@ -1,0 +1,19 @@
+[
+ {
+  "probe": "occluded",
+  "id": 158,
+  "sel": "li.w-full > div.flex > a.flex-0",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 492,
+    "sel": "a#scroll-to-top",
+    "position": "absolute",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "10% covered",
+  "vw": 375,
+  "crop": "crops/nixos-375-1.png"
+ }
+]

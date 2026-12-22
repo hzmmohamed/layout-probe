@@ -1,0 +1,14 @@
+[
+ {
+  "probe": "overflow",
+  "id": 185,
+  "sel": "div.Header-styles__HeaderContentStyled-sc-36071384-1 > div.Header-styles__HeaderLogoContainerStyled-sc-36071384-5 > div.Header-styles__HeaderLogoStyled-sc-36071384-2",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div.Header-styles__HeaderLogoContainerStyled-sc-36071384-5 > div.Header-styles__HeaderLogoStyled-sc-36071384-2 > div",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280,
+  "crop": "crops/bbc-news-1280-1.png"
+ }
+]

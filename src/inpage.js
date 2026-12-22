@@ -34,6 +34,34 @@
     const r = el.getBoundingClientRect();
     return r.width > 0 && r.height > 0;
   }
+  // a11y-only text (sr-only / visually-hidden / skip links parked off-screen)
+  function hiddenVisually(el) {
+    for (let e = el, k = 0; e && e !== document.body && k < 5; e = e.parentElement, k++) {
+      const r = e.getBoundingClientRect();
+      if (r.width <= 1 || r.height <= 1) return true;
+      if (r.right <= 0 || r.bottom <= 0) return true;
+      const cs = getComputedStyle(e);
+      if (/^rect\(0/.test(cs.clip) || /inset\((50|100)%/.test(cs.clipPath)) return true;
+      // icon buttons that keep a text label for screen readers
+      if (parseFloat(cs.fontSize) < 2 || parseFloat(cs.textIndent) <= -999) return true;
+    }
+    const own = getComputedStyle(el);
+    if (/rgba\([^)]*,\s*0\)$/.test(own.color) || own.color === 'transparent') return true;
+    // closed menus / faded-out layers
+    for (let e = el; e; e = e.parentElement) if (parseFloat(getComputedStyle(e).opacity) === 0) return true;
+    return false;
+  }
+  // rotated/skewed/scaled boxes: their layout box is not what is painted
+  function warped(el) {
+    for (let e = el, k = 0; e && k < 6; e = e.parentElement, k++) {
+      const cs = getComputedStyle(e);
+      if (cs.rotate !== 'none' || cs.scale !== 'none') return true;
+      const m = cs.transform.match(/matrix\(([^)]+)\)/);
+      if (m) { const [a, b, c, d] = m[1].split(',').map(parseFloat); if (Math.abs(b) > 1e-3 || Math.abs(c) > 1e-3 || Math.abs(a - 1) > 1e-3 || Math.abs(d - 1) > 1e-3) return true; }
+      if (/matrix3d/.test(cs.transform)) return true;
+    }
+    return false;
+  }
   const hasOwnText = (el) => [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
   const SKIP = new Set(['SCRIPT', 'STYLE', 'HEAD', 'META', 'LINK', 'TITLE', 'NOSCRIPT', 'TEMPLATE', 'svg']);
 
@@ -85,27 +113,73 @@
   function overflow(ts) {
     const out = [];
     const de = document.documentElement;
+    // page-level horizontal scroll is checked on the page as-is: anything causing it is a bug
     if (de.scrollWidth > de.clientWidth + 1) out.push({ probe: 'overflow', id: idOf(de), sel: 'html', axis: 'x', by: de.scrollWidth - de.clientWidth, msg: 'page scrolls horizontally' });
+    // element-level overflow is measured on in-flow content only: positioned and
+    // transformed decorations (popovers, rotated badges, marquees) overhang on purpose.
+    // display:none on abs/fixed and transform:none don't move in-flow layout.
+    const deco = [];
+    for (const el of ts) {
+      const cs = getComputedStyle(el);
+      if (cs.position === 'absolute' || cs.position === 'fixed') deco.push([el, 'abs']);
+      // positioned pseudo-elements (guide lines, glows) count toward scrollWidth too
+      for (const [pe, k] of [['::before', 'pb'], ['::after', 'pa']]) {
+        const ps = getComputedStyle(el, pe);
+        if (ps.content !== 'none' && ps.content !== 'normal' && (ps.position === 'absolute' || ps.position === 'fixed')) el.setAttribute('data-lp-' + k, '');
+      }
+    }
+    for (const [el, k] of deco) el.setAttribute('data-lp-deco', k);
+    const st = document.createElement('style');
+    st.setAttribute('data-lp-overlay', '');
+    st.textContent = '[data-lp-pb]::before,[data-lp-pa]::after{display:none!important}[data-lp-deco="abs"]{display:none!important}[data-lp-deco="tf"]{transform:none!important;translate:none!important;rotate:none!important;scale:none!important;animation:none!important;transition:none!important}';
+    document.head.append(st);
+    try { measure(ts, out); } finally {
+      st.remove();
+      for (const [el] of deco) el.removeAttribute('data-lp-deco');
+      for (const el of document.querySelectorAll('[data-lp-pb],[data-lp-pa]')) { el.removeAttribute('data-lp-pb'); el.removeAttribute('data-lp-pa'); }
+    }
+    return out;
+  }
+  function measure(ts, out) {
+    const de = document.documentElement;
+    const MIN = 3; // sub-3px overhangs are rounding and decoration
     const cand = [];
     for (const el of ts) {
-      if (el === document.body || el === de || !visible(el)) continue;
+      if (el === document.body || el === de || !visible(el) || hiddenVisually(el) || warped(el)) continue;
       const cs = getComputedStyle(el);
       if (cs.display.startsWith('inline') && cs.display !== 'inline-block' && cs.display !== 'inline-flex' && cs.display !== 'inline-grid') continue;
+      if (cs.display.startsWith('table-') || cs.display === 'table') continue; // rowspan/colspan boxes don't map to rows
       if (cs.textOverflow === 'ellipsis' || cs.webkitLineClamp !== 'none') continue; // intentional truncation -> truncated probe
       const dx = el.scrollWidth - el.clientWidth, dy = el.scrollHeight - el.clientHeight;
       const sx = ['auto', 'scroll'].includes(cs.overflowX), sy = ['auto', 'scroll'].includes(cs.overflowY);
       const hits = [];
-      if (dx > 1 && !sx) hits.push(['x', dx, cs.overflowX]);
-      if (dy > 1 && !sy) hits.push(['y', dy, cs.overflowY]);
+      if (dx >= MIN && !sx && cs.overflowX === 'visible') hits.push(['x', dx, cs.overflowX]);
+      // glyph ink poking out of tight line-height is not a layout overflow
+      const inkOnly = dy <= parseFloat(cs.fontSize) * 0.4 && ![...el.children].some((k) => k.getBoundingClientRect().bottom > el.getBoundingClientRect().bottom + 1);
+      // clipped (hidden/clip) overflow is the author's choice; clipped text is the truncated probe's job
+      if (dy >= MIN && !sy && !inkOnly && cs.overflowY === 'visible') hits.push(['y', dy, cs.overflowY]);
       for (const [axis, by, ov] of hits) cand.push({ el, axis, by, clipped: ov !== 'visible' });
     }
     // keep innermost overflowing box per axis (the culprit), drop its overflowing ancestors
     for (const c of cand) {
       if (cand.some((o) => o !== c && o.axis === c.axis && c.el.contains(o.el))) continue;
-      const kid = [...c.el.children].find((k) => {
-        const kr = k.getBoundingClientRect(), pr = c.el.getBoundingClientRect();
-        return c.axis === 'x' ? kr.right > pr.right + 1 || kr.width > c.el.clientWidth + 1 : kr.bottom > pr.bottom + 1;
+      const pr = c.el.getBoundingClientRect();
+      const kids = [...c.el.children].filter((k) => {
+        const kr = k.getBoundingClientRect();
+        return c.axis === 'x' ? kr.right > pr.right + 1 || kr.left < pr.left - 1 || kr.width > c.el.clientWidth + 1 : kr.bottom > pr.bottom + 1;
       });
+      const kcs = kids.map((k) => getComputedStyle(k));
+      // floats hanging out of a non-containing parent: classic float layout, renders fine
+      if (kids.length && kcs.every((k) => k.float !== 'none')) continue;
+      // grid-row gutters: children pulled out by negative margins on purpose
+      if (c.axis === 'x' && kids.length && kcs.every((k) => parseFloat(k.marginLeft) < 0 || parseFloat(k.marginRight) < 0)) {
+        const neg = Math.max(...kcs.map((k) => -Math.min(0, parseFloat(k.marginLeft)) - Math.min(0, parseFloat(k.marginRight))));
+        if (c.by <= neg + 1) continue;
+      }
+      if (kids.some((k) => warped(k))) continue;
+      // overlays marked non-interactive are decoration by the author's own declaration
+      if (kids.length && kcs.every((k) => k.pointerEvents === 'none')) continue;
+      const kid = kids[0];
       out.push({ probe: 'overflow', id: idOf(c.el), sel: selOf(c.el), axis: c.axis, by: c.by, clipped: c.clipped,
         culprit: kid ? selOf(kid) : 'text', msg: `content is ${c.by}px wider/taller than its box`.replace('wider/taller', c.axis === 'x' ? 'wider' : 'taller') });
     }
@@ -153,7 +227,7 @@
   function truncated(ts, o) {
     const out = [];
     for (const el of ts) {
-      if (!visible(el) || !hasOwnText(el) && !el.textContent.trim()) continue;
+      if (!visible(el) || !hasOwnText(el) && !el.textContent.trim() || hiddenVisually(el)) continue;
       const cs = getComputedStyle(el);
       const text = el.textContent.trim();
       // JS truncation: an ellipsis in the DOM text with the full value in title/aria-label
@@ -206,20 +280,34 @@
   function occluded(ts, o) {
     const out = [];
     const vw = innerWidth, vh = innerHeight;
-    const pick = ts.filter((el) => visible(el) && (hasOwnText(el) || el.matches('a,button,input,select,textarea,img,[role=button]')));
+    const pick = ts.filter((el) => visible(el) && !hiddenVisually(el) && (hasOwnText(el) || el.matches('a,button,input,select,textarea,img,[role=button]')));
     for (const el of pick) {
       const r = el.getBoundingClientRect();
       const x0 = Math.max(r.left, 0), x1 = Math.min(r.right, vw), y0 = Math.max(r.top, 0), y1 = Math.min(r.bottom, vh);
       if (x1 - x0 < 1 || y1 - y0 < 1) continue;
       let n = 0, cov = 0; const by = new Map();
-      const NX = 7, NY = 3;
-      for (let i = 0; i < NX; i++) for (let j = 0; j < NY; j++) {
-        const x = x0 + (x1 - x0) * (i + 0.5) / NX, y = y0 + (y1 - y0) * (j + 0.5) / NY;
+      // text: sample at glyph centres (a paragraph wrapping around a float is not covered);
+      // controls/images: a 7x3 grid over the box
+      let pts = [];
+      if (hasOwnText(el)) {
+        const ch = chars(el, 600).filter((c) => c.r > 0 && c.l < vw && c.b > 0 && c.t < vh);
+        const step = Math.max(1, Math.floor(ch.length / 21));
+        for (let i = 0; i < ch.length; i += step) pts.push([(ch[i].l + ch[i].r) / 2, (ch[i].t + ch[i].b) / 2]);
+      }
+      if (!pts.length) for (let i = 0; i < 7; i++) for (let j = 0; j < 3; j++) pts.push([x0 + (x1 - x0) * (i + 0.5) / 7, y0 + (y1 - y0) * (j + 0.5) / 3]);
+      const txt = el.textContent.trim();
+      for (const [x, y] of pts) {
         const stack = document.elementsFromPoint(x, y).filter((e) => !e.closest('[data-lp-overlay]'));
         if (!stack.includes(el)) continue; // clipped away at this point, not occluded
         n++;
         const top = stack[0];
         if (top === el || el.contains(top) || top.contains(el)) continue;
+        // neighbouring inline runs touching (italic overhang, kerning, code tokens) are not occlusion
+        const ts2 = getComputedStyle(top);
+        if (ts2.position === 'static' && ts2.display.startsWith('inline') && top.parentElement && top.parentElement.contains(el)) continue;
+        // a second copy of the same text stacked on top (blend/gradient tricks) is not occlusion
+        if (txt && top.textContent.trim() === txt) continue;
+        if (parseFloat(ts2.opacity) === 0) continue;
         cov++;
         let c = top;
         for (let p = top; p && p !== document.body; p = p.parentElement) if (['fixed', 'sticky', 'absolute'].includes(getComputedStyle(p).position)) { c = p; break; }
@@ -254,7 +342,7 @@
   function contrast(ts, o) {
     const out = [], pixel = [];
     for (const el of ts) {
-      if (!visible(el) || !hasOwnText(el)) continue;
+      if (!visible(el) || !hasOwnText(el) || hiddenVisually(el)) continue;
       const cs = getComputedStyle(el);
       if (parseFloat(cs.opacity) === 0) continue;
       const size = parseFloat(cs.fontSize), bold = parseInt(cs.fontWeight) >= 700;
@@ -283,11 +371,17 @@
         if (e.tagName === 'IMG' || e.tagName === 'VIDEO' || e.tagName === 'CANVAS') reasons.add('image');
         if (es.backdropFilter && es.backdropFilter !== 'none') reasons.add('backdrop-filter');
         if (es.mixBlendMode !== 'normal') reasons.add('blend-mode');
+        for (const pe of ['::before', '::after']) {
+          const ps = getComputedStyle(e, pe);
+          if (ps.content !== 'none' && ps.content !== 'normal' && (ps.backgroundImage !== 'none' || parseColor(ps.backgroundColor)[3] > 0)) reasons.add('pseudo-element');
+        }
         const bg = parseColor(es.backgroundColor);
         if (bg[3] > 0) layers.push(bg);
         if (bg[3] >= 1 || reasons.size) break;
       }
+      if (!reasons.size && !layers.some((l) => l[3] >= 1)) reasons.add('no-opaque-background');
       const base = { probe: 'contrast', id: idOf(el), sel: selOf(el), fg: hex(fg), need, size };
+      if (fg[3] < 1) base.fgAlpha = Math.round(fg[3] * 100) / 100; // e.g. oklab(... / 0.5): composited per pixel later
       if (reasons.size) { pixel.push({ ...base, reasons: [...reasons] }); continue; }
       let bg = [255, 255, 255, 1];
       for (let i = layers.length - 1; i >= 0; i--) bg = over(layers[i], bg);
@@ -328,7 +422,8 @@
     const res = [];
     const P = o.probes;
     if (P.includes('overflow')) res.push(...overflow(ts));
-    if (P.includes('lines')) res.push(...lineProbe(ts, o));
+    // house rule: runs when configured, or when asked for explicitly on a selector
+    if (P.includes('lines') && (o.maxLines || o.explicit)) res.push(...lineProbe(ts, { ...o, maxLines: o.maxLines || 2 }));
     if (P.includes('truncated')) res.push(...truncated(ts, o));
     if (P.includes('occluded')) res.push(...occluded(ts, o));
     let pixel = [];

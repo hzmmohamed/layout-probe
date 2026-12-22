@@ -1,0 +1,18 @@
+[
+ {
+  "crop": "crops/nixos-375-1.png",
+  "probe": "occluded",
+  "sel": "div.my-2 > a.grid > img.col-start-1",
+  "verdict": "noise",
+  "cause": "wrong-hit-test",
+  "reason": "NixOS logo in the sticky header is fully visible; the hit-test returned its own header container (likely pointer-events/stacking), not a real cover."
+ },
+ {
+  "crop": "crops/nixos-375-2.png",
+  "probe": "occluded",
+  "sel": "li.w-full > div.flex > a.flex-0",
+  "verdict": "noise",
+  "cause": "hidden-overlay",
+  "reason": "Download button is fully visible; the scroll-to-top control that \"covers\" it is not shown at the top of the page."
+ }
+]

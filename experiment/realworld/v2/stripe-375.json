@@ -1,0 +1,260 @@
+[
+ {
+  "probe": "overflow",
+  "id": 448,
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "msg": "content is 4px taller than its box",
+  "count": 2,
+  "ids": [
+   448,
+   452
+  ],
+  "vw": 375,
+  "crop": "crops/stripe-375-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 489,
+  "sel": "div.logo-carousel > div.logo-carousel__marquee-container > ul.logo-carousel__marquee",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div.logo-carousel__marquee-container > ul.logo-carousel__marquee > li.logo-carousel__item",
+  "msg": "content is 4px taller than its box",
+  "vw": 375,
+  "crop": "crops/stripe-375-2.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 1517,
+  "sel": "section.hds-color-mode > div.section-container > div.section-row",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.section-container > div.section-row > div.stats-section__stats-list",
+  "msg": "content is 16px wider than its box",
+  "vw": 375,
+  "crop": "crops/stripe-375-3.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 1895,
+  "sel": "div.section-row > section.section-row > section.startups-carousel",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "section.section-row > section.startups-carousel > div.carousel__section-container",
+  "msg": "content is 16px wider than its box",
+  "vw": 375,
+  "crop": "crops/stripe-375-4.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 2384,
+  "sel": "div.testimonial-carousel-container > div.testimonial-carousel__navigation-customers > div.testimonial-carousel__navigation-customers-inner",
+  "axis": "x",
+  "by": 343,
+  "clipped": false,
+  "culprit": "div.testimonial-carousel__navigation-customers > div.testimonial-carousel__navigation-customers-inner > button.hds-button",
+  "msg": "content is 343px wider than its box",
+  "vw": 375,
+  "crop": "crops/stripe-375-5.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 2639,
+  "sel": "div.section-row > section.section-row > div.events-mobile-carousel",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "section.section-row > div.events-mobile-carousel > div.carousel__section-container",
+  "msg": "content is 16px wider than its box",
+  "vw": 375,
+  "crop": "crops/stripe-375-6.png"
+ },
+ {
+  "probe": "truncated",
+  "id": 800,
+  "sel": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__inner > div.modular-solutions-bento-card__content",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Pay RoasteryCartsy bezahlenShowflix に支払うPay Roastery$5.46€26",
+  "hidden": "カード¥5,000¥5,000Mocha Latte$5.50Loyalty (10% off)-$0.55Tax$0.",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".38\"); truncate in the middle or start",
+  "vw": 375,
+  "crop": "crops/stripe-375-7.png"
+ },
+ {
+  "probe": "truncated",
+  "id": 941,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input",
+  "kind": "clip",
+  "side": "end",
+  "visible": "jane.diaz@stripe.com",
+  "hidden": "damian.michelfelder@example.comtaro.yamada@example.comjane.d",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".com\"); truncate in the middle or start",
+  "vw": 375,
+  "crop": "crops/stripe-375-8.png"
+ },
+ {
+  "probe": "truncated",
+  "id": 1110,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Electric Kettle withTemperatureControl$150.00",
+  "hidden": "UnverzichtbarerHoodieMarineblauMittel€41.70ストリーミング月次サブスクリプショ",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".00\"); truncate in the middle or start",
+  "vw": 375,
+  "crop": "crops/stripe-375-9.png"
+ },
+ {
+  "probe": "truncated",
+  "id": 1154,
+  "sel": "div.payments-graphic__checkout-payment-table > div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block",
+  "kind": "clip",
+  "side": "end",
+  "visible": "$150.00",
+  "hidden": "€41.70¥1,886$150.00",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".00\"); truncate in the middle or start",
+  "count": 3,
+  "ids": [
+   1154,
+   1167,
+   1188
+  ],
+  "vw": 375,
+  "crop": "crops/stripe-375-10.png"
+ },
+ {
+  "probe": "occluded",
+  "id": 449,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 453,
+    "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+    "position": "static",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 375,
+  "crop": "crops/stripe-375-11.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 1099,
+  "sel": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(1)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "count": 4,
+  "ids": [
+   1099,
+   1100,
+   1101,
+   1102
+  ],
+  "vw": 375,
+  "crop": "crops/stripe-375-12.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 1310,
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 9.42,
+  "bg": "#ffffff",
+  "ratio": 1,
+  "msg": "contrast 1.00 < 4.5",
+  "count": 4,
+  "ids": [
+   1310,
+   1315,
+   1320,
+   1325
+  ],
+  "vw": 375,
+  "crop": "crops/stripe-375-13.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 417,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(2)",
+  "fg": "#061b31",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#826eb3",
+  "ratio": 1.97,
+  "worst": 1.97,
+  "bgLumRange": [
+   0.426,
+   0.454
+  ],
+  "msg": "contrast ~1.97 < 4.5 (pixel-based: blend-mode)",
+  "vw": 375,
+  "crop": "crops/stripe-375-14.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 453,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "fg": "#2d2564",
+  "need": 3,
+  "size": 34,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#592cc0",
+  "ratio": 2.02,
+  "worst": 1,
+  "bgLumRange": [
+   0.377,
+   0.607
+  ],
+  "msg": "contrast ~2.02 < 3 (pixel-based: blend-mode)",
+  "vw": 375,
+  "crop": "crops/stripe-375-15.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 906,
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "backdrop-filter"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8d99a9",
+  "ratio": 2.86,
+  "worst": 2.86,
+  "bgLumRange": [
+   0.989,
+   0.989
+  ],
+  "msg": "contrast ~2.86 < 4.5 (pixel-based: backdrop-filter)",
+  "vw": 375,
+  "crop": "crops/stripe-375-16.png"
+ }
+]

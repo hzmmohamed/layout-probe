@@ -1,0 +1,50 @@
+[
+ {
+  "probe": "overflow",
+  "id": 380,
+  "sel": "div.IndexCard-styles__IndexCardStyled-sc-3a0d8802-0 > div.Grid-styles__GridStyled-sc-70d90311-0 > div.GridItem-styles__GridItemStyled-sc-6cc20e4a-0",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.Grid-styles__GridStyled-sc-70d90311-0 > div.GridItem-styles__GridItemStyled-sc-6cc20e4a-0 > div.London-styles__LondonMediaStyled-sc-269f9f6d-3",
+  "msg": "content is 16px wider than its box",
+  "count": 4,
+  "ids": [
+   380,
+   575,
+   786,
+   1028
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1241,
+  "sel": "footer#bbc-footer > section.LanguageDropdown-styles__LanguageDropDownSectionStyled-sc-bc6bb5-0 > div.LanguageDropdown-styles__LanguageDropdownWrapperStyled-sc-bc6bb5-1",
+  "axis": "y",
+  "by": 57,
+  "clipped": false,
+  "culprit": "section.LanguageDropdown-styles__LanguageDropDownSectionStyled-sc-bc6bb5-0 > div.LanguageDropdown-styles__LanguageDropdownWrapperStyled-sc-bc6bb5-1 > div.LanguageDropdown-styles__DropdownContentWrapperStyled-sc-bc6bb5-4",
+  "msg": "content is 57px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1343,
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "axis": "y",
+  "by": 14,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 14px taller than its box",
+  "count": 6,
+  "ids": [
+   1343,
+   1346,
+   1349,
+   1352,
+   1355
+  ],
+  "vw": 375
+ }
+]

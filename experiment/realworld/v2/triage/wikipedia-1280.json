@@ -1,0 +1,153 @@
+[
+  {
+    "crop": "crops/wikipedia-1280-1.png",
+    "probe": "overflow",
+    "sel": "header.vector-header > div.vector-header-start > nav.vector-main-menu-landmark",
+    "verdict": "debatable",
+    "reason": "Header widget box is ~12px narrower than its dropdown/button content, but nothing visibly spills or collides."
+  },
+  {
+    "crop": "crops/wikipedia-1280-2.png",
+    "probe": "overflow",
+    "sel": "li#toc-mw-content-text > a.vector-toc-link",
+    "verdict": "debatable",
+    "reason": "TOC '(Top)' text block is 16px wider than its link box; nothing visibly cut or colliding."
+  },
+  {
+    "crop": "crops/wikipedia-1280-3.png",
+    "probe": "overflow",
+    "sel": "main#content > header.mw-body-header",
+    "verdict": "debatable",
+    "reason": "Title header 12px narrower than the language button content; no visible spill at 1280."
+  },
+  {
+    "crop": "crops/wikipedia-1280-4.png",
+    "probe": "overflow",
+    "sel": "main#content > div.vector-page-toolbar > div.vector-page-toolbar-container",
+    "verdict": "debatable",
+    "reason": "Toolbar container 8px narrower than right-navigation; tabs and kebab render cleanly."
+  },
+  {
+    "crop": "crops/wikipedia-1280-5.png",
+    "probe": "overflow",
+    "sel": "li#ca-bookmark",
+    "verdict": "debatable",
+    "reason": "Bookmark tab 6px taller than its box; the blue indicator dot hangs over the underline, harmless."
+  },
+  {
+    "crop": "crops/wikipedia-1280-6.png",
+    "probe": "overflow",
+    "sel": "section#mwAQ",
+    "verdict": "noise",
+    "cause": "float-layout",
+    "reason": "Lead section box is shorter than the floated infobox, which intentionally extends past it; standard float layout."
+  },
+  {
+    "crop": "crops/wikipedia-1280-7.png",
+    "probe": "overflow",
+    "sel": "tr#mw1w",
+    "verdict": "noise",
+    "cause": "table-rowspan",
+    "reason": "Row box is shorter than a rowspan description cell that legitimately continues into the following rows; table renders correctly."
+  },
+  {
+    "crop": "crops/wikipedia-1280-8.png",
+    "probe": "overflow",
+    "sel": "tr#mw5Q",
+    "verdict": "noise",
+    "cause": "table-rowspan",
+    "reason": "Row box is shorter than a rowspan description cell that legitimately continues into the following rows; table renders correctly."
+  },
+  {
+    "crop": "crops/wikipedia-1280-9.png",
+    "probe": "overflow",
+    "sel": "tr#mw7Q",
+    "verdict": "noise",
+    "cause": "table-rowspan",
+    "reason": "Row box is shorter than a rowspan description cell that legitimately continues into the following rows; table renders correctly."
+  },
+  {
+    "crop": "crops/wikipedia-1280-10.png",
+    "probe": "overflow",
+    "sel": "a#mwBYg",
+    "verdict": "noise",
+    "cause": "inline-box",
+    "reason": "Inline <a> wrapping a block thumbnail (blank/lazy at 375) is shorter than the image; normal inline-box geometry, nothing spills visibly."
+  },
+  {
+    "crop": "crops/wikipedia-1280-11.png",
+    "probe": "overflow",
+    "sel": "a#mwBmU",
+    "verdict": "noise",
+    "cause": "inline-box",
+    "reason": "Inline <a> wrapping a block thumbnail (blank/lazy at 375) is shorter than the image; normal inline-box geometry, nothing spills visibly."
+  },
+  {
+    "crop": "crops/wikipedia-1280-12.png",
+    "probe": "overflow",
+    "sel": "footer#footer",
+    "verdict": "noise",
+    "cause": "float-layout",
+    "reason": "Footer box does not contain the floated footer-icons list; footer renders normally with the badges in place."
+  },
+  {
+    "crop": "crops/wikipedia-1280-13.png",
+    "probe": "occluded",
+    "sel": "label#p-lang-btn-label > span.vector-dropdown-label-text",
+    "verdict": "noise",
+    "cause": "invisible-overlay",
+    "reason": "'99 languages' label is covered only by the transparent checkbox input that implements the CSS-only dropdown; text is fully visible."
+  },
+  {
+    "crop": "crops/wikipedia-1280-14.png",
+    "probe": "occluded",
+    "sel": "p#mwEg",
+    "verdict": "noise",
+    "cause": "float-wrap",
+    "reason": "Paragraph's block box extends under the floated infobox but its text wraps around the float; no text is covered."
+  },
+  {
+    "crop": "crops/wikipedia-1280-15.png",
+    "probe": "occluded",
+    "sel": "p#mwJw",
+    "verdict": "noise",
+    "cause": "float-wrap",
+    "reason": "Paragraph's block box extends under the floated infobox but its text wraps around the float; no text is covered."
+  },
+  {
+    "crop": "crops/wikipedia-1280-16.png",
+    "probe": "occluded",
+    "sel": "p#mwMw",
+    "verdict": "noise",
+    "cause": "float-wrap",
+    "reason": "Paragraph's block box extends under the floated infobox but its text wraps around the float; no text is covered."
+  },
+  {
+    "crop": "crops/wikipedia-1280-17.png",
+    "probe": "contrast",
+    "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+    "verdict": "real",
+    "reason": "Navbox [show] toggle text #36c on #ccf measures 3.49:1, a genuine WCAG AA failure on small readable text (crop label covers the instance, neighbours visible)."
+  },
+  {
+    "crop": "crops/wikipedia-1280-18.png",
+    "probe": "contrast",
+    "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+    "verdict": "real",
+    "reason": "Navbox [show] toggle #36c on #ddf at 4.05:1, below 4.5 for 14px text (label obscures the instance; colours consistent with neighbours)."
+  },
+  {
+    "crop": "crops/wikipedia-1280-19.png",
+    "probe": "contrast",
+    "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+    "verdict": "real",
+    "reason": "Navbox group links #36c on #e6e6ff at 4.38:1; narrow but genuine WCAG AA failure on small text."
+  },
+  {
+    "crop": "crops/wikipedia-1280-20.png",
+    "probe": "contrast",
+    "sel": "ul > li:nth-of-type(1) > a.new",
+    "verdict": "real",
+    "reason": "Red (nonexistent-page) V/T/E link #bf3c2c on #ddf at 4.07:1, small text below AA."
+  }
+]

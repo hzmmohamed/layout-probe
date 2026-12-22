@@ -1,0 +1,82 @@
+[
+ {
+  "crop": "crops/gov-uk-375-1.png",
+  "probe": "overflow",
+  "sel": "div#global-cookie-message > div.govuk-cookie-banner__message",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Cookie banner renders cleanly; govuk-grid-row uses the standard -15px gutter margins, nothing spills visibly."
+ },
+ {
+  "crop": "crops/gov-uk-375-2.png",
+  "probe": "overflow",
+  "sel": "div.gem-c-layout-super-navigation-header__nav-wrapper > div.gem-c-layout-super-navigation-header__container > nav.gem-c-layout-super-navigation-header__content",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Header bar (logo, Menu, search) looks intact; the 15px is the grid-row negative gutter."
+ },
+ {
+  "crop": "crops/gov-uk-375-3.png",
+  "probe": "overflow",
+  "sel": "main#content > header.homepage-header > div.govuk-width-container",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Hero heading and search box sit correctly inside the blue band; grid-row gutter only."
+ },
+ {
+  "crop": "crops/gov-uk-375-4.png",
+  "probe": "overflow",
+  "sel": "main#content > section.homepage-section > div.govuk-width-container",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Popular links list displays normally; grid-row negative margins cause the measurement."
+ },
+ {
+  "crop": "crops/gov-uk-375-5.png",
+  "probe": "overflow",
+  "sel": "div.govuk-grid-row > div.govuk-grid-column-full > section.homepage-section",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Services section looks fine; nested govuk-grid-row gutter produces the 6px."
+ },
+ {
+  "crop": "crops/gov-uk-375-6.png",
+  "probe": "overflow",
+  "sel": "main#content > div.govuk-width-container > div.border-top-blue-from-desktop",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Government activity list renders normally; grid-row gutter."
+ },
+ {
+  "crop": "crops/gov-uk-375-7.png",
+  "probe": "overflow",
+  "sel": "html.govuk-template > body.gem-c-layout-for-public > div.govuk-width-container",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Feedback bar (Yes/No, Report a problem) is laid out correctly; no visible spill."
+ },
+ {
+  "crop": "crops/gov-uk-375-8.png",
+  "probe": "overflow",
+  "sel": "body.gem-c-layout-for-public > footer.gem-c-layout-footer > div.govuk-width-container",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Footer link list renders normally; footer navigation uses grid gutters."
+ },
+ {
+  "crop": "crops/gov-uk-375-9.png",
+  "probe": "truncated",
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "verdict": "noise",
+  "cause": "icon-label-hidden",
+  "reason": "Search submit is a magnifier icon button; the \"Search GOV.UK\" label is intentionally visually hidden."
+ },
+ {
+  "crop": "crops/gov-uk-375-10.png",
+  "probe": "contrast",
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "verdict": "noise",
+  "cause": "icon-label-hidden",
+  "reason": "Contrast measured on the visually hidden button label; the visible icon is #1d70b8 on #d2e2f1 (3.9:1, passes 3:1 for graphics)."
+ }
+]

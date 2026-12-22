@@ -1,0 +1,258 @@
+[
+ {
+  "crop": "crops/linear-1280-1.png",
+  "probe": "overflow",
+  "sel": "div._7bwwmq_root > div.Fzcv4W_inset > h1.Text",
+  "verdict": "debatable",
+  "reason": "Hero H1 content 30px taller than its box; crop shows both title lines rendering cleanly with nothing overlapping.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-2.png",
+  "probe": "overflow",
+  "sel": "div.Ey56KW_customerCards > a.Ey56KW_customerCard > div.ImRUSq_root",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Customer-card logo overflow; the crop lands at the page's top-left corner with no outlined box, so the element is off-screen or hidden in a carousel.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-3.png",
+  "probe": "overflow",
+  "sel": "div._3_H5eq_featureLockupLinked > a.qqCMlG_root > span.Text",
+  "verdict": "debatable",
+  "reason": "Same arrow 4px taller than its span; no visible effect.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-4.png",
+  "probe": "overflow",
+  "sel": "div.Ey56KW_footer > a.qqCMlG_root > span.Text",
+  "verdict": "debatable",
+  "reason": "Same footer arrow 4px taller; no visible effect.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-5.png",
+  "probe": "occluded",
+  "sel": "div.bur6nq_panel > div.bur6nq_project > p.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "'Improvements to the trip summary' is covered by the composer panel in the hero product mockup; the layering is a deliberate illustration.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-6.png",
+  "probe": "contrast",
+  "sel": "a.QI8oKG_newFeatureLink > span._1pOi_G_enter > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Grey arrow glyph after 'Workbench' (3.45); the arrow is a decorative icon beside a readable label.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-7.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-8.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > button.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Favorites' in the mockup sidebar at ~4.05: readable, illustrative mockup text.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-9.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_collapse > span.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Staff notes' in the mockup sidebar at ~3.98: readable, illustrative mockup text.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-10.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-11.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-12.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-13.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-14.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-15.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-16.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-17.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.bur6nq_teamRow > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Team row fading out at the bottom of the mockup (~1.80); the crop box is empty.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-18.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_nested > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Nested sidebar item practically invisible in the fade (~1.07).",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-19.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_nested > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Nested sidebar item practically invisible in the fade (~1.07).",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-20.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_nested > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Nested sidebar item practically invisible in the fade (~1.07).",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-21.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_nested > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Nested sidebar item practically invisible in the fade (~1.07).",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-22.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_project > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-23.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-24.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-25.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-26.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-27.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-28.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/linear-1280-29.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_project > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box.",
+  "carried": "v3b"
+ }
+]

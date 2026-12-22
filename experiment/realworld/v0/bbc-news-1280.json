@@ -1,0 +1,1264 @@
+[
+ {
+  "probe": "overflow",
+  "id": 163,
+  "sel": "div#edr_lwrap_first",
+  "axis": "y",
+  "by": 3,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 3px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 188,
+  "sel": "div.Header-styles__HeaderContentStyled-sc-36071384-1 > div.Header-styles__HeaderLogoContainerStyled-sc-36071384-5 > div.Header-styles__HeaderLogoStyled-sc-36071384-2",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div.Header-styles__HeaderLogoContainerStyled-sc-36071384-5 > div.Header-styles__HeaderLogoStyled-sc-36071384-2 > div",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 755,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 767,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 779,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 791,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 803,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 962,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 971,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 980,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 989,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 998,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1007,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1016,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1025,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1034,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1043,
+  "sel": "a.Anchor-styles__AnchorStyled-sc-651d33db-0 > div.Cambridge-styles__CardStyled-sc-1c596b85-0 > span.Cambridge-styles__OrderLabelStyled-sc-1c596b85-1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1275,
+  "sel": "footer#bbc-footer > section.LanguageDropdown-styles__LanguageDropDownSectionStyled-sc-bc6bb5-0 > div.LanguageDropdown-styles__LanguageDropdownWrapperStyled-sc-bc6bb5-1",
+  "axis": "y",
+  "by": 73,
+  "clipped": false,
+  "culprit": "section.LanguageDropdown-styles__LanguageDropDownSectionStyled-sc-bc6bb5-0 > div.LanguageDropdown-styles__LanguageDropdownWrapperStyled-sc-bc6bb5-1 > div.LanguageDropdown-styles__DropdownContentWrapperStyled-sc-bc6bb5-4",
+  "msg": "content is 73px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1377,
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1380,
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1383,
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1386,
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1389,
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1392,
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "axis": "y",
+  "by": 20,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 429,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "US Congress passes AI",
+   "chip export",
+   "restrictions in wake of",
+   "Nvidia scandal"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 449,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "'They want to traumatise a",
+   "generation': Iranians tell of",
+   "escalating torture and executions"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 463,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Seven of the biggest scientific",
+   "discoveries this year - and an",
+   "exclusive reveal"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 477,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "US Federal Trade Commission sues",
+   "Roblox and its CEO for 'empty",
+   "promises' over child safety claims"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 502,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 5,
+  "max": 2,
+  "breaks": [
+   "Hundreds of US",
+   "flight delays and",
+   "cancellations as winter",
+   "storm threatens",
+   "Christmas travel"
+  ],
+  "msg": "wraps to 5 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 517,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "New Israeli PM Eisenkot",
+   "to meet Trump for first",
+   "time, with Iran high on",
+   "agenda"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 535,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Sixth man jailed for",
+   "sexual abuse of Joanne",
+   "Young"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 557,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Watch: Winter solstice",
+   "sunrise celebrations at",
+   "Stonehenge"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 570,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Bodycam shows parents",
+   "pleading with boy, 14, to",
+   "talk about murdering",
+   "teenager"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 584,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Top Democrat says a US",
+   "invasion of Cuba would be",
+   "an 'invitation to disaster'"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 591,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "India bans foreigners from",
+   "joining anti-government",
+   "protests"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 598,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Singapore jails man who",
+   "punched passenger for",
+   "reclining seat on flight"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 631,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Inside the fight to stop",
+   "Ebola spreading in DR",
+   "Congo"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 665,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "'I outgrew Canada': Some Africans",
+   "are moving back home - but it's not",
+   "always easy"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 679,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "'I even got into his van': How I",
+   "spotted the signs of a scam before",
+   "handing over any cash"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 715,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Hydropower project threatens one",
+   "of India's richest biodiversity",
+   "hotspots"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 761,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Watch: Winter",
+   "solstice celebrations at",
+   "Stonehenge"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 773,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "SpaceX successfully",
+   "catches booster after",
+   "Starship rocket launch"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 785,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Inside the fight to",
+   "stop Ebola spreading in",
+   "DR Congo"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 797,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Watch: Destruction",
+   "as tornadoes hit",
+   "southern US states"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 809,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Moment woman calls",
+   "999 for 'giant spider' near",
+   "child's bedroom"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 838,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 5,
+  "max": 2,
+  "breaks": [
+   "UN Security Council",
+   "backs caretaker",
+   "secretary general after",
+   "deadlock to pick new",
+   "leader"
+  ],
+  "msg": "wraps to 5 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 858,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Trump Accounts: Elon Musk's",
+   "SpaceX gives millions of shares to",
+   "kids"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 886,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Large mosaic unearthed at school",
+   "where Aristotle taught Alexander",
+   "the Great"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 965,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Sixth man jailed for",
+   "sexual abuse of Joanne",
+   "Young"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 983,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Seven of the biggest",
+   "scientific discoveries this",
+   "year - and an exclusive",
+   "reveal"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 992,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "'They want to traumatise",
+   "a generation': Iranians",
+   "tell of escalating torture",
+   "and executions"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1001,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Why Canada is asking",
+   "citizens to keep cash on",
+   "hand"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1010,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Top Democrat says a US",
+   "invasion of Cuba would",
+   "be an 'invitation to",
+   "disaster'"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1019,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Trump Accounts: Elon",
+   "Musk's SpaceX gives",
+   "millions of shares to kids"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1028,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "New Israeli PM Eisenkot",
+   "to meet Trump for first",
+   "time, with Iran high on",
+   "agenda"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1037,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Singapore jails man who",
+   "punched passenger for",
+   "reclining seat on flight"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1046,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "'I outgrew Canada': Some",
+   "Africans are moving",
+   "back home - but it's not",
+   "always easy"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1076,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Man Utd target",
+   "Watkins has 'no",
+   "interest' in Premier",
+   "League return"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1182,
+  "sel": "div.IndexCardHeading-styles__TitleGravityWrapper-sc-c7d910a6-1 > div.IndexCardHeading-styles__TitleWrapperStyled-sc-c7d910a6-0 > h2.IndexCardHeading-styles__CardHeadlineStyled-sc-c7d910a6-3",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "The teenager capped by three",
+   "countries and tipped to replace",
+   "Kane"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "font-sizes",
+  "count": 9,
+  "max": 6,
+  "sizes": [
+   "16px",
+   "14px",
+   "12px",
+   "10px",
+   "28px",
+   "18px",
+   "15px",
+   "32px",
+   "24px"
+  ],
+  "msg": "9 distinct font sizes (max 6)",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 166,
+  "sel": "div#__next > div.app",
+  "axis": "y",
+  "gap": 120,
+  "between": [
+   393,
+   1215
+  ],
+  "msg": "120px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 394,
+  "sel": "main#bbc-main > article.IndexPage-styles__IndexPageArticleStyled-sc-1de4b86e-0",
+  "axis": "y",
+  "gap": 889.8,
+  "between": [
+   403,
+   561
+  ],
+  "msg": "889.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 394,
+  "sel": "main#bbc-main > article.IndexPage-styles__IndexPageArticleStyled-sc-1de4b86e-0",
+  "axis": "y",
+  "gap": 914.3,
+  "between": [
+   561,
+   739
+  ],
+  "msg": "914.3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 394,
+  "sel": "main#bbc-main > article.IndexPage-styles__IndexPageArticleStyled-sc-1de4b86e-0",
+  "axis": "y",
+  "gap": 892.3,
+  "between": [
+   741,
+   946
+  ],
+  "msg": "892.3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 394,
+  "sel": "main#bbc-main > article.IndexPage-styles__IndexPageArticleStyled-sc-1de4b86e-0",
+  "axis": "y",
+  "gap": 950.3,
+  "between": [
+   948,
+   1188
+  ],
+  "msg": "950.3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 431,
+  "sel": "a.London-styles__LondonTextAreaAnchorStyled-sc-269f9f6d-2 > div.London-styles__LondonTextAreaStyled-sc-269f9f6d-1 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   432,
+   433
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 451,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   452,
+   453
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 465,
+  "sel": "div.Manchester-styles__CardStyled-sc-5c1d085b-1 > div.Manchester-styles__TextWrapperStyled-sc-5c1d085b-2 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   466,
+   467
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 479,
+  "sel": "div.Manchester-styles__CardStyled-sc-5c1d085b-1 > div.Manchester-styles__TextWrapperStyled-sc-5c1d085b-2 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   480,
+   481
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 519,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   520,
+   521
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 537,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   538,
+   539
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 633,
+  "sel": "a.London-styles__LondonTextAreaAnchorStyled-sc-269f9f6d-2 > div.London-styles__LondonTextAreaStyled-sc-269f9f6d-1 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   634,
+   635
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 653,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   654,
+   655
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 667,
+  "sel": "div.Manchester-styles__CardStyled-sc-5c1d085b-1 > div.Manchester-styles__TextWrapperStyled-sc-5c1d085b-2 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   668,
+   669
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 681,
+  "sel": "div.Manchester-styles__CardStyled-sc-5c1d085b-1 > div.Manchester-styles__TextWrapperStyled-sc-5c1d085b-2 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   682,
+   683
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 699,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   700,
+   701
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 717,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   718,
+   719
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 735,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   736,
+   737
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 840,
+  "sel": "a.London-styles__LondonTextAreaAnchorStyled-sc-269f9f6d-2 > div.London-styles__LondonTextAreaStyled-sc-269f9f6d-1 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   841,
+   842
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 860,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   861,
+   862
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 874,
+  "sel": "div.Manchester-styles__CardStyled-sc-5c1d085b-1 > div.Manchester-styles__TextWrapperStyled-sc-5c1d085b-2 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   875,
+   876
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 888,
+  "sel": "div.Manchester-styles__CardStyled-sc-5c1d085b-1 > div.Manchester-styles__TextWrapperStyled-sc-5c1d085b-2 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   889,
+   890
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 906,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   907,
+   908
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 924,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   925,
+   926
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 942,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   943,
+   944
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1078,
+  "sel": "a.London-styles__LondonTextAreaAnchorStyled-sc-269f9f6d-2 > div.London-styles__LondonTextAreaStyled-sc-269f9f6d-1 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1079,
+   1080
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1099,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1100,
+   1101
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1113,
+  "sel": "div.Manchester-styles__CardStyled-sc-5c1d085b-1 > div.Manchester-styles__TextWrapperStyled-sc-5c1d085b-2 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1114,
+   1115
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1127,
+  "sel": "div.Manchester-styles__CardStyled-sc-5c1d085b-1 > div.Manchester-styles__TextWrapperStyled-sc-5c1d085b-2 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1128,
+   1129
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1146,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1147,
+   1148
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1165,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1166,
+   1167
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1184,
+  "sel": "div.Dundee-styles__CardStyled-sc-50abbc98-1 > div.Grid-styles__GridStyled-sc-772acff9-0 > div.IndexCardMetadata-styles__MetadataStyled-sc-10966952-0",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1185,
+   1186
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1216,
+  "sel": "footer#bbc-footer",
+  "axis": "y",
+  "gap": 29,
+  "between": [
+   1217,
+   1223
+  ],
+  "msg": "29px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1216,
+  "sel": "footer#bbc-footer",
+  "axis": "y",
+  "gap": 21,
+  "between": [
+   1223,
+   1274
+  ],
+  "msg": "21px gap is not on the spacing scale",
+  "vw": 1280
+ }
+]

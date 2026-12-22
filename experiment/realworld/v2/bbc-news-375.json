@@ -1,0 +1,41 @@
+[
+ {
+  "probe": "overflow",
+  "id": 369,
+  "sel": "div.IndexCard-styles__IndexCardStyled-sc-3a0d8802-0 > div.Grid-styles__GridStyled-sc-70d90311-0 > div.GridItem-styles__GridItemStyled-sc-6cc20e4a-0",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.Grid-styles__GridStyled-sc-70d90311-0 > div.GridItem-styles__GridItemStyled-sc-6cc20e4a-0 > div.London-styles__LondonMediaStyled-sc-269f9f6d-3",
+  "msg": "content is 16px wider than its box",
+  "count": 4,
+  "ids": [
+   369,
+   564,
+   775,
+   1017
+  ],
+  "vw": 375,
+  "crop": "crops/bbc-news-375-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 1332,
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "axis": "y",
+  "by": 14,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 14px taller than its box",
+  "count": 6,
+  "ids": [
+   1332,
+   1335,
+   1338,
+   1341,
+   1344
+  ],
+  "vw": 375,
+  "crop": "crops/bbc-news-375-2.png"
+ }
+]

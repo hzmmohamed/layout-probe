@@ -1,0 +1,56 @@
+[
+  {
+    "crop": "crops/github-repo-1280-1.png",
+    "probe": "overflow",
+    "sel": "nav.Nav__rJ6HZw > ul.List__Rak7Mk > li:nth-of-type(1)",
+    "verdict": "noise",
+    "cause": "hidden-menu",
+    "reason": "Top-nav item counted its closed dropdown panel container; crop shows only the button, nothing spilling."
+  },
+  {
+    "crop": "crops/github-repo-1280-2.png",
+    "probe": "overflow",
+    "sel": "nav.Nav__rJ6HZw > ul.List__Rak7Mk > li:nth-of-type(2)",
+    "verdict": "noise",
+    "cause": "hidden-menu",
+    "reason": "Top-nav item counted its closed dropdown panel container; crop shows only the button, nothing spilling."
+  },
+  {
+    "crop": "crops/github-repo-1280-3.png",
+    "probe": "overflow",
+    "sel": "nav.Nav__rJ6HZw > ul.List__Rak7Mk > li:nth-of-type(3)",
+    "verdict": "noise",
+    "cause": "hidden-menu",
+    "reason": "Top-nav item counted its closed dropdown panel container; crop shows only the button, nothing spilling."
+  },
+  {
+    "crop": "crops/github-repo-1280-4.png",
+    "probe": "overflow",
+    "sel": "nav.Nav__rJ6HZw > ul.List__Rak7Mk > li:nth-of-type(4)",
+    "verdict": "noise",
+    "cause": "hidden-menu",
+    "reason": "Top-nav item counted its closed dropdown panel container; crop shows only the button, nothing spilling."
+  },
+  {
+    "crop": "crops/github-repo-1280-5.png",
+    "probe": "overflow",
+    "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+    "verdict": "debatable",
+    "reason": "Repo underline-nav tab text box is 8px taller than the link box; tab renders cleanly, no visible spill."
+  },
+  {
+    "crop": "crops/github-repo-1280-6.png",
+    "probe": "truncated",
+    "sel": "td.react-directory-row-commit-cell > div > div.react-directory-commit-message",
+    "verdict": "debatable",
+    "reason": "Commit message in file list is end-ellipsised, hiding a version number; standard GitHub truncation with full text a click away."
+  },
+  {
+    "crop": "crops/github-repo-1280-7.png",
+    "probe": "occluded",
+    "sel": "span.pc-AvatarStack--variant > div.pc-AvatarStackBody > img.pc-AvatarItem",
+    "verdict": "noise",
+    "cause": "avatar-stack",
+    "reason": "Avatar is 'covered' by its own absolutely positioned AvatarStack wrapper; the avatar is fully visible."
+  }
+]

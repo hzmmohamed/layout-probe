@@ -1,0 +1,1245 @@
+[
+ {
+  "probe": "overflow",
+  "id": 378,
+  "sel": "nav#navigation-menu > button.hds-ui-button",
+  "axis": "x",
+  "by": 12,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 414,
+  "sel": "div.hero-section__layout-grid > div.hero-section__eyebrow > span.hero-section__eyebrow-value",
+  "axis": "y",
+  "by": 15,
+  "clipped": false,
+  "culprit": "div.hero-section__eyebrow > span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-incoming",
+  "msg": "content is 15px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 448,
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "msg": "content is 4px taller than its box",
+  "count": 2,
+  "ids": [
+   448,
+   452
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 478,
+  "sel": "div.single-wave > div.single-wave__layout > div.single-wave__contents",
+  "axis": "x",
+  "by": 125,
+  "clipped": false,
+  "culprit": "div.single-wave__layout > div.single-wave__contents > div.single-wave__static",
+  "msg": "content is 125px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 478,
+  "sel": "div.single-wave > div.single-wave__layout > div.single-wave__contents",
+  "axis": "y",
+  "by": 208,
+  "clipped": false,
+  "culprit": "div.single-wave__layout > div.single-wave__contents > div.single-wave__static",
+  "msg": "content is 208px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 488,
+  "sel": "div.section-container > div.logo-carousel > div.logo-carousel__marquee-container",
+  "axis": "x",
+  "by": 5817,
+  "clipped": true,
+  "culprit": "div.logo-carousel > div.logo-carousel__marquee-container > ul.logo-carousel__marquee",
+  "msg": "content is 5817px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 489,
+  "sel": "div.logo-carousel > div.logo-carousel__marquee-container > ul.logo-carousel__marquee",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div.logo-carousel__marquee-container > ul.logo-carousel__marquee > li.logo-carousel__item",
+  "msg": "content is 4px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 807,
+  "sel": "div:nth-of-type(1) > div.dom-graphic > div.dom-graphic__content",
+  "axis": "y",
+  "by": 139,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 139px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 905,
+  "sel": "div.browser-graphic__url-box-text > div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values",
+  "axis": "x",
+  "by": 5,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "msg": "content is 5px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 905,
+  "sel": "div.browser-graphic__url-box-text > div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values",
+  "axis": "y",
+  "by": 36,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "msg": "content is 36px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 913,
+  "sel": "div.payments-graphic__checkout-header > div.payments-graphic__checkout-header-logos-wrapper > div.payments-graphic__checkout-header-logos",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-header-logos-wrapper > div.payments-graphic__checkout-header-logos > div:nth-of-type(2)",
+  "msg": "content is 48px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 936,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values",
+  "axis": "y",
+  "by": 27,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values > div:nth-of-type(2)",
+  "msg": "content is 27px taller than its box",
+  "count": 2,
+  "ids": [
+   936,
+   964
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 942,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input > div.payments-graphic__checkout-input-values",
+  "axis": "y",
+  "by": 60,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-input > div.payments-graphic__checkout-input-values > div:nth-of-type(2)",
+  "msg": "content is 60px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 958,
+  "sel": "div.payments-graphic__checkout-separator > div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values",
+  "axis": "y",
+  "by": 27,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values > div:nth-of-type(2)",
+  "msg": "content is 27px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 974,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item",
+  "axis": "y",
+  "by": 66,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-card-details",
+  "msg": "content is 66px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 982,
+  "sel": "div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-icon > div.payments-graphic__checkout-payment-methods-card-icons",
+  "axis": "x",
+  "by": 28,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-methods-item-icon > div.payments-graphic__checkout-payment-methods-card-icons > div:nth-of-type(2)",
+  "msg": "content is 28px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 998,
+  "sel": "div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values",
+  "axis": "x",
+  "by": 96,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(2)",
+  "msg": "content is 96px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1098,
+  "sel": "div.payments-graphic__checkout-payment-button > div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values",
+  "axis": "y",
+  "by": 36,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(2)",
+  "msg": "content is 36px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1105,
+  "sel": "div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-order-summary-title > div.payments-graphic__checkout-order-summary-title-values",
+  "axis": "y",
+  "by": 54,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-order-summary-title > div.payments-graphic__checkout-order-summary-title-values > div:nth-of-type(2)",
+  "msg": "content is 54px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1111,
+  "sel": "div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents",
+  "axis": "x",
+  "by": 534,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content",
+  "msg": "content is 534px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1149,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "msg": "content is 48px taller than its box",
+  "count": 4,
+  "ids": [
+   1149,
+   1162,
+   1175,
+   1183
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1155,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents > div.payments-graphic__checkout-payment-table-row-value",
+  "msg": "content is 48px taller than its box",
+  "count": 3,
+  "ids": [
+   1155,
+   1168,
+   1189
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1218,
+  "sel": "div.modular-solutions-bento-card__graphic > div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background",
+  "axis": "x",
+  "by": 129,
+  "clipped": false,
+  "culprit": "div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background > div.billing-plan-graphic__background-gradient-1",
+  "msg": "content is 129px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1218,
+  "sel": "div.modular-solutions-bento-card__graphic > div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background",
+  "axis": "y",
+  "by": 113,
+  "clipped": false,
+  "culprit": "div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background > div.billing-plan-graphic__background-gradient-1",
+  "msg": "content is 113px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1247,
+  "sel": "div.billing-plan-graphic__usage > div.billing-plan-graphic__usage-bar > div.billing-plan-graphic__usage-progress-wrapper",
+  "axis": "x",
+  "by": 12,
+  "clipped": true,
+  "culprit": "div.billing-plan-graphic__usage-bar > div.billing-plan-graphic__usage-progress-wrapper > div.billing-plan-graphic__usage-progress",
+  "msg": "content is 12px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1301,
+  "sel": "div.modular-solutions-bento-card__content > div.modular-solutions-bento-card__content-inner > div.modular-solutions-bento-card__graphic",
+  "axis": "y",
+  "by": 77,
+  "clipped": false,
+  "culprit": "div.modular-solutions-bento-card__content-inner > div.modular-solutions-bento-card__graphic > div.dom-graphic",
+  "msg": "content is 77px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1349,
+  "sel": "dl.radar-bento-graphic__results > div:nth-of-type(1) > dt",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1353,
+  "sel": "dl.radar-bento-graphic__results > div:nth-of-type(2) > dt",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1359,
+  "sel": "div.dom-graphic > div.dom-graphic__content > div.radar-bento-background",
+  "axis": "y",
+  "by": 180,
+  "clipped": false,
+  "culprit": "div.dom-graphic__content > div.radar-bento-background > div.radar-bento-gradient",
+  "msg": "content is 180px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1361,
+  "sel": "div.radar-bento-background > div.radar-bento-grid > div.radar-bento-grid__lattice",
+  "axis": "x",
+  "by": 30,
+  "clipped": false,
+  "culprit": "div.radar-bento-grid > div.radar-bento-grid__lattice > div.radar-bento-grid-path-lines",
+  "msg": "content is 30px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1517,
+  "sel": "section.hds-color-mode > div.section-container > div.section-row",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.section-container > div.section-row > div.stats-section__stats-list",
+  "msg": "content is 16px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1551,
+  "sel": "section.hds-color-mode > div.section-container > div.stats-section__globe",
+  "axis": "x",
+  "by": 197,
+  "clipped": true,
+  "culprit": "div.section-container > div.stats-section__globe > picture.stats-section__globe-picture",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1556,
+  "sel": "section.hds-color-mode > div.section-background > div.stats-animation-gradient",
+  "axis": "x",
+  "by": 422,
+  "clipped": true,
+  "culprit": "div.section-background > div.stats-animation-gradient > div.stats-animation-gradient__gradient",
+  "msg": "content is 422px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1613,
+  "sel": "div#detail-customer-content-Hertz",
+  "axis": "y",
+  "by": 43,
+  "clipped": true,
+  "culprit": "div#detail-customer-content-Hertz > div.customer-stories__customer-content--read",
+  "msg": "content is 43px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1664,
+  "sel": "div#detail-customer-content-URBN",
+  "axis": "y",
+  "by": 43,
+  "clipped": true,
+  "culprit": "div#detail-customer-content-URBN > div.customer-stories__customer-content--read",
+  "msg": "content is 43px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1716,
+  "sel": "div#detail-customer-content-Instacart",
+  "axis": "y",
+  "by": 43,
+  "clipped": true,
+  "culprit": "div#detail-customer-content-Instacart > div.customer-stories__customer-content--read",
+  "msg": "content is 43px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1770,
+  "sel": "div#detail-customer-content-LeMonde",
+  "axis": "y",
+  "by": 46,
+  "clipped": true,
+  "culprit": "div#detail-customer-content-LeMonde > div.customer-stories__customer-content--read",
+  "msg": "content is 46px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1908,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 16,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 16px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1967,
+  "sel": "li.carousel__item > div.carousel__inner > a.case-study-card",
+  "axis": "x",
+  "by": 40,
+  "clipped": false,
+  "culprit": "div.carousel__inner > a.case-study-card > h4.hds-text",
+  "msg": "content is 40px wider than its box",
+  "count": 7,
+  "ids": [
+   1967,
+   1993,
+   2020,
+   2042,
+   2080
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 2148,
+  "sel": "div.startups__program-card-grid > a.startups-program-card > div.startups-program-card__border",
+  "axis": "y",
+  "by": 69,
+  "clipped": true,
+  "culprit": "a.startups-program-card > div.startups-program-card__border > div.startups-program-card__border-color",
+  "msg": "content is 69px taller than its box",
+  "count": 2,
+  "ids": [
+   2148,
+   2173
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 2384,
+  "sel": "div.testimonial-carousel-container > div.testimonial-carousel__navigation-customers > div.testimonial-carousel__navigation-customers-inner",
+  "axis": "x",
+  "by": 343,
+  "clipped": false,
+  "culprit": "div.testimonial-carousel__navigation-customers > div.testimonial-carousel__navigation-customers-inner > button.hds-button",
+  "msg": "content is 343px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 2639,
+  "sel": "div.section-row > section.section-row > div.events-mobile-carousel",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "section.section-row > div.events-mobile-carousel > div.carousel__section-container",
+  "msg": "content is 16px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 3104,
+  "sel": "div:nth-of-type(1) > button.hds-button > span",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "button.hds-button > span > span.locale-switcher__trigger-region",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 800,
+  "sel": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__inner > div.modular-solutions-bento-card__content",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Pay RoasteryCartsy bezahlenShowflix に支払うPay Roastery$5.46€26",
+  "hidden": "カード¥5,000¥5,000Mocha Latte$5.50Loyalty (10% off)-$0.55Tax$0.",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".38\"); truncate in the middle or start",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 941,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input",
+  "kind": "clip",
+  "side": "end",
+  "visible": "jane.diaz@stripe.com",
+  "hidden": "damian.michelfelder@example.comtaro.yamada@example.comjane.d",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".com\"); truncate in the middle or start",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 1110,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Electric Kettle withTemperatureControl$150.00",
+  "hidden": "UnverzichtbarerHoodieMarineblauMittel€41.70ストリーミング月次サブスクリプショ",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".00\"); truncate in the middle or start",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 1154,
+  "sel": "div.payments-graphic__checkout-payment-table > div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block",
+  "kind": "clip",
+  "side": "end",
+  "visible": "$150.00",
+  "hidden": "€41.70¥1,886$150.00",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".00\"); truncate in the middle or start",
+  "count": 3,
+  "ids": [
+   1154,
+   1167,
+   1188
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 449,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 453,
+    "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+    "position": "static",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1310,
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 9.42,
+  "bg": "#ffffff",
+  "ratio": 1,
+  "msg": "contrast 1.00 < 4.5",
+  "count": 4,
+  "ids": [
+   1310,
+   1315,
+   1320,
+   1325
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 440,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-incoming > span:nth-of-type(9)",
+  "fg": "#061b31",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#e098f6",
+  "ratio": 1.06,
+  "worst": 1.06,
+  "bgLumRange": [
+   0.479,
+   0.505
+  ],
+  "msg": "contrast ~1.06 < 4.5 (pixel-based: blend-mode)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 453,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "fg": "#2d2564",
+  "need": 3,
+  "size": 34,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#582cbe",
+  "ratio": 1.76,
+  "worst": 1.01,
+  "bgLumRange": [
+   0.362,
+   0.707
+  ],
+  "msg": "contrast ~1.76 < 3 (pixel-based: blend-mode)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 838,
+  "sel": "div.payments-graphic__terminal-transaction-details-block > div.payments-graphic__terminal-transaction-details-row > div.payments-graphic__terminal-transaction-details-label",
+  "fg": "#273951",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#5c697c",
+  "ratio": 1.12,
+  "worst": 1,
+  "bgLumRange": [
+   0.051,
+   1
+  ],
+  "msg": "contrast ~1.12 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 853,
+  "sel": "div.payments-graphic__terminal-transaction-details-block > div.payments-graphic__terminal-transaction-details-row > div.payments-graphic__terminal-transaction-details-value",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#788598",
+  "ratio": 3.75,
+  "worst": 3.75,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.75 < 4.5 (pixel-based: opacity)",
+  "count": 2,
+  "ids": [
+   853,
+   856
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 859,
+  "sel": "div.payments-graphic__terminal-transaction-details-block > div.payments-graphic__terminal-transaction-details-row > div.payments-graphic__terminal-transaction-details-value",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#7c889b",
+  "ratio": 3.59,
+  "worst": 3.59,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.59 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 862,
+  "sel": "div.payments-graphic__terminal-transaction-details-block > div.payments-graphic__terminal-transaction-details-row > div.payments-graphic__terminal-transaction-details-label",
+  "fg": "#273951",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#737e8e",
+  "ratio": 4.11,
+  "worst": 4.08,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~4.11 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 863,
+  "sel": "div.payments-graphic__terminal-transaction-details-block > div.payments-graphic__terminal-transaction-details-row > div.payments-graphic__terminal-transaction-details-value",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#828ea0",
+  "ratio": 3.32,
+  "worst": 3.29,
+  "bgLumRange": [
+   0.991,
+   1
+  ],
+  "msg": "contrast ~3.32 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 907,
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8d99a9",
+  "ratio": 2.86,
+  "worst": 2.86,
+  "bgLumRange": [
+   0.989,
+   0.989
+  ],
+  "msg": "contrast ~2.86 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 939,
+  "sel": "div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values > div:nth-of-type(3)",
+  "fg": "#061b31",
+  "need": 4.5,
+  "size": 8,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#848f9a",
+  "ratio": 3.29,
+  "worst": 3.29,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.29 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 960,
+  "sel": "div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values > div:nth-of-type(2)",
+  "fg": "#64748d",
+  "need": 4.5,
+  "size": 8,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#9fa9b9",
+  "ratio": 2.37,
+  "worst": 2.37,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.37 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 961,
+  "sel": "div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values > div:nth-of-type(3)",
+  "fg": "#64748d",
+  "need": 4.5,
+  "size": 8,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#a5aebd",
+  "ratio": 2.24,
+  "worst": 2.24,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.24 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 962,
+  "sel": "div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values > div:nth-of-type(4)",
+  "fg": "#64748d",
+  "need": 4.5,
+  "size": 8,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#abb4c2",
+  "ratio": 2.09,
+  "worst": 2.09,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.09 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 967,
+  "sel": "div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values > div:nth-of-type(3)",
+  "fg": "#061b31",
+  "need": 4.5,
+  "size": 8,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#7b8692",
+  "ratio": 3.71,
+  "worst": 3.71,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.71 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1000,
+  "sel": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(2)",
+  "fg": "#3c4f69",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#7c899a",
+  "ratio": 3.56,
+  "worst": 3.56,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.56 < 4.5 (pixel-based: opacity)",
+  "count": 2,
+  "ids": [
+   1000,
+   1025
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1001,
+  "sel": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(3)",
+  "fg": "#3c4f69",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8793a3",
+  "ratio": 3.12,
+  "worst": 3.12,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.12 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1002,
+  "sel": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(4)",
+  "fg": "#3c4f69",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#7e8b9c",
+  "ratio": 3.47,
+  "worst": 3.47,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.47 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1023,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-details",
+  "fg": "#3c4f69",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#808d9e",
+  "ratio": 3.38,
+  "worst": 3.38,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.38 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1024,
+  "sel": "div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-details > span.tabular-nums--tight",
+  "fg": "#3c4f69",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8591a1",
+  "ratio": 3.2,
+  "worst": 3.2,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.20 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1067,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "fg": "#3c4f69",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#828e9f",
+  "ratio": 3.32,
+  "worst": 3.32,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.32 < 4.5 (pixel-based: opacity)",
+  "count": 2,
+  "ids": [
+   1067,
+   1077
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1101,
+  "sel": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(3)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#878683",
+  "ratio": 2.69,
+  "worst": 2.69,
+  "bgLumRange": [
+   0.727,
+   0.727
+  ],
+  "msg": "contrast ~2.69 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1102,
+  "sel": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(4)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#6a6968",
+  "ratio": 4.05,
+  "worst": 4.05,
+  "bgLumRange": [
+   0.727,
+   0.727
+  ],
+  "msg": "contrast ~4.05 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1136,
+  "sel": "div.payments-graphic__checkout-item-card-brand-content > div.payments-graphic__checkout-item-card-details > div.payments-graphic__checkout-item-card-details-label",
+  "fg": "#061b31",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#74808c",
+  "ratio": 4.03,
+  "worst": 4.03,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~4.03 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1137,
+  "sel": "div.payments-graphic__checkout-item-card-brand-content > div.payments-graphic__checkout-item-card-details > div.payments-graphic__checkout-item-card-details-value",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8793a4",
+  "ratio": 3.12,
+  "worst": 3.12,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.12 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1152,
+  "sel": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#9ba5b3",
+  "ratio": 2.49,
+  "worst": 2.49,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.49 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1153,
+  "sel": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8591a2",
+  "ratio": 3.2,
+  "worst": 3.2,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.20 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1157,
+  "sel": "div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents > div.payments-graphic__checkout-payment-table-row-value",
+  "fg": "#061b31",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#c5c9cf",
+  "ratio": 1.21,
+  "worst": 1.02,
+  "bgLumRange": [
+   0.023,
+   1
+  ],
+  "msg": "contrast ~1.21 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1165,
+  "sel": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8692a3",
+  "ratio": 3.16,
+  "worst": 3.16,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.16 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1166,
+  "sel": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8a95a6",
+  "ratio": 3.03,
+  "worst": 3.03,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.03 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1186,
+  "sel": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#9da6b4",
+  "ratio": 2.46,
+  "worst": 2.46,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.46 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1187,
+  "sel": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8e99a9",
+  "ratio": 2.88,
+  "worst": 2.88,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.88 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ }
+]

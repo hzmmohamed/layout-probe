@@ -1,0 +1,11 @@
+[
+ {
+  "crop": "crops/github-repo-375-1.png",
+  "probe": "occluded",
+  "sel": "span.pc-AvatarStack--variant > div.pc-AvatarStackBody > img.pc-AvatarItem",
+  "verdict": "noise",
+  "cause": "avatar-stack",
+  "reason": "Avatar is 'covered' by its own absolutely positioned AvatarStack wrapper; the avatar is fully visible.",
+  "carried": "v3b"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "crop": "crops/tailwind-1280-1.png",
+  "probe": "overflow",
+  "sel": "div.grid > div:nth-of-type(1) > div.relative",
+  "verdict": "debatable",
+  "reason": "Hero heading's tight leading lets descenders ('y' in 'your') extend 10px below the box into whitespace; harmless.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-2.png",
+  "probe": "overflow",
+  "sel": "div.group > div.flex > div.flex",
+  "verdict": "debatable",
+  "reason": "'Mobile' breakpoint label is wider than its ruler slot but reads fine with no collision.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-3.png",
+  "probe": "overflow",
+  "sel": "div.@container > div.relative > div.flex",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Listing card renders correctly; photo strip intentionally bleeds past the padded box with negative margins.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-4.png",
+  "probe": "overflow",
+  "sel": "div.isolate > div.relative > div.col-start-1",
+  "verdict": "noise",
+  "cause": "clipped-by-ancestor",
+  "reason": "Light/dark phone mockup is intentionally taller than its slot and cropped by the card frame.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-5.png",
+  "probe": "overflow",
+  "sel": "div.-mt-18 > div.bg-white > div.mt-6",
+  "verdict": "debatable",
+  "reason": "Image-grid demo is 148px wider than its box and the 'Lakefront' tile is cut by the card edge, which looks like a deliberate bleed composition.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-6.png",
+  "probe": "overflow",
+  "sel": "div.@container > div.h-112 > div.flex",
+  "verdict": "debatable",
+  "reason": "The ltr/rtl demo card extends 80px below its flex box, but it stays inside the dotted demo panel and nothing collides or gets cut.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-7.png",
+  "probe": "truncated",
+  "sel": "div.grid > div.@container > div.h-112",
+  "verdict": "debatable",
+  "reason": "Fixed-height performance-panel demo crops its last row ('Multi-platform build time', '2.7x') at the bottom and the 'x' brushes the right edge; reads as a deliberate preview crop at this width.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-8.png",
+  "probe": "contrast",
+  "sel": "div.grid > div.@min-[theme(--breakpoint-lg)]:hidden > button.w-full",
+  "verdict": "real",
+  "reason": "White 'Check availability' on pink-500 button at 3.58:1 is visible in the crop.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-9.png",
+  "probe": "contrast",
+  "sel": "div.grid > div:nth-of-type(1) > div.flex",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Faint 'text-8xl text-gray-950 tracking-tighter text-balance' class-name annotation above the hero, a deliberate decorative guide label.",
+  "carried": "v3a"
+ },
+ {
+  "crop": "crops/tailwind-1280-10.png",
+  "probe": "contrast",
+  "sel": "div:nth-of-type(1) > div.flex > span.max-sm:hidden",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Part of the same faint decorative class-name annotation above the hero heading.",
+  "carried": "v3a"
+ },
+ {
+  "crop": "crops/tailwind-1280-11.png",
+  "probe": "contrast",
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "verdict": "real",
+  "reason": "Inline code like 'flex' and 'pt-4' in the hero paragraph is sky-500 on white at 2.71:1, readable body content.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-12.png",
+  "probe": "contrast",
+  "sel": "div.mt-4 > div.flex > button.grid",
+  "verdict": "real",
+  "reason": "'Quick search' button label is mid-grey on white (~3.6:1) as rendered, visibly light in the crop.",
+  "carried": "v3a"
+ },
+ {
+  "crop": "crops/tailwind-1280-13.png",
+  "probe": "contrast",
+  "sel": "button.grid > kbd.hidden > span.opacity-60",
+  "verdict": "real",
+  "reason": "'Ctrl' keyboard hint in the header search at 60% opacity is visibly washed out, ~2.28:1.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-14.png",
+  "probe": "contrast",
+  "sel": "div.grid > div.relative > div.flex",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Faint 'text-base text-gray-950' class-name annotation under 'Supported by the best.', a decorative guide label.",
+  "carried": "v3a"
+ },
+ {
+  "crop": "crops/tailwind-1280-15.png",
+  "probe": "contrast",
+  "sel": "div.relative > div.2xl:before:hidden > p.text-pink-500",
+  "verdict": "real",
+  "reason": "'WHY TAILWIND CSS?' eyebrow is pink-500 on white at 3.58:1 at 12px.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-16.png",
+  "probe": "contrast",
+  "sel": "div.flex > span.not-group-has-data-lg:opacity-40 > div.font-mono",
+  "verdict": "debatable",
+  "reason": "Dimmed 'lg' breakpoint label (opacity-40) in the container-query demo signals an inactive state; low contrast is deliberate and arguably an inactive-component exemption.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-17.png",
+  "probe": "contrast",
+  "sel": "div.flex > span.not-group-has-data-xl:opacity-40 > div.font-mono",
+  "verdict": "noise",
+  "cause": "clipped-by-ancestor",
+  "reason": "Crop shows an empty box; the 'xl' label is clipped out of view by the demo card edge, so there is no visible text to fail.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-1280-18.png",
+  "probe": "contrast",
+  "sel": "div.relative > div.2xl:before:hidden > p.text-fuchsia-500",
+  "verdict": "real",
+  "reason": "'TAILWIND IN THE WILD' eyebrow is fuchsia-500 on white at 3.54:1 at 12px.",
+  "carried": "v3b"
+ }
+]

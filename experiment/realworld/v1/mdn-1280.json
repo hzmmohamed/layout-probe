@@ -1,0 +1,66 @@
+[
+ {
+  "probe": "occluded",
+  "id": 2948,
+  "sel": "ol > li:nth-of-type(106) > a",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 898,
+    "sel": "aside#main-sidebar > nav.left-sidebar > div.left-sidebar__header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 2949,
+  "sel": "li:nth-of-type(106) > a > code",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 898,
+    "sel": "aside#main-sidebar > nav.left-sidebar > div.left-sidebar__header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 2951,
+  "sel": "ol > li:nth-of-type(107) > a",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 898,
+    "sel": "aside#main-sidebar > nav.left-sidebar > div.left-sidebar__header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 2952,
+  "sel": "li:nth-of-type(107) > a > code",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 898,
+    "sel": "aside#main-sidebar > nav.left-sidebar > div.left-sidebar__header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ }
+]

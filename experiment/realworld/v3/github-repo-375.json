@@ -1,0 +1,19 @@
+[
+ {
+  "probe": "occluded",
+  "id": 994,
+  "sel": "span.pc-AvatarStack--variant > div.pc-AvatarStackBody > img.pc-AvatarItem",
+  "fraction": 0.5,
+  "by": [
+   {
+    "id": 992,
+    "sel": "div.CommitAttributionContainer__AilSky > span.pc-AvatarStack--variant > div.pc-AvatarStackBody",
+    "position": "absolute",
+    "fraction": 0.5
+   }
+  ],
+  "msg": "53% covered",
+  "vw": 375,
+  "crop": "crops/github-repo-375-1.png"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "probe": "overflow",
+  "id": 467,
+  "sel": "div.layout__body > section.content-section > interactive-example",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "font-sizes",
+  "count": 7,
+  "max": 6,
+  "sizes": [
+   "16px",
+   "40px",
+   "12px",
+   "12.8px",
+   "32px",
+   "24px",
+   "20px"
+  ],
+  "msg": "7 distinct font sizes (max 6)",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 62,
+  "sel": "body.page-layout > header.page-layout__header > nav.navigation",
+  "axis": "x",
+  "gap": 124.3,
+  "between": [
+   63,
+   70
+  ],
+  "msg": "124.3px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 373,
+  "sel": "body.page-layout > header.page-layout__header > div.breadcrumbs-bar",
+  "axis": "x",
+  "gap": 71.1,
+  "between": [
+   375,
+   397
+  ],
+  "msg": "71.1px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 407,
+  "sel": "div.layout__header > details.baseline-indicator > summary",
+  "axis": "x",
+  "gap": 30,
+  "between": [
+   411,
+   412
+  ],
+  "msg": "30px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 865,
+  "sel": "div.layout__body > section.content-section > div.article-footer__inner",
+  "axis": "y",
+  "gap": 145.5,
+  "between": [
+   887,
+   890
+  ],
+  "msg": "145.5px gap is not on the spacing scale",
+  "vw": 375
+ }
+]

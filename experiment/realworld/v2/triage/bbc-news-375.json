@@ -1,0 +1,18 @@
+[
+ {
+  "crop": "crops/bbc-news-375-1.png",
+  "probe": "overflow",
+  "sel": "div.IndexCard-styles__IndexCardStyled-sc-3a0d8802-0 > div.Grid-styles__GridStyled-sc-70d90311-0 > div.GridItem-styles__GridItemStyled-sc-6cc20e4a-0",
+  "verdict": "noise",
+  "cause": "full-bleed-media",
+  "reason": "Lead story images intentionally run edge-to-edge on mobile; picture is complete and nothing is cut."
+ },
+ {
+  "crop": "crops/bbc-news-375-2.png",
+  "probe": "overflow",
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "verdict": "noise",
+  "cause": "icon-label-hidden",
+  "reason": "Social follow icon buttons (X, Facebook, Instagram...) look correct; the overflowing text is the hidden accessible label."
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "crop": "crops/linear-1280-1.png",
+  "probe": "overflow",
+  "sel": "ul.TZTsQG_navItems > li.hide-laptop > button.TZTsQG_anchor",
+  "verdict": "debatable",
+  "reason": "'Product' nav button content 8px wider than its box; crop shows the label rendering normally with no visible clash."
+ },
+ {
+  "crop": "crops/linear-1280-2.png",
+  "probe": "overflow",
+  "sel": "div._7bwwmq_root > div.Fzcv4W_inset > h1.Text",
+  "verdict": "debatable",
+  "reason": "Hero H1 content 30px taller than its box; crop shows both title lines rendering cleanly with nothing overlapping."
+ },
+ {
+  "crop": "crops/linear-1280-3.png",
+  "probe": "overflow",
+  "sel": "div.Ey56KW_customerCards > a.Ey56KW_customerCard > div.ImRUSq_root",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Customer-card logo overflow; the crop lands at the page's top-left corner with no outlined box, so the element is off-screen or hidden in a carousel."
+ },
+ {
+  "crop": "crops/linear-1280-4.png",
+  "probe": "overflow",
+  "sel": "div._3_H5eq_featureLockupLinked > a.qqCMlG_root > span.Text",
+  "verdict": "debatable",
+  "reason": "Arrow after 'more' spills 4px horizontally; crop shows the arrow sitting normally."
+ },
+ {
+  "crop": "crops/linear-1280-5.png",
+  "probe": "overflow",
+  "sel": "div._3_H5eq_featureLockupLinked > a.qqCMlG_root > span.Text",
+  "verdict": "debatable",
+  "reason": "Same arrow 4px taller than its span; no visible effect."
+ },
+ {
+  "crop": "crops/linear-1280-6.png",
+  "probe": "overflow",
+  "sel": "div.Ey56KW_footer > a.qqCMlG_root > span.Text",
+  "verdict": "debatable",
+  "reason": "Footer 'stories ->' arrow 4px wider than its span; no visible effect."
+ },
+ {
+  "crop": "crops/linear-1280-7.png",
+  "probe": "overflow",
+  "sel": "div.Ey56KW_footer > a.qqCMlG_root > span.Text",
+  "verdict": "debatable",
+  "reason": "Same footer arrow 4px taller; no visible effect."
+ },
+ {
+  "crop": "crops/linear-1280-8.png",
+  "probe": "occluded",
+  "sel": "ul.TZTsQG_navItems > li.hide-laptop > button.TZTsQG_anchor",
+  "verdict": "noise",
+  "cause": "transparent-overlap",
+  "reason": "'Product' button 14% 'covered' by the neighbouring nav button's transparent box; the label is fully visible in the crop."
+ },
+ {
+  "crop": "crops/linear-1280-9.png",
+  "probe": "occluded",
+  "sel": "div.bur6nq_panel > div.bur6nq_project > p.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "'Improvements to the trip summary' is covered by the composer panel in the hero product mockup; the layering is a deliberate illustration."
+ },
+ {
+  "crop": "crops/linear-1280-10.png",
+  "probe": "contrast",
+  "sel": "a.QI8oKG_newFeatureLink > span._1pOi_G_enter > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Grey arrow glyph after 'Workbench' (3.45); the arrow is a decorative icon beside a readable label."
+ },
+ {
+  "crop": "crops/linear-1280-11.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Pulse' in the hero mockup sidebar at ~4.2: readable, slightly under 4.5, but it is illustrative mockup text."
+ },
+ {
+  "crop": "crops/linear-1280-12.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > button.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Favorites' in the mockup sidebar at ~4.05: readable, illustrative mockup text."
+ },
+ {
+  "crop": "crops/linear-1280-13.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_collapse > span.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Staff notes' in the mockup sidebar at ~3.98: readable, illustrative mockup text."
+ },
+ {
+  "crop": "crops/linear-1280-14.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Workspace' in the mockup sidebar at ~3.77: readable, illustrative mockup text."
+ },
+ {
+  "crop": "crops/linear-1280-15.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Home' in the mockup sidebar at ~3.95: readable, illustrative mockup text."
+ },
+ {
+  "crop": "crops/linear-1280-16.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Automations' in the mockup sidebar at ~3.7: readable but starting to fade, illustrative mockup text."
+ },
+ {
+  "crop": "crops/linear-1280-17.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "debatable",
+  "reason": "'Initiatives' in the mockup sidebar at ~3.66: still readable, inside the deliberate bottom fade."
+ },
+ {
+  "crop": "crops/linear-1280-18.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item inside the deliberate fade-out at the bottom of the hero mockup (~3.34); the crop box is offset and empty."
+ },
+ {
+  "crop": "crops/linear-1280-19.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item fading out at the bottom of the mockup (~2.98); the crop box is empty."
+ },
+ {
+  "crop": "crops/linear-1280-20.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Sidebar item well into the mockup fade (~2.05); the crop box is empty."
+ },
+ {
+  "crop": "crops/linear-1280-21.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_group > span.bur6nq_teamRow > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Team row fading out at the bottom of the mockup (~1.80); the crop box is empty."
+ },
+ {
+  "crop": "crops/linear-1280-22.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_nested > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Nested sidebar item almost fully faded (~1.51); the crop box is empty."
+ },
+ {
+  "crop": "crops/linear-1280-23.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_nested > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Nested sidebar item almost fully faded (~1.29); the crop box is empty."
+ },
+ {
+  "crop": "crops/linear-1280-24.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_nested > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Nested sidebar item practically invisible in the fade (~1.16)."
+ },
+ {
+  "crop": "crops/linear-1280-25.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_nested > span.LA1Eta_item > span.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Nested sidebar item practically invisible in the fade (~1.07)."
+ },
+ {
+  "crop": "crops/linear-1280-26.png",
+  "probe": "contrast",
+  "sel": "button#base-ui-_R_3blkl7gqn9j6l5a_ > span._0G15WW_label > span._0G15WW_state",
+  "verdict": "debatable",
+  "reason": "Dim 'On' state in the mockup's Autopilot toggle (~2.86): legible but faint illustrative UI."
+ },
+ {
+  "crop": "crops/linear-1280-27.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_toolbar > div.bur6nq_pills > button.jRYvIq_button",
+  "verdict": "debatable",
+  "reason": "Dimmed 'Agent' pill in the mockup toolbar (~2.74): legible but faint illustrative UI."
+ },
+ {
+  "crop": "crops/linear-1280-28.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_project > div.bur6nq_paragraphs > p.Text",
+  "verdict": "debatable",
+  "reason": "First mockup paragraph fading toward the right/bottom (~3.21, partly readable); this is the mockup's deliberate fade."
+ },
+ {
+  "crop": "crops/linear-1280-29.png",
+  "probe": "contrast",
+  "sel": "div.bur6nq_project > div.bur6nq_paragraphs > p.Text",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Second mockup paragraph almost entirely faded into the background (~1.35); a deliberate fade, not meant to be read."
+ },
+ {
+  "crop": "crops/linear-1280-30.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_project > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Crop shows no outlined element, only the label clamped at the left edge, so the text is off-screen (second mockup/carousel); the low rendered colour comes from that state."
+ },
+ {
+  "crop": "crops/linear-1280-31.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box."
+ },
+ {
+  "crop": "crops/linear-1280-32.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box."
+ },
+ {
+  "crop": "crops/linear-1280-33.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box."
+ },
+ {
+  "crop": "crops/linear-1280-34.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box."
+ },
+ {
+  "crop": "crops/linear-1280-35.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box."
+ },
+ {
+  "crop": "crops/linear-1280-36.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box."
+ },
+ {
+  "crop": "crops/linear-1280-37.png",
+  "probe": "contrast",
+  "sel": "div.GbhNca_root > div.GbhNca_project > span.Text",
+  "verdict": "noise",
+  "cause": "offscreen",
+  "reason": "Same off-screen mockup element; identical crop with no visible box."
+ }
+]

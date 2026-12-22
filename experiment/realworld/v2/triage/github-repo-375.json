@@ -1,0 +1,24 @@
+[
+  {
+    "crop": "crops/github-repo-375-1.png",
+    "probe": "overflow",
+    "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+    "verdict": "debatable",
+    "reason": "Repo underline-nav tab text box is 8px taller than the link box; tab renders cleanly, no visible spill."
+  },
+  {
+    "crop": "crops/github-repo-375-2.png",
+    "probe": "overflow",
+    "sel": "div.Box__PalQtd > div.Box_11__e1F7PX > div.Box_1__CzsAnb",
+    "verdict": "debatable",
+    "reason": "README card inner box is 16px narrower than its tab-row content; card renders correctly, no visible spill."
+  },
+  {
+    "crop": "crops/github-repo-375-3.png",
+    "probe": "occluded",
+    "sel": "span.pc-AvatarStack--variant > div.pc-AvatarStackBody > img.pc-AvatarItem",
+    "verdict": "noise",
+    "cause": "avatar-stack",
+    "reason": "Avatar is 'covered' by its own absolutely positioned AvatarStack wrapper; the avatar is fully visible."
+  }
+]

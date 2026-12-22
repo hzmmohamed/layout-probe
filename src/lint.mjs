@@ -48,7 +48,7 @@ export function lint(nodes, scopeIds, cfg) {
   const out = [];
   const els = nodes.filter((n) => n.type === 1 && n.box && inScope(n) && n.style.visibility === 'visible' && !('data-lp-overlay' in n.attrs));
   const sel = (n) => cfg.selOf(n.lp);
-  const tol = cfg.alignTolerance ?? 3;
+  const tol = cfg.alignTolerance; // house rules: each lint rule runs only when configured
   const scale = cfg.spacingScale;
 
   // 1. distinct font sizes (text nodes only)
@@ -60,7 +60,7 @@ export function lint(nodes, scopeIds, cfg) {
     const fs = n.style['font-size'];
     if (!sizes.has(fs)) sizes.set(fs, p.lp);
   }
-  if (sizes.size > cfg.maxFontSizes) out.push({ probe: 'lint', rule: 'font-sizes', count: sizes.size, max: cfg.maxFontSizes, sizes: [...sizes.keys()], msg: `${sizes.size} distinct font sizes (max ${cfg.maxFontSizes})` });
+  if (cfg.maxFontSizes && sizes.size > cfg.maxFontSizes) out.push({ probe: 'lint', rule: 'font-sizes', count: sizes.size, max: cfg.maxFontSizes, sizes: [...sizes.keys()], msg: `${sizes.size} distinct font sizes (max ${cfg.maxFontSizes})` });
 
   // 2. colours not in the token list
   if (cfg.colorTokens && cfg.colorTokens.length) {
@@ -116,7 +116,7 @@ export function lint(nodes, scopeIds, cfg) {
     }
     // near-miss left edges in a vertical stack (rows with one item each)
     const stack = rows.filter((r) => r.items.length === 1).map((r) => r.items[0]);
-    if (stack.length >= 2) {
+    if (tol && stack.length >= 2) {
       // the most common left edge is the intended one; blame the near-misses
       const count = new Map();
       for (const k of stack) { const x = Math.round(k.box.x * 2) / 2; count.set(x, (count.get(x) || 0) + 1); }

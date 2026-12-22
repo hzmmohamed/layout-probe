@@ -1,0 +1,58 @@
+[
+ {
+  "crop": "crops/gov-uk-1280-1.png",
+  "probe": "overflow",
+  "sel": "div#global-cookie-message > div.govuk-cookie-banner__message",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Cookie banner renders cleanly; grid-row negative gutter."
+ },
+ {
+  "crop": "crops/gov-uk-1280-2.png",
+  "probe": "overflow",
+  "sel": "main#content > header.homepage-header > div.govuk-width-container",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Hero heading and search look correct; grid-row negative gutter."
+ },
+ {
+  "crop": "crops/gov-uk-1280-3.png",
+  "probe": "overflow",
+  "sel": "main#content > section.homepage-section > div.govuk-width-container",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Three-column popular links render fine; grid-row negative gutter."
+ },
+ {
+  "crop": "crops/gov-uk-1280-4.png",
+  "probe": "overflow",
+  "sel": "main#content > div.govuk-width-container > div.border-top-blue-from-desktop",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Services / Featured columns lay out correctly; text reaching the box edge is the gutter-cancelling row."
+ },
+ {
+  "crop": "crops/gov-uk-1280-5.png",
+  "probe": "overflow",
+  "sel": "body.gem-c-layout-for-public > footer.gem-c-layout-footer > div.govuk-width-container",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Footer columns lay out correctly; grid gutter."
+ },
+ {
+  "crop": "crops/gov-uk-1280-6.png",
+  "probe": "truncated",
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "verdict": "noise",
+  "cause": "icon-label-hidden",
+  "reason": "Magnifier icon button with a visually hidden \"Search GOV.UK\" label."
+ },
+ {
+  "crop": "crops/gov-uk-1280-7.png",
+  "probe": "contrast",
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "verdict": "noise",
+  "cause": "icon-label-hidden",
+  "reason": "Contrast measured on the hidden label text, not the visible icon (which passes 3:1 for non-text)."
+ }
+]

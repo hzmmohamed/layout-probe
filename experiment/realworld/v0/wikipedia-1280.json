@@ -1,0 +1,2947 @@
+[
+ {
+  "probe": "overflow",
+  "id": 42,
+  "sel": "html.client-js > body.mediawiki > a.mw-jump-link",
+  "axis": "x",
+  "by": 51,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 51px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 42,
+  "sel": "html.client-js > body.mediawiki > a.mw-jump-link",
+  "axis": "y",
+  "by": 53,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 53px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 51,
+  "sel": "label#vector-main-menu-dropdown-label > span.vector-dropdown-label-text",
+  "axis": "x",
+  "by": 72,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 72px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 51,
+  "sel": "label#vector-main-menu-dropdown-label > span.vector-dropdown-label-text",
+  "axis": "y",
+  "by": 15,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 15px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 194,
+  "sel": "li#toc-mw-content-text > a.vector-toc-link",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "li#toc-mw-content-text > a.vector-toc-link > div.vector-toc-text",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 203,
+  "sel": "li#toc-Syntax > button.cdx-button > span:nth-of-type(2)",
+  "axis": "x",
+  "by": 137,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 137px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 203,
+  "sel": "li#toc-Syntax > button.cdx-button > span:nth-of-type(2)",
+  "axis": "y",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 380,
+  "sel": "li#toc-History > button.cdx-button > span:nth-of-type(2)",
+  "axis": "x",
+  "by": 139,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 139px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 380,
+  "sel": "li#toc-History > button.cdx-button > span:nth-of-type(2)",
+  "axis": "y",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 437,
+  "sel": "li#toc-Limitations > button.cdx-button > span:nth-of-type(2)",
+  "axis": "x",
+  "by": 160,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 160px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 437,
+  "sel": "li#toc-Limitations > button.cdx-button > span:nth-of-type(2)",
+  "axis": "y",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 476,
+  "sel": "li#toc-Advantages > button.cdx-button > span:nth-of-type(2)",
+  "axis": "x",
+  "by": 163,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 163px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 476,
+  "sel": "li#toc-Advantages > button.cdx-button > span:nth-of-type(2)",
+  "axis": "y",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 515,
+  "sel": "li#toc-Standardization > button.cdx-button > span:nth-of-type(2)",
+  "axis": "x",
+  "by": 184,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 184px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 515,
+  "sel": "li#toc-Standardization > button.cdx-button > span:nth-of-type(2)",
+  "axis": "y",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 555,
+  "sel": "main#content > header.mw-body-header",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "div#p-lang-btn",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 913,
+  "sel": "li#ca-bookmark > a.cdx-button > span:nth-of-type(2)",
+  "axis": "x",
+  "by": 31,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 31px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 913,
+  "sel": "li#ca-bookmark > a.cdx-button > span:nth-of-type(2)",
+  "axis": "y",
+  "by": 15,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 15px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 919,
+  "sel": "label#vector-page-tools-dropdown-label > span.vector-dropdown-label-text",
+  "axis": "x",
+  "by": 32,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 32px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 919,
+  "sel": "label#vector-page-tools-dropdown-label > span.vector-dropdown-label-text",
+  "axis": "y",
+  "by": 15,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 15px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1030,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1030,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1035,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1035,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1040,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1040,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1053,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1053,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1058,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1058,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1073,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1073,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1078,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1078,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1083,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1083,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1098,
+  "sel": "section#mwAQ",
+  "axis": "y",
+  "by": 1174,
+  "clipped": false,
+  "culprit": "table#mwDw",
+  "msg": "content is 1174px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1750,
+  "sel": "tr#mw1w",
+  "axis": "y",
+  "by": 35,
+  "clipped": false,
+  "culprit": "td#mw3Q",
+  "msg": "content is 35px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1764,
+  "sel": "tr#mw5Q",
+  "axis": "y",
+  "by": 69,
+  "clipped": false,
+  "culprit": "td#mw6w",
+  "msg": "content is 69px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1772,
+  "sel": "tr#mw7Q",
+  "axis": "y",
+  "by": 35,
+  "clipped": false,
+  "culprit": "td#mw8w",
+  "msg": "content is 35px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 3139,
+  "sel": "a#mwBYg",
+  "axis": "y",
+  "by": 11,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 3410,
+  "sel": "a#mwBmU",
+  "axis": "y",
+  "by": 11,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4326,
+  "sel": "a#mwCPA > span.cite-accessibility-label",
+  "axis": "x",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4326,
+  "sel": "a#mwCPA > span.cite-accessibility-label",
+  "axis": "y",
+  "by": 210,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 210px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4385,
+  "sel": "a#mwCSE > span.cite-accessibility-label",
+  "axis": "x",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4385,
+  "sel": "a#mwCSE > span.cite-accessibility-label",
+  "axis": "y",
+  "by": 210,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 210px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4418,
+  "sel": "a#mwCTs > span.cite-accessibility-label",
+  "axis": "x",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4418,
+  "sel": "a#mwCTs > span.cite-accessibility-label",
+  "axis": "y",
+  "by": 210,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 210px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4434,
+  "sel": "a#mwCUc > span.cite-accessibility-label",
+  "axis": "x",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4434,
+  "sel": "a#mwCUc > span.cite-accessibility-label",
+  "axis": "y",
+  "by": 210,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 210px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4475,
+  "sel": "a#mwCWo > span.cite-accessibility-label",
+  "axis": "x",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4475,
+  "sel": "a#mwCWo > span.cite-accessibility-label",
+  "axis": "y",
+  "by": 210,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 210px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4493,
+  "sel": "a#mwCXg > span.cite-accessibility-label",
+  "axis": "x",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4493,
+  "sel": "a#mwCXg > span.cite-accessibility-label",
+  "axis": "y",
+  "by": 210,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 210px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4510,
+  "sel": "a#mwCYY > span.cite-accessibility-label",
+  "axis": "x",
+  "by": 11,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 11px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 4510,
+  "sel": "a#mwCYY > span.cite-accessibility-label",
+  "axis": "y",
+  "by": 210,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 210px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 6399,
+  "sel": "footer#footer",
+  "axis": "y",
+  "by": 44,
+  "clipped": false,
+  "culprit": "ul#footer-icons",
+  "msg": "content is 44px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 5303,
+  "sel": "tbody > tr:nth-of-type(1) > th.navbox-title",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "hideFeatures,",
+   "standards",
+   "&",
+   "protocols"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 42,
+  "sel": "html.client-js > body.mediawiki > a.mw-jump-link",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Jumptocontent",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 51,
+  "sel": "label#vector-main-menu-dropdown-label > span.vector-dropdown-label-text",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Main menu",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 203,
+  "sel": "li#toc-Syntax > button.cdx-button > span:nth-of-type(2)",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Toggle Syntax subsection",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 380,
+  "sel": "li#toc-History > button.cdx-button > span:nth-of-type(2)",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Toggle History subsection",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 437,
+  "sel": "li#toc-Limitations > button.cdx-button > span:nth-of-type(2)",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Toggle Limitations subsection",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 476,
+  "sel": "li#toc-Advantages > button.cdx-button > span:nth-of-type(2)",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Toggle Advantages subsection",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 515,
+  "sel": "li#toc-Standardization > button.cdx-button > span:nth-of-type(2)",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Toggle Standardization subsection",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 913,
+  "sel": "li#ca-bookmark > a.cdx-button > span:nth-of-type(2)",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Save",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 919,
+  "sel": "label#vector-page-tools-dropdown-label > span.vector-dropdown-label-text",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Tools",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 4326,
+  "sel": "a#mwCPA > span.cite-accessibility-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Jumpupto:",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 4385,
+  "sel": "a#mwCSE > span.cite-accessibility-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Jumpupto:",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 4418,
+  "sel": "a#mwCTs > span.cite-accessibility-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Jumpupto:",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 4434,
+  "sel": "a#mwCUc > span.cite-accessibility-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Jumpupto:",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 4475,
+  "sel": "a#mwCWo > span.cite-accessibility-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Jumpupto:",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 4493,
+  "sel": "a#mwCXg > span.cite-accessibility-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Jumpupto:",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 4510,
+  "sel": "a#mwCYY > span.cite-accessibility-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Jumpupto:",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 571,
+  "sel": "label#p-lang-btn-label > span.vector-dropdown-label-text",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 568,
+    "sel": "input#p-lang-btn-checkbox",
+    "position": "absolute",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 1489,
+  "sel": "p#mwEg",
+  "fraction": 0.4,
+  "by": [
+   {
+    "id": 1115,
+    "sel": "tbody > tr:nth-of-type(1) > th.infobox-above",
+    "position": "static",
+    "fraction": 0.1
+   },
+   {
+    "id": 1117,
+    "sel": "tbody > tr:nth-of-type(2) > td.infobox-image",
+    "position": "static",
+    "fraction": 0.2
+   },
+   {
+    "id": 1120,
+    "sel": "span > a.mw-file-description > img.mw-file-element",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "43% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 1512,
+  "sel": "p#mwJw",
+  "fraction": 0.4,
+  "by": [
+   {
+    "id": 1135,
+    "sel": "tbody > tr:nth-of-type(3) > td.infobox-image",
+    "position": "static",
+    "fraction": 0.3
+   },
+   {
+    "id": 1138,
+    "sel": "span > a.mw-file-description > img.mw-file-element",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "43% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 1525,
+  "sel": "p#mwMw",
+  "fraction": 0.4,
+  "by": [
+   {
+    "id": 1143,
+    "sel": "tr:nth-of-type(4) > th.infobox-label > a",
+    "position": "static",
+    "fraction": 0.1
+   },
+   {
+    "id": 1149,
+    "sel": "tr:nth-of-type(5) > th.infobox-label > a",
+    "position": "static",
+    "fraction": 0
+   },
+   {
+    "id": 1146,
+    "sel": "tr:nth-of-type(4) > td.infobox-data > div.monospaced",
+    "position": "static",
+    "fraction": 0.1
+   },
+   {
+    "id": 1144,
+    "sel": "tbody > tr:nth-of-type(4) > td.infobox-data",
+    "position": "static",
+    "fraction": 0.1
+   },
+   {
+    "id": 1153,
+    "sel": "tr:nth-of-type(5) > td.infobox-data > div.monospaced",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "43% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5281,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5288,
+  "sel": "li.nv-view > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5291,
+  "sel": "li.nv-talk > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5294,
+  "sel": "li.nv-edit > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5296,
+  "sel": "div#Web_browsers9770 > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 16.0512,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5305,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5325,
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5382,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5391,
+  "sel": "tr:nth-of-type(1) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5398,
+  "sel": "tr:nth-of-type(1) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5447,
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5470,
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5509,
+  "sel": "tr:nth-of-type(4) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5523,
+  "sel": "tr:nth-of-type(5) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5572,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5581,
+  "sel": "tr:nth-of-type(1) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5605,
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5655,
+  "sel": "tr:nth-of-type(3) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5683,
+  "sel": "tr:nth-of-type(4) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5791,
+  "sel": "ul > li:nth-of-type(1) > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5793,
+  "sel": "ul > li:nth-of-type(2) > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5795,
+  "sel": "ul > li:nth-of-type(3) > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5805,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5812,
+  "sel": "li.nv-view > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5815,
+  "sel": "li.nv-talk > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5818,
+  "sel": "li.nv-edit > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5820,
+  "sel": "div#Style_sheet_languages770 > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 16.0512,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5869,
+  "sel": "ul > li:nth-of-type(1) > a.new",
+  "fg": "#bf3c2c",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.07,
+  "msg": "contrast 4.07 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5871,
+  "sel": "ul > li:nth-of-type(2) > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5873,
+  "sel": "ul > li:nth-of-type(3) > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5883,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5890,
+  "sel": "li.nv-view > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5893,
+  "sel": "li.nv-talk > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5896,
+  "sel": "li.nv-edit > a > abbr",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5898,
+  "sel": "div#World_Wide_Web_Consortium_(W3C)7393 > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 16.0512,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5908,
+  "sel": "tr:nth-of-type(1) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 6096,
+  "sel": "tr:nth-of-type(3) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 6243,
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 6276,
+  "sel": "td.navbox-abovebelow > div > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 6299,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 6301,
+  "sel": "div#Authority_control_databases_frameless&#124;text-top&#124;10px&#124;alt=Edit_this_at_Wikidata&#124;link=https&#58;//www.wikidata.org/wiki/Q46441#identifiers&#124;class=noprint&#124;Edit_this_at_Wikidata1351 > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 16.0512,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "font-sizes",
+  "count": 19,
+  "max": 6,
+  "sizes": [
+   "16px",
+   "14px",
+   "12px",
+   "11.2px",
+   "28.8px",
+   "17.6px",
+   "14.08px",
+   "11.264px",
+   "20.416px",
+   "14.249px",
+   "12.8px",
+   "24px",
+   "13px",
+   "19.2px",
+   "18.88px",
+   "14.144px",
+   "14.4px",
+   "13.68px",
+   "16.0512px"
+  ],
+  "msg": "19 distinct font sizes (max 6)",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 105,
+  "sel": "div.vector-header-start > a.mw-logo > span.mw-logo-container",
+  "axis": "y",
+  "gap": 5,
+  "between": [
+   106,
+   107
+  ],
+  "msg": "5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 187,
+  "sel": "div#vector-toc",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   188,
+   192
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 569,
+  "sel": "label#p-lang-btn-label",
+  "axis": "x",
+  "gap": 6,
+  "between": [
+   570,
+   571
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1016,
+  "sel": "div#vector-appearance",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   1017,
+   1021
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1021,
+  "sel": "div#skin-client-prefs-vector-feature-custom-font-size",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   1022,
+   1023
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1027,
+  "sel": "li.mw-list-item > div > form",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   1028,
+   1033
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1044,
+  "sel": "div#skin-client-prefs-vector-feature-limited-width",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   1045,
+   1046
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1050,
+  "sel": "li.mw-list-item > div > form",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   1051,
+   1056
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1062,
+  "sel": "div#skin-client-prefs-skin-theme",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   1063,
+   1066
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1070,
+  "sel": "li.mw-list-item > div > form",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   1071,
+   1076
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1097,
+  "sel": "div#mw-content-text > div.mw-content-ltr",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   4080,
+   4093
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1097,
+  "sel": "div#mw-content-text > div.mw-content-ltr",
+  "axis": "y",
+  "gap": 7.2,
+  "between": [
+   5161,
+   5198
+  ],
+  "msg": "7.2px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1113,
+  "sel": "table#mwCQ > tbody",
+  "axis": "y",
+  "gap": 3,
+  "between": [
+   1114,
+   1116
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1141,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(4)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1142,
+   1144
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1147,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(5)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1148,
+   1151
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1154,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(6)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1155,
+   1158
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1159,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(7)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1160,
+   1162
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1164,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(8)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1165,
+   1167
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1178,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(9)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1179,
+   1180
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1182,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(10)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1183,
+   1186
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1188,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(11)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1189,
+   1191
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1193,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(12)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1194,
+   1197
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1198,
+  "sel": "table#mwCQ > tbody > tr:nth-of-type(13)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   1199,
+   1200
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1554,
+  "sel": "section#mwTg",
+  "axis": "y",
+  "gap": 4.8,
+  "between": [
+   2552,
+   2743
+  ],
+  "msg": "4.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1559,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1564,
+  "sel": "section#mwUQ",
+  "axis": "y",
+  "gap": 4.8,
+  "between": [
+   1565,
+   1574
+  ],
+  "msg": "4.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1569,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1582,
+  "sel": "section#mwWg",
+  "axis": "y",
+  "gap": 4.8,
+  "between": [
+   1583,
+   1592
+  ],
+  "msg": "4.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1587,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1601,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1631,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1678,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1727,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1772,
+  "sel": "tr#mw7Q",
+  "axis": "x",
+  "gap": 475.8,
+  "between": [
+   1773,
+   1778
+  ],
+  "msg": "475.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2161,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2177,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2194,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2213,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2343,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2466,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2475,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2484,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2498,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2557,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2674,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2748,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2774,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2819,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2899,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2991,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3015,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3044,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3054,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3064,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3074,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3089,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3135,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3300,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3380,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3429,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3466,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3490,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3514,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3718,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3845,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3879,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3888,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3899,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3916,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3925,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3947,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3954,
+  "sel": "section#mwB_8",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   3955,
+   3962
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3959,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3962,
+  "sel": "section#mwCAA",
+  "axis": "y",
+  "gap": 4.8,
+  "between": [
+   3963,
+   3972
+  ],
+  "msg": "4.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3967,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3975,
+  "sel": "section#mwCAQ",
+  "axis": "y",
+  "gap": 4.8,
+  "between": [
+   3976,
+   3985
+  ],
+  "msg": "4.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3980,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3993,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4000,
+  "sel": "section#mwCA0",
+  "axis": "y",
+  "gap": 4.8,
+  "between": [
+   4001,
+   4010
+  ],
+  "msg": "4.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4005,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4013,
+  "sel": "section#mwCBE",
+  "axis": "y",
+  "gap": 4.8,
+  "between": [
+   4014,
+   4023
+  ],
+  "msg": "4.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4018,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4029,
+  "sel": "section#mwCBY",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   4030,
+   4037
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4034,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4037,
+  "sel": "section#mwCBc",
+  "axis": "y",
+  "gap": 4.8,
+  "between": [
+   4038,
+   4047
+  ],
+  "msg": "4.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4042,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4071,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4080,
+  "sel": "section#mwCDA",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   4081,
+   4088
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4085,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4093,
+  "sel": "section#mwCDY",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   4094,
+   4103
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4098,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4104,
+  "sel": "ol#mwCDk",
+  "axis": "y",
+  "gap": 1.4,
+  "between": [
+   4105,
+   4118
+  ],
+  "msg": "1.4px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5161,
+  "sel": "section#mwC5g",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   5162,
+   5171
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5166,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5172,
+  "sel": "div#mwC5o > ul",
+  "axis": "y",
+  "gap": 1.4,
+  "between": [
+   5173,
+   5184
+  ],
+  "msg": "1.4px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5198,
+  "sel": "section#mwC5s",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   5199,
+   5263
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5198,
+  "sel": "section#mwC5s",
+  "axis": "y",
+  "gap": 290.6,
+  "between": [
+   5263,
+   5275
+  ],
+  "msg": "290.6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5203,
+  "sel": "div.mw-heading > span.mw-editsection > a",
+  "axis": "x",
+  "gap": 27.5,
+  "between": [
+   null,
+   null
+  ],
+  "msg": "27.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5218,
+  "sel": "div.side-box-text > ul > li:nth-of-type(1)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   5220,
+   5223
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5225,
+  "sel": "div.side-box-text > ul > li:nth-of-type(2)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   5226,
+   5229
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5231,
+  "sel": "div.side-box-text > ul > li:nth-of-type(3)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   5232,
+   5235
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5237,
+  "sel": "div.side-box-text > ul > li:nth-of-type(4)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   5238,
+   5241
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5243,
+  "sel": "div.side-box-text > ul > li:nth-of-type(5)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   5244,
+   5247
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5249,
+  "sel": "div.side-box-text > ul > li:nth-of-type(6)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   5250,
+   5253
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 5255,
+  "sel": "div.side-box-text > ul > li:nth-of-type(7)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   5256,
+   5259
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 6279,
+  "sel": "div#mwC6c",
+  "axis": "x",
+  "gap": 14.1,
+  "between": [
+   6280,
+   6282
+  ],
+  "msg": "14.1px gap is not on the spacing scale",
+  "vw": 1280
+ }
+]

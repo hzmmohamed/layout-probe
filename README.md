@@ -22,7 +22,16 @@ runs each, with the same "find the layout bugs" prompt for both setups. With
 the probe skill, **every model found 10/10 planted bugs with 0 false alarms in
 every run**, using 2–5× fewer tokens and finishing 1.7–4× faster. With
 screenshots only, models found 7–9/10 and raised one false alarm per run.
-Details and caveats are in [Experiment](#full-matrix-4-models--ab--3-runs).
+Details and caveats are in [Experiment](#full-matrix-4-models--ab--3-runs). For
+a picture of each test case, see the [testbed gallery](docs/TESTBED.md).
+
+**On real sites.** On 10 live production pages, the probes needed three rounds
+of noise fixes. After those, about **21% of findings are real** (35% for
+contrast), and the output is about 2k tokens per page. 27 of the 28 real
+defects were WCAG contrast failures, several on gradients or photos. The
+geometry probes found almost nothing real on finished sites; they are for
+checking your own UI as you build it. See [Real-world check](#real-world-check)
+and the full write-up in [docs/REAL-WORLD.md](docs/REAL-WORLD.md).
 
 ## Running it
 
@@ -65,16 +74,22 @@ The testbed passes on Chrome for Testing 156 and 159 and on ungoogled-chromium
 
 | probe | how | fails when |
 |---|---|---|
-| `overflow` | `scrollWidth > clientWidth` (and height), skipping scroll containers and intentional ellipsis | content spills out of its box. It reports the innermost culprit and also flags `html` when the page scrolls sideways |
-| `lines` | a `Range.getClientRects()` rect for each character, grouped into line boxes | a title has more than `maxLines` lines. `breaks` lists the text of each line |
+| `overflow` | `scrollWidth > clientWidth` (and height) on in-flow content: positioned decorations and pseudo-elements are switched off while measuring. Scroll containers, clipped overflow, floats, table cells, rotated boxes, negative-margin gutters and overhangs under 3px are skipped | content spills out of its box. It reports the innermost culprit and also flags `html` when the page scrolls sideways (measured on the page as-is) |
+| `lines` *(house rule)* | a `Range.getClientRects()` rect for each character, grouped into line boxes | a title has more than `maxLines` lines. `breaks` lists the text of each line. Runs only when `maxLines` is configured or a `--selector` is given |
 | `truncated` | character rects compared with the clip box (and the ellipsis width). JS truncation is detected as `…` plus a `title` | the cut is harmful: the **start** is hidden (including RTL text in an LTR box), or the **end** is hidden while the tail carries identity (`.pdf`, `v7`, a number). `side` is start, middle or end |
-| `occluded` | a 7×3 grid of `elementsFromPoint` samples | something that is not the element, an ancestor or a descendant is on top. Reports the covering element (its nearest fixed, sticky or absolute ancestor) and the fraction covered |
-| `contrast` | text colour composited over the stack under the first glyph | WCAG ratio < 4.5 (< 3 for large text). If the walk hits a gradient, image, `opacity`, a blend mode or a filter, it switches to **pixels**: two cropped screenshots, with and without the text, give the glyph colour and the background under each glyph. These results are flagged `pixelBased: true` |
-| `lint` | **one CDP `DOMSnapshot.captureSnapshot`** call (bounds and computed styles for every node) | a gap between siblings is off the spacing scale, a left edge is 0.5–3px off its siblings' common edge, there are more than `maxFontSizes` distinct sizes, or a colour is not in `colorTokens` |
+| `occluded` | `elementsFromPoint` at glyph centres (for text) or a 7×3 grid (for controls) | something that is not the element, an ancestor, a descendant, a neighbouring inline run or an identical text copy is on top. Reports the covering element (its nearest fixed, sticky or absolute ancestor) and the fraction covered |
+| `contrast` | text colour (with alpha) composited over the stack under the first glyph | WCAG ratio < 4.5 (< 3 for large text). If the walk hits a gradient, image, `opacity`, blend mode, filter or pseudo-element background, or finds nothing opaque, it switches to **pixels**. The foreground comes from CSS (from pixels only when opacity, blend or filter alter it). The background comes from a screenshot with all text hidden, under every glyph pixel, worst 10%. Results are flagged `pixelBased: true` |
+| `lint` *(house rules)* | **one CDP `DOMSnapshot.captureSnapshot`** call (bounds and computed styles for every node) | Each rule runs only when its parameter is configured: a gap off `spacingScale`, a left edge within `alignTolerance` px of its siblings' common edge, more than `maxFontSizes` distinct sizes, or a colour not in `colorTokens` |
 | `matrix` | widths 320/375/768/1024/1440 × fixtures (empty, 1 char, long, 200-char URL, German compounds, CJK, RTL, emoji/ZWJ) injected into `[data-slot]` | reports failures only. Identical failures are merged across widths (`vw: [320,375]`) |
 
 The spacing scale, colour tokens and thresholds live in `layout-probe.config.json`
-(the nearest one above the page is used) or come from `--config`.
+(the nearest one above the page is used) or come from `--config`. Without a
+config, only the universal probes run (overflow, truncated, occluded,
+contrast). Repeated findings are grouped into one record with `count` and
+`ids`. Text that is hidden from sight but kept for screen readers is skipped:
+sr-only, `font-size:0` or off-screen labels, and `opacity:0` layers. Pages are
+loaded with `prefers-reduced-motion: reduce` and CSP bypassed, so the probe
+script can run.
 
 **DOMSnapshot verdict.** It made the whole-page design lint simpler: one round
 trip returns flat arrays of bounds and styles, with no in-page traversal code.
@@ -107,7 +122,9 @@ PASS: every non-compositing planted bug found, controls clean
 ```
 
 All 10 planted bugs were found, including the compositing one, and nothing
-extra was reported on any page. As a sanity check, the CLI was run on a copy of
+extra was reported on any page. The [testbed gallery](docs/TESTBED.md) shows
+every page at 375px with the probe's findings drawn on it, next to how often
+the screenshot-only agents found each bug. As a sanity check, the CLI was run on a copy of
 the profile-card control with `overflow-wrap` and `dir="auto"` stripped. The
 matrix flagged the URL and German fixtures overflowing at every width, and RTL
 truncation at 320px. On this machine a page takes about 0.25 s with original
@@ -178,8 +195,21 @@ smoke test first.
 ### Full matrix: 4 models × A/B × 3 runs
 
 Per-run gradings, timings and findings are in `experiment/results/matrix/`, and
-skill-creator's aggregate is in `benchmark.md`. Each cell below is the mean over
-the runs that completed.
+skill-creator's aggregate is in `benchmark.md`. These runs used the CLI as it
+stood before the real-world work. The testbed still passes unchanged with the
+current CLI, because its config turns the house rules on.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/results-dark.svg">
+  <img alt="Dot plot per model: probe-skill runs all at 10 of 10 bugs, lower tokens and wall time; screenshot runs at 7 to 9 with 2 to 5 times the tokens" src="docs/img/results-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/per-bug-dark.svg">
+  <img alt="Heatmap of runs that found each planted bug: screenshot-only runs mostly miss the 18px gap and often the Hebrew truncation; probe runs find all 10 in 12 of 12 runs" src="docs/img/per-bug-light.svg">
+</picture>
+
+Each cell below is the mean over the runs that completed.
 
 | model | setup | bugs found (per run) | false alarms | tokens | wall time | turns | screenshots | cost* |
 |---|---|---|---|---|---|---|---|---|
@@ -232,22 +262,57 @@ the means. The other two Haiku A runs used the same sandbox without problems.
 - Grading matches findings on file and category, so it can't tell a vague
   finding from a precise one.
 
+## Real-world check
+
+The probes ran on 10 live production pages (Wikipedia, Hacker News, GitHub,
+MDN, GOV.UK, BBC News, Stripe, nixos.org, tailwindcss.com, linear.app) at 375
+and 1280px, with no config. Every finding was checked by hand on a crop, and
+each noise cause found that way became a fix.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/realworld-funnel-dark.svg">
+  <img alt="Findings per page fell from 29-504 at v0 to 1-45 at v3" src="docs/img/realworld-funnel-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/realworld-triage-dark.svg">
+  <img alt="Triage: contrast is 35% real; the geometry probes found 1 real defect in 57 findings; overall 21% real at v3, up from 11% at v2" src="docs/img/realworld-triage-light.svg">
+</picture>
+
+- **Contrast transfers.** 27 of the 28 real findings are WCAG failures,
+  including white text over a photo and purple copy over a gradient, measured
+  from pixels.
+- **Geometry probes found 1 real defect in 57 findings** on finished sites.
+  What still looks geometrically odd on a polished page is mostly deliberate.
+  They belong in your own build loop, with your config and `data-slot`
+  fixtures, which this check didn't exercise.
+- **Noise came in named patterns, and fixing them doubled precision (11% →
+  21%) without losing a real finding.** Examples: rotated labels, grid
+  gutters, animations, float wrap, duplicate text layers. The biggest
+  remaining bucket is text inside product mockups, which is a judgement call
+  rather than a mis-measurement.
+
+Full write-up, examples and method: [docs/REAL-WORLD.md](docs/REAL-WORLD.md).
+
 ## Next steps
 
 1. **Held-out testbed.** Write a second set of planted bugs *after* freezing
    the CLI, so B is tested on generalisation, not on the bugs it was tuned on.
-2. **Harder testbed.** Real pages are noisy. Add a few real-world pages with
-   unplanted and planted bugs, and measure how often the lint fires on
-   legitimate design (centered content, optical alignment, distributed flex
-   space).
+2. **A real product, in its own build loop.** Add `layout-probe.config.json`
+   (scale, tokens, line limits) and `data-slot` to a real app's components,
+   then measure the house rules and fixture matrix there. The real-world check
+   only covered config-free audits.
+   **Agents on real pages.** Run the A/B harness against live pages, with the
+   triaged findings as partial ground truth.
 3. **Scroll and state.** Probes only see the page after `load`. Add scroll
    positions (a sticky header over anchored sections) plus hover and focus
    states.
 4. **Warm browser / MCP.** The CLI takes about 0.25–0.5 s per page and width
    cold. Build an MCP server only if agents loop over many probe calls in a
    session and startup shows up in wall time.
-5. **Contrast precision.** Sample several glyph points per element instead of
-   the first glyph, and handle `::before`/`::after` backgrounds.
+5. **Contrast speed and incidental text.** The pixel fallback takes up to
+   22 s per page; cache background shots per region. Add a way to mark mockup
+   or illustration regions as incidental, so their text is skipped.
 6. **Revisit the truncation control.** Decide whether an always-truncated
    role line is a bug. If it is, make the probe flag end truncation that hides
    text at every width. If not, give the control room to show the text at

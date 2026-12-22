@@ -1,0 +1,220 @@
+[
+ {
+  "crop": "crops/stripe-1280-1.png",
+  "probe": "overflow",
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > button.hds-button",
+  "verdict": "debatable",
+  "reason": "\"Products\" nav buttons measure 12px wider than their box but render cleanly with the chevron; no visible harm."
+ },
+ {
+  "crop": "crops/stripe-1280-2.png",
+  "probe": "overflow",
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > a.hds-button",
+  "verdict": "debatable",
+  "reason": "\"Pricing\" nav link measures 12px wider than its box; looks normal."
+ },
+ {
+  "crop": "crops/stripe-1280-3.png",
+  "probe": "overflow",
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "verdict": "debatable",
+  "reason": "Hero heading 3px taller than its box from stacked text layers; nothing visibly clipped."
+ },
+ {
+  "crop": "crops/stripe-1280-4.png",
+  "probe": "overflow",
+  "sel": "section.hds-color-mode > div.section-container > div.section-row",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Stats row renders normally inside the section; negative-margin gutter."
+ },
+ {
+  "crop": "crops/stripe-1280-5.png",
+  "probe": "overflow",
+  "sel": "div.section-row > section.section-row > section.startups-carousel",
+  "verdict": "noise",
+  "cause": "carousel",
+  "reason": "Startup stories carousel with peeking fourth card and arrow controls; intentional."
+ },
+ {
+  "crop": "crops/stripe-1280-6.png",
+  "probe": "overflow",
+  "sel": "div.section-container > div.section-row > section.section-row",
+  "verdict": "noise",
+  "cause": "carousel",
+  "reason": "Testimonial carousel container is full-bleed by design; content shown is intact."
+ },
+ {
+  "crop": "crops/stripe-1280-7.png",
+  "probe": "overflow",
+  "sel": "section.section-row > div.section-row > div.squeezy-carousel__items-details-container",
+  "verdict": "noise",
+  "cause": "carousel",
+  "reason": "8498px is the track of a horizontal carousel; intentional."
+ },
+ {
+  "crop": "crops/stripe-1280-8.png",
+  "probe": "truncated",
+  "sel": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__inner > div.modular-solutions-bento-card__content",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Mock checkout illustration in a bento card is intentionally cropped; hidden text is rotating locale variants."
+ },
+ {
+  "crop": "crops/stripe-1280-9.png",
+  "probe": "truncated",
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Email field shows \"damian.michelfelder@example.com\" in full; hidden text is the other rotating values."
+ },
+ {
+  "crop": "crops/stripe-1280-10.png",
+  "probe": "truncated",
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "\"Karte\" is visible; the \"entirely hidden\" text is the other locale variants of the ticker."
+ },
+ {
+  "crop": "crops/stripe-1280-11.png",
+  "probe": "truncated",
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Item card shows the full Japanese subscription item; hidden text is other rotating variants."
+ },
+ {
+  "crop": "crops/stripe-1280-12.png",
+  "probe": "truncated",
+  "sel": "div.payments-graphic__checkout-payment-table > div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Currency values shown in full; hidden text is the other rotating variants."
+ },
+ {
+  "crop": "crops/stripe-1280-13.png",
+  "probe": "occluded",
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "verdict": "noise",
+  "cause": "duplicate-text-layer",
+  "reason": "Headline covered by its own duplicate blend layer; text fully visible."
+ },
+ {
+  "crop": "crops/stripe-1280-14.png",
+  "probe": "occluded",
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "verdict": "noise",
+  "cause": "duplicate-text-layer",
+  "reason": "Hero sub-copy covered by its own duplicate blend layer; text fully visible."
+ },
+ {
+  "crop": "crops/stripe-1280-15.png",
+  "probe": "occluded",
+  "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+  "verdict": "noise",
+  "cause": "duplicate-text-layer",
+  "reason": "Footnote \"1\" covered by its duplicate layer; visible."
+ },
+ {
+  "crop": "crops/stripe-1280-16.png",
+  "probe": "occluded",
+  "sel": "ul.logo-carousel__marquee > li.logo-carousel__item > a.hds-link",
+  "verdict": "noise",
+  "cause": "hidden-overlay",
+  "reason": "Google logo in the marquee is fully visible; the fixed notifications shell covering it is an empty transparent container."
+ },
+ {
+  "crop": "crops/stripe-1280-17.png",
+  "probe": "occluded",
+  "sel": "div.UniversalChatCtaCard__header > div.UniversalChatCtaCard__avatars > img.UniversalChatCtaCard__avatar",
+  "verdict": "noise",
+  "cause": "hidden-overlay",
+  "reason": "Sales chat avatar is fully visible; covered only by the empty notifications shell."
+ },
+ {
+  "crop": "crops/stripe-1280-18.png",
+  "probe": "contrast",
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "verdict": "noise",
+  "cause": "duplicate-text-layer",
+  "reason": "#81b81a is the colour of the hidden blend-mode layer; the visible sub-copy is slate on white (high contrast at the left)."
+ },
+ {
+  "crop": "crops/stripe-1280-19.png",
+  "probe": "contrast",
+  "sel": "div.payments-graphic__terminal-transaction-button-text > div.payments-graphic__terminal-transaction-button-text-values > div:nth-of-type(1)",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "The orange-on-peach variant is not the one on screen; the visible \"Weiter\" button is dark text on grey."
+ },
+ {
+  "crop": "crops/stripe-1280-20.png",
+  "probe": "contrast",
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Black-on-white at 1.00:1: the mock card-holder field text is not rendered yet; field appears empty."
+ },
+ {
+  "crop": "crops/stripe-1280-21.png",
+  "probe": "contrast",
+  "sel": "span#stat-payments-volume-description",
+  "verdict": "noise",
+  "cause": "wrong-background",
+  "reason": "Stat description is dim slate on dark navy, but the probe measured it against white; may still fail on navy, but this measurement is wrong."
+ },
+ {
+  "crop": "crops/stripe-1280-22.png",
+  "probe": "contrast",
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(2)",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Digit of the animated GDP ticker in its outgoing state; settled #64748d on white passes 4.5:1."
+ },
+ {
+  "crop": "crops/stripe-1280-23.png",
+  "probe": "contrast",
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(11)",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "\"%\" of the animated ticker mid-transition; settled value passes."
+ },
+ {
+  "crop": "crops/stripe-1280-24.png",
+  "probe": "contrast",
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "verdict": "noise",
+  "cause": "pixel-sampling",
+  "reason": "\"grow your revenue.\" in dark purple over the lavender gradient reads clearly; reported fg/bg luminances imply >=3.1:1, so 1.82 is a sampling artefact."
+ },
+ {
+  "crop": "crops/stripe-1280-25.png",
+  "probe": "contrast",
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "verdict": "real",
+  "reason": "Hero sub-copy \"...business banking, and ... from your\" turns mid-purple over a pink/lilac gradient; worst ~2:1 for 28px+ text, visibly weak."
+ },
+ {
+  "crop": "crops/stripe-1280-26.png",
+  "probe": "contrast",
+  "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+  "verdict": "real",
+  "reason": "Footnote marker \"1\" is purple on pink gradient (~2.3:1) and barely distinguishable."
+ },
+ {
+  "crop": "crops/stripe-1280-27.png",
+  "probe": "contrast",
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Outline is empty: this is a non-displayed URL variant of the rotating mock browser bar."
+ },
+ {
+  "crop": "crops/stripe-1280-28.png",
+  "probe": "contrast",
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "verdict": "debatable",
+  "reason": "Grey 9px \"cartsy.com/checkout\" on pale peach (3.24:1) inside a mock browser illustration; incidental text."
+ }
+]

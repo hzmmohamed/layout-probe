@@ -1,0 +1,26 @@
+[
+ {
+  "probe": "overflow",
+  "id": 41,
+  "sel": "div#global-cookie-message > div.govuk-cookie-banner__message",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "div#global-cookie-message > div.govuk-cookie-banner__message > div.govuk-grid-row",
+  "msg": "content is 15px wider than its box",
+  "vw": 375,
+  "crop": "crops/gov-uk-375-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 67,
+  "sel": "div.gem-c-layout-super-navigation-header__nav-wrapper > div.gem-c-layout-super-navigation-header__container > nav.gem-c-layout-super-navigation-header__content",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "h2#super-navigation-menu-heading",
+  "msg": "content is 15px wider than its box",
+  "vw": 375,
+  "crop": "crops/gov-uk-375-2.png"
+ }
+]

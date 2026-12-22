@@ -1,0 +1,978 @@
+[
+ {
+  "probe": "overflow",
+  "id": 171,
+  "sel": "div.logged-out > div.position-relative > a.px-2",
+  "axis": "x",
+  "by": 8,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 8px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 171,
+  "sel": "div.logged-out > div.position-relative > a.px-2",
+  "axis": "y",
+  "by": 272,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 272px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 202,
+  "sel": "div > header.root__q6pgdo > h2.visuallyHidden__TIbnmb",
+  "axis": "x",
+  "by": 201,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 201px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 202,
+  "sel": "div > header.root__q6pgdo > h2.visuallyHidden__TIbnmb",
+  "axis": "y",
+  "by": 35,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 35px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 220,
+  "sel": "span.Primer_Brand__Button-module__Button__text___ED0bX > span.Primer_Brand__Text-module__Text___XeGJJ > span.visually-hidden",
+  "axis": "x",
+  "by": 43,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 43px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 220,
+  "sel": "span.Primer_Brand__Button-module__Button__text___ED0bX > span.Primer_Brand__Text-module__Text___XeGJJ > span.visually-hidden",
+  "axis": "y",
+  "by": 20,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 728,
+  "sel": "div > header.GlobalNav > h2.prc-src-InternalVisuallyHidden-2YaI6",
+  "axis": "x",
+  "by": 256,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 256px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 728,
+  "sel": "div > header.GlobalNav > h2.prc-src-InternalVisuallyHidden-2YaI6",
+  "axis": "y",
+  "by": 35,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 35px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 733,
+  "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 739,
+  "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 746,
+  "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 781,
+  "sel": "span.prc-Button-Label-FWkx3 > span > span.prc-src-InternalVisuallyHidden-2YaI6",
+  "axis": "x",
+  "by": 35,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 35px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 781,
+  "sel": "span.prc-Button-Label-FWkx3 > span > span.prc-src-InternalVisuallyHidden-2YaI6",
+  "axis": "y",
+  "by": 20,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 835,
+  "sel": "span.prc-Button-ButtonContent-Iohp5 > span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "axis": "x",
+  "by": 17,
+  "clipped": true,
+  "culprit": "span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB > span",
+  "msg": "content is 17px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 835,
+  "sel": "span.prc-Button-ButtonContent-Iohp5 > span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "axis": "y",
+  "by": 19,
+  "clipped": true,
+  "culprit": "span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB > span",
+  "msg": "content is 19px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 846,
+  "sel": "span.prc-Button-ButtonContent-Iohp5 > span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "axis": "x",
+  "by": 17,
+  "clipped": true,
+  "culprit": "span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB > span",
+  "msg": "content is 17px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 846,
+  "sel": "span.prc-Button-ButtonContent-Iohp5 > span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "axis": "y",
+  "by": 19,
+  "clipped": true,
+  "culprit": "span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB > span",
+  "msg": "content is 19px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 854,
+  "sel": "div.NarrowOnly__KfauzV > div.sidebarSection__oqw6Y8 > h3.sr-only",
+  "axis": "x",
+  "by": 96,
+  "clipped": true,
+  "culprit": "div.sidebarSection__oqw6Y8 > h3.sr-only > span",
+  "msg": "content is 96px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 854,
+  "sel": "div.NarrowOnly__KfauzV > div.sidebarSection__oqw6Y8 > h3.sr-only",
+  "axis": "y",
+  "by": 47,
+  "clipped": true,
+  "culprit": "div.sidebarSection__oqw6Y8 > h3.sr-only > span",
+  "msg": "content is 47px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 862,
+  "sel": "div.NarrowOnly__KfauzV > div.sidebarSection__oqw6Y8 > h3.sr-only",
+  "axis": "x",
+  "by": 158,
+  "clipped": true,
+  "culprit": "div.sidebarSection__oqw6Y8 > h3.sr-only > span",
+  "msg": "content is 158px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 862,
+  "sel": "div.NarrowOnly__KfauzV > div.sidebarSection__oqw6Y8 > h3.sr-only",
+  "axis": "y",
+  "by": 47,
+  "clipped": true,
+  "culprit": "div.sidebarSection__oqw6Y8 > h3.sr-only > span",
+  "msg": "content is 47px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 882,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "axis": "x",
+  "by": 78,
+  "clipped": true,
+  "culprit": "div.insightStats__Z3jICr > h3.sr-only > span",
+  "msg": "content is 78px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 882,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "axis": "y",
+  "by": 47,
+  "clipped": true,
+  "culprit": "div.insightStats__Z3jICr > h3.sr-only > span",
+  "msg": "content is 47px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 889,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "axis": "x",
+  "by": 145,
+  "clipped": true,
+  "culprit": "div.insightStats__Z3jICr > h3.sr-only > span",
+  "msg": "content is 145px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 889,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "axis": "y",
+  "by": 47,
+  "clipped": true,
+  "culprit": "div.insightStats__Z3jICr > h3.sr-only > span",
+  "msg": "content is 47px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 896,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "axis": "x",
+  "by": 84,
+  "clipped": true,
+  "culprit": "div.insightStats__Z3jICr > h3.sr-only > span",
+  "msg": "content is 84px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 896,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "axis": "y",
+  "by": 47,
+  "clipped": true,
+  "culprit": "div.insightStats__Z3jICr > h3.sr-only > span",
+  "msg": "content is 47px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 988,
+  "sel": "div.Box_3__eg9tXU > div.Box__B2eZet > h2.sr-only",
+  "axis": "x",
+  "by": 118,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 118px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 988,
+  "sel": "div.Box_3__eg9tXU > div.Box__B2eZet > h2.sr-only",
+  "axis": "y",
+  "by": 95,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 95px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1021,
+  "sel": "div.d-flex > div.d-flex > h2.sr-only",
+  "axis": "x",
+  "by": 112,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 112px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1021,
+  "sel": "div.d-flex > div.d-flex > h2.sr-only",
+  "axis": "y",
+  "by": 47,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 47px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1041,
+  "sel": "h2#folders-and-files",
+  "axis": "x",
+  "by": 113,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 113px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1041,
+  "sel": "h2#folders-and-files",
+  "axis": "y",
+  "by": 143,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 143px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1428,
+  "sel": "div.Box_2__zaRucd > div.Box_3__Na7qEQ > h2.prc-src-InternalVisuallyHidden-2YaI6",
+  "axis": "x",
+  "by": 311,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 311px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1428,
+  "sel": "div.Box_2__zaRucd > div.Box_3__Na7qEQ > h2.prc-src-InternalVisuallyHidden-2YaI6",
+  "axis": "y",
+  "by": 35,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 35px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1433,
+  "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1439,
+  "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1488,
+  "sel": "div.js-snippet-clipboard-copy-unpositioned > article.markdown-body > div.markdown-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "a#user-content-with-nix-recommended",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1510,
+  "sel": "div.js-snippet-clipboard-copy-unpositioned > article.markdown-body > div.markdown-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "a#user-content-without-nix",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1542,
+  "sel": "div.js-snippet-clipboard-copy-unpositioned > article.markdown-body > div.markdown-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "a#user-content-probes",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1675,
+  "sel": "div.js-snippet-clipboard-copy-unpositioned > article.markdown-body > div.markdown-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "a#user-content-pilot",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1977,
+  "sel": "h2.sectionHeading__4n11uG > span.headingLinkWrapper__p09IkX > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "axis": "x",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1977,
+  "sel": "h2.sectionHeading__4n11uG > span.headingLinkWrapper__p09IkX > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 2016,
+  "sel": "div.logged-out > footer.footer > h2.sr-only",
+  "axis": "x",
+  "by": 76,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 76px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 2016,
+  "sel": "div.logged-out > footer.footer > h2.sr-only",
+  "axis": "y",
+  "by": 35,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 35px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 2024,
+  "sel": "h3#sr-footer-heading",
+  "axis": "x",
+  "by": 103,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 103px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 2024,
+  "sel": "h3#sr-footer-heading",
+  "axis": "y",
+  "by": 59,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 59px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "lines",
+  "id": 1041,
+  "sel": "h2#folders-and-files",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Folders",
+   "and",
+   "files"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 171,
+  "sel": "div.logged-out > div.position-relative > a.px-2",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Skiptocontent",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 202,
+  "sel": "div > header.root__q6pgdo > h2.visuallyHidden__TIbnmb",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Navigation Menu",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 220,
+  "sel": "span.Primer_Brand__Button-module__Button__text___ED0bX > span.Primer_Brand__Text-module__Text___XeGJJ > span.visually-hidden",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Sign in",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 728,
+  "sel": "div > header.GlobalNav > h2.prc-src-InternalVisuallyHidden-2YaI6",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Repository navigation",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 781,
+  "sel": "span.prc-Button-Label-FWkx3 > span > span.prc-src-InternalVisuallyHidden-2YaI6",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "items",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 835,
+  "sel": "span.prc-Button-ButtonContent-Iohp5 > span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": " (0)",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 843,
+  "sel": "a.prc-Button-ButtonBase-9n-Xk > span.prc-Button-ButtonContent-Iohp5 > span.prc-Button-Label-FWkx3",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Star0 (0)",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 846,
+  "sel": "span.prc-Button-ButtonContent-Iohp5 > span.prc-Button-Label-FWkx3 > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": " (0)",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 854,
+  "sel": "div.NarrowOnly__KfauzV > div.sidebarSection__oqw6Y8 > h3.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Topics",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 862,
+  "sel": "div.NarrowOnly__KfauzV > div.sidebarSection__oqw6Y8 > h3.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Resources",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 882,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Stars",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 889,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Watchers",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 896,
+  "sel": "div.insights__9SON7y > div.insightStats__Z3jICr > h3.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Forks",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 988,
+  "sel": "div.Box_3__eg9tXU > div.Box__B2eZet > h2.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Latestcommit",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 1021,
+  "sel": "div.d-flex > div.d-flex > h2.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "History",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 1041,
+  "sel": "h2#folders-and-files",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Foldersandfiles",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 1428,
+  "sel": "div.Box_2__zaRucd > div.Box_3__Na7qEQ > h2.prc-src-InternalVisuallyHidden-2YaI6",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Repository files navigation",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 1977,
+  "sel": "h2.sectionHeading__4n11uG > span.headingLinkWrapper__p09IkX > span.prc-VisuallyHidden-VisuallyHidden-Q0qSB",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": " (2)",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 2016,
+  "sel": "div.logged-out > footer.footer > h2.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Footer",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 2024,
+  "sel": "h3#sr-footer-heading",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Footernavigation",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 903,
+  "sel": "a.prc-Link-Link-9ZwDx > span:nth-of-type(1) > strong",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 904,
+    "sel": "div.mt-2 > a.prc-Link-Link-9ZwDx > span:nth-of-type(2)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 994,
+  "sel": "span.pc-AvatarStack--variant > div.pc-AvatarStackBody > img.pc-AvatarItem",
+  "fraction": 0.5,
+  "by": [
+   {
+    "id": 992,
+    "sel": "div.CommitAttributionContainer__AilSky > span.pc-AvatarStack--variant > div.pc-AvatarStackBody",
+    "position": "absolute",
+    "fraction": 0.5
+   }
+  ],
+  "msg": "53% covered",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "font-sizes",
+  "count": 9,
+  "max": 6,
+  "sizes": [
+   "14px",
+   "24px",
+   "18px",
+   "16px",
+   "12px",
+   "32px",
+   "0px",
+   "13.6px",
+   "20px"
+  ],
+  "msg": "9 distinct font sizes (max 6)",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 721,
+  "sel": "nav.contextRegion__Wb1-GR > ol.prc-Breadcrumbs-BreadcrumbsList-BKjpe > li.prc-Breadcrumbs-ItemWrapper-k0NLn",
+  "axis": "x",
+  "gap": 5.3,
+  "between": [
+   722,
+   null
+  ],
+  "msg": "5.3px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1059,
+  "sel": "tr#folder-row-0 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1060,
+   1062
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1087,
+  "sel": "tr#folder-row-1 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1088,
+   1090
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1111,
+  "sel": "tr#folder-row-2 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1112,
+   1114
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1135,
+  "sel": "tr#folder-row-3 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1136,
+   1138
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1159,
+  "sel": "tr#folder-row-4 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1160,
+   1162
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1183,
+  "sel": "tr#folder-row-5 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1184,
+   1186
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1207,
+  "sel": "tr#folder-row-6 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1208,
+   1210
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1231,
+  "sel": "tr#folder-row-7 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1232,
+   1234
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1255,
+  "sel": "tr#folder-row-8 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1256,
+   1258
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1279,
+  "sel": "tr#folder-row-9 > td.react-directory-row-name-cell-small-screen > div.react-directory-filename-column",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1280,
+   1282
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ }
+]

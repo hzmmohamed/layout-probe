@@ -1,0 +1,135 @@
+[
+ {
+  "probe": "overflow",
+  "id": 57,
+  "sel": "div.govuk-cookie-banner__message > div.js-confirmation-buttons > button.gem-c-button",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px wider than its box",
+  "count": 2,
+  "ids": [
+   57,
+   58
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 67,
+  "sel": "div.gem-c-layout-super-navigation-header__nav-wrapper > div.gem-c-layout-super-navigation-header__container > nav.gem-c-layout-super-navigation-header__content",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "div.gem-c-layout-super-navigation-header__container > nav.gem-c-layout-super-navigation-header__content > div.gem-c-layout-super-navigation-header__search-item",
+  "msg": "content is 15px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 206,
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "axis": "x",
+  "by": 2523,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 2523px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 211,
+  "sel": "main#content > section.homepage-section > div.govuk-width-container",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "section.homepage-section > div.govuk-width-container > div.govuk-grid-row",
+  "msg": "content is 15px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 281,
+  "sel": "div.govuk-grid-row > div.govuk-grid-column-full > section.homepage-section",
+  "axis": "x",
+  "by": 6,
+  "clipped": false,
+  "culprit": "div.govuk-grid-column-full > section.homepage-section > div.govuk-grid-row",
+  "msg": "content is 6px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 404,
+  "sel": "main#content > div.govuk-width-container > div.border-top-blue-from-desktop",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "div.govuk-width-container > div.border-top-blue-from-desktop > div.govuk-grid-row",
+  "msg": "content is 15px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 482,
+  "sel": "ul.gem-c-feedback__option-list > li.gem-c-feedback__option-list-item > button.govuk-button",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px wider than its box",
+  "count": 2,
+  "ids": [
+   482,
+   485
+  ],
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 489,
+  "sel": "div.gem-c-feedback__prompt-content > div.gem-c-feedback__prompt-questions > button.govuk-button",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 524,
+  "sel": "body.gem-c-layout-for-public > footer.gem-c-layout-footer > div.govuk-width-container",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "footer.gem-c-layout-footer > div.govuk-width-container > div.govuk-footer__navigation",
+  "msg": "content is 15px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 206,
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Search GOV.UK",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 206,
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "fg": "#1d70b8",
+  "need": 4.5,
+  "size": 13.3333,
+  "bg": "#d2e2f1",
+  "ratio": 3.91,
+  "msg": "contrast 3.91 < 4.5",
+  "vw": 375
+ }
+]

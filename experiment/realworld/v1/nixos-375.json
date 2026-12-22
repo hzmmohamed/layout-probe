@@ -1,0 +1,56 @@
+[
+ {
+  "probe": "overflow",
+  "id": 121,
+  "sel": "div.flex > span.font-heading > span.flex",
+  "axis": "y",
+  "by": 146,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 146px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 127,
+  "sel": "div.flex > span.font-heading > span.text-secondary-argentinian-blue-85",
+  "axis": "y",
+  "by": 293,
+  "clipped": true,
+  "culprit": "span.font-heading > span.text-secondary-argentinian-blue-85 > ul.block",
+  "msg": "content is 293px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 57,
+  "sel": "div.my-2 > a.grid > img.col-start-1",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 53,
+    "sel": "header#site-header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 158,
+  "sel": "li.w-full > div.flex > a.flex-0",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 492,
+    "sel": "a#scroll-to-top",
+    "position": "absolute",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "10% covered",
+  "vw": 375
+ }
+]

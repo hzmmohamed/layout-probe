@@ -1,0 +1,221 @@
+[
+ {
+  "probe": "overflow",
+  "id": 119,
+  "sel": "div.px-4 > div.flex > h1.sr-only",
+  "axis": "x",
+  "by": 302,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 302px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 119,
+  "sel": "div.px-4 > div.flex > h1.sr-only",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 121,
+  "sel": "div.flex > span.font-heading > span.flex",
+  "axis": "y",
+  "by": 146,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 146px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 127,
+  "sel": "div.flex > span.font-heading > span.text-secondary-argentinian-blue-85",
+  "axis": "y",
+  "by": 293,
+  "clipped": true,
+  "culprit": "span.font-heading > span.text-secondary-argentinian-blue-85 > ul.block",
+  "msg": "content is 293px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 369,
+  "sel": "form.flex > label.relative > span.sr-only",
+  "axis": "x",
+  "by": 258,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 258px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 369,
+  "sel": "form.flex > label.relative > span.sr-only",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 391,
+  "sel": "body.text-primary-black-15 > footer > h2.sr-only",
+  "axis": "x",
+  "by": 45,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 45px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 391,
+  "sel": "body.text-primary-black-15 > footer > h2.sr-only",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 493,
+  "sel": "a#scroll-to-top > span.sr-only",
+  "axis": "x",
+  "by": 84,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 84px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 493,
+  "sel": "a#scroll-to-top > span.sr-only",
+  "axis": "y",
+  "by": 23,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 23px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "lines",
+  "id": 135,
+  "sel": "div.px-4 > div.flex > h3.font-heading",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Take control.",
+   "Every package.",
+   "Every dependency.",
+   "Every machine."
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 119,
+  "sel": "div.px-4 > div.flex > h1.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "NixOS - Reproducible, Declarative, Reliable",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 369,
+  "sel": "form.flex > label.relative > span.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Search NixOS Packages and Options",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 391,
+  "sel": "body.text-primary-black-15 > footer > h2.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Footer",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 493,
+  "sel": "a#scroll-to-top > span.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Scroll to top",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 57,
+  "sel": "div.my-2 > a.grid > img.col-start-1",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 53,
+    "sel": "header#site-header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 158,
+  "sel": "li.w-full > div.flex > a.flex-0",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 492,
+    "sel": "a#scroll-to-top",
+    "position": "absolute",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "10% covered",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 59,
+  "sel": "button#navigation-toggle",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   60,
+   61
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 375
+ }
+]

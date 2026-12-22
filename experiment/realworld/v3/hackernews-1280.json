@@ -1,0 +1,23 @@
+[
+ {
+  "probe": "contrast",
+  "id": 43,
+  "sel": "tr#51002442 > td.title > span.rank",
+  "fg": "#828282",
+  "need": 4.5,
+  "size": 13.3333,
+  "bg": "#f6f6ef",
+  "ratio": 3.54,
+  "msg": "contrast 3.54 < 4.5",
+  "count": 232,
+  "ids": [
+   43,
+   51,
+   53,
+   57,
+   58
+  ],
+  "vw": 1280,
+  "crop": "crops/hackernews-1280-1.png"
+ }
+]

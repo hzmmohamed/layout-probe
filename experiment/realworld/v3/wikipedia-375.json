@@ -1,0 +1,78 @@
+[
+ {
+  "probe": "contrast",
+  "id": 5280,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "count": 17,
+  "ids": [
+   5280,
+   5287,
+   5290,
+   5293,
+   5295
+  ],
+  "vw": 375,
+  "crop": "crops/wikipedia-375-1.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 5304,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "count": 8,
+  "ids": [
+   5304,
+   5381,
+   5571,
+   5790,
+   5792
+  ],
+  "vw": 375,
+  "crop": "crops/wikipedia-375-2.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 5324,
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "count": 14,
+  "ids": [
+   5324,
+   5390,
+   5397,
+   5446,
+   5469
+  ],
+  "vw": 375,
+  "crop": "crops/wikipedia-375-3.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 5868,
+  "sel": "ul > li:nth-of-type(1) > a.new",
+  "fg": "#bf3c2c",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.07,
+  "msg": "contrast 4.07 < 4.5",
+  "vw": 375,
+  "crop": "crops/wikipedia-375-4.png"
+ }
+]

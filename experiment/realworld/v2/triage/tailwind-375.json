@@ -1,0 +1,241 @@
+[
+ {
+  "crop": "crops/tailwind-375-1.png",
+  "probe": "overflow",
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "verdict": "noise",
+  "cause": "icon-label-hidden",
+  "reason": "Logo tile renders cleanly; the 197px 'text' overflow comes from a hidden company-name label behind the SVG logo."
+ },
+ {
+  "crop": "crops/tailwind-375-2.png",
+  "probe": "overflow",
+  "sel": "div.@container > div.relative > div.flex",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Card renders correctly; the photo deliberately bleeds past the padded box with negative margins."
+ },
+ {
+  "crop": "crops/tailwind-375-3.png",
+  "probe": "overflow",
+  "sel": "div.isolate > div.relative > div.col-start-1",
+  "verdict": "noise",
+  "cause": "clipped-by-ancestor",
+  "reason": "Light/dark comparison phone mockup is intentionally taller than its slot and cropped by the card frame."
+ },
+ {
+  "crop": "crops/tailwind-375-4.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(2)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-5.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(3)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-6.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(4)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-7.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(5)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-8.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(6)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-9.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(7)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-10.png",
+  "probe": "overflow",
+  "sel": "div.pointer-events-none > div.rotate-(--angle) > div.font-mono",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated 'emerald' swatch label; diagonal text is intended and renders legibly."
+ },
+ {
+  "crop": "crops/tailwind-375-11.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(9)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-12.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(10)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-13.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(11)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-14.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(12)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-15.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(13)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-16.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(14)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-17.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(15)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-18.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(17)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-19.png",
+  "probe": "overflow",
+  "sel": "div.mt-8 > div.group > div:nth-of-type(18)",
+  "verdict": "noise",
+  "cause": "rotated-text",
+  "reason": "Rotated (-45deg) swatch label whose unrotated text width exceeds its narrow column; it renders fine as a diagonal label."
+ },
+ {
+  "crop": "crops/tailwind-375-20.png",
+  "probe": "overflow",
+  "sel": "div.-mt-18 > div.bg-white > div.mt-6",
+  "verdict": "debatable",
+  "reason": "Image-grid demo is wider than its box and bleeds off the card edge by design, but the 'Lakefront cottages' label visibly runs past its tile at 375px."
+ },
+ {
+  "crop": "crops/tailwind-375-21.png",
+  "probe": "overflow",
+  "sel": "div.@container > div.h-112 > div.grid",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Portrait demo is intentionally offset with -translate-y/shadow; nothing is cut or broken."
+ },
+ {
+  "crop": "crops/tailwind-375-22.png",
+  "probe": "truncated",
+  "sel": "div.grid > div.@container > div.h-112",
+  "verdict": "real",
+  "reason": "At 375px the fixed-size performance-panel demo cuts off the start of the heading and paragraph ('mance', 'tched speed and efficiency'), plainly broken text."
+ },
+ {
+  "crop": "crops/tailwind-375-23.png",
+  "probe": "contrast",
+  "sel": "div.grid > div:nth-of-type(1) > div.flex",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Faint class-name annotation ('text-4xl text-gray-950 tracking-tighter') is a decorative guide label; reported fg #000/bg #fff with 1.61 is also self-inconsistent."
+ },
+ {
+  "crop": "crops/tailwind-375-24.png",
+  "probe": "contrast",
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "verdict": "real",
+  "reason": "Sky-500 inline utility names ('flex', 'pt-4', 'rotate-90') in the hero paragraph are meaningful text at 2.71:1 on white."
+ },
+ {
+  "crop": "crops/tailwind-375-25.png",
+  "probe": "contrast",
+  "sel": "div.mt-4 > div.flex > button.grid",
+  "verdict": "real",
+  "reason": "'Quick search' button label is visibly mid-gray on white at 3.79:1, below 4.5 for 14px text."
+ },
+ {
+  "crop": "crops/tailwind-375-26.png",
+  "probe": "contrast",
+  "sel": "div.relative > div.2xl:before:hidden > p.text-pink-500",
+  "verdict": "real",
+  "reason": "Pink-500 'WHY TAILWIND CSS?' eyebrow at 14px measures 3.58:1 on white."
+ },
+ {
+  "crop": "crops/tailwind-375-27.png",
+  "probe": "contrast",
+  "sel": "div:nth-of-type(1) > span.mt-2 > span.text-pink-300",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Flagged element is the pink-300 middle-dot separator between '(128 reviews)' and 'Bayfield, ON', not readable text."
+ },
+ {
+  "crop": "crops/tailwind-375-28.png",
+  "probe": "contrast",
+  "sel": "div.grid > div.@min-[theme(--breakpoint-lg)]:hidden > button.w-full",
+  "verdict": "real",
+  "reason": "White 'Check availability' text on pink-500 button is 3.58:1 at 14px."
+ },
+ {
+  "crop": "crops/tailwind-375-29.png",
+  "probe": "contrast",
+  "sel": "div.relative > div.2xl:before:hidden > p.text-fuchsia-500",
+  "verdict": "real",
+  "reason": "Fuchsia-500 'TAILWIND IN THE WILD' eyebrow at 14px measures 3.54:1 on white."
+ },
+ {
+  "crop": "crops/tailwind-375-30.png",
+  "probe": "contrast",
+  "sel": "button.grid > kbd.hidden > span.opacity-60",
+  "verdict": "real",
+  "reason": "'Ctrl' keyboard hint rendered at 60% opacity is visibly washed out, ~2.28:1."
+ },
+ {
+  "crop": "crops/tailwind-375-31.png",
+  "probe": "contrast",
+  "sel": "div.relative > div.absolute > span.text-sm/6",
+  "verdict": "real",
+  "reason": "White 'Entire house' label over the light house photo is visibly hard to read (pixel ratio ~1.5)."
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "crop": "crops/nixos-375-1.png",
+  "probe": "occluded",
+  "sel": "li.w-full > div.flex > a.flex-0",
+  "verdict": "noise",
+  "cause": "hidden-overlay",
+  "reason": "Download button is fully visible; the scroll-to-top control that \"covers\" it is not shown at the top of the page.",
+  "carried": "v3b"
+ }
+]

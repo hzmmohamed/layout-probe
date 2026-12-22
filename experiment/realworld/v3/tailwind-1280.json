@@ -1,0 +1,363 @@
+[
+ {
+  "probe": "overflow",
+  "id": 156,
+  "sel": "div.grid > div:nth-of-type(1) > div.relative",
+  "axis": "y",
+  "by": 10,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 10px taller than its box",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 583,
+  "sel": "div.group > div.flex > div.flex",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.flex > div.flex > span.text-gray-950",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-2.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 606,
+  "sel": "div.@container > div.relative > div.flex",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.relative",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-3.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 730,
+  "sel": "div.isolate > div.relative > div.col-start-1",
+  "axis": "y",
+  "by": 173,
+  "clipped": false,
+  "culprit": "div.relative > div.col-start-1 > img",
+  "msg": "content is 173px taller than its box",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-4.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 1493,
+  "sel": "div.-mt-18 > div.bg-white > div.mt-6",
+  "axis": "x",
+  "by": 148,
+  "clipped": false,
+  "culprit": "div.bg-white > div.mt-6 > div.relative",
+  "msg": "content is 148px wider than its box",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-5.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 1692,
+  "sel": "div.@container > div.h-112 > div.flex",
+  "axis": "y",
+  "by": 80,
+  "clipped": false,
+  "culprit": "div.h-112 > div.flex > div.w-full",
+  "msg": "content is 80px taller than its box",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-6.png"
+ },
+ {
+  "probe": "truncated",
+  "id": 1882,
+  "sel": "div.grid > div.@container > div.h-112",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Power Meets PrecisionRedefining real-timeperformanceOur next",
+  "hidden": "xxMulti-platform build time2.7x",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".7x\"); truncate in the middle or start",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-7.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 628,
+  "sel": "div.grid > div.@min-[theme(--breakpoint-lg)]:hidden > button.w-full",
+  "fg": "#ffffff",
+  "need": 4.5,
+  "size": 14,
+  "bg": "#f6339a",
+  "ratio": 3.58,
+  "msg": "contrast 3.58 < 4.5",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-8.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 148,
+  "sel": "div.grid > div:nth-of-type(1) > div.flex",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "fgAlpha": 0.2,
+  "reasons": [
+   "no-opaque-background"
+  ],
+  "pixelBased": true,
+  "fgFrom": "css",
+  "fgRendered": "#d4d4d4",
+  "ratio": 1.61,
+  "worst": 1.61,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~1.61 < 4.5 (pixel-based: no-opaque-background)",
+  "count": 5,
+  "ids": [
+   148,
+   152,
+   153,
+   158,
+   2070
+  ],
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-9.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 155,
+  "sel": "div:nth-of-type(1) > div.flex > span.max-sm:hidden",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "fgAlpha": 0.2,
+  "reasons": [
+   "no-opaque-background"
+  ],
+  "pixelBased": true,
+  "fgFrom": "css",
+  "fgRendered": "#d5d5d5",
+  "ratio": 1.61,
+  "worst": 1.61,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~1.61 < 4.5 (pixel-based: no-opaque-background)",
+  "count": 2,
+  "ids": [
+   155,
+   159
+  ],
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-10.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 163,
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "fg": "#00a6f4",
+  "need": 4.5,
+  "size": 17,
+  "reasons": [
+   "pseudo-element"
+  ],
+  "pixelBased": true,
+  "fgFrom": "css",
+  "fgRendered": "#00a6f4",
+  "ratio": 2.71,
+  "worst": 2.71,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.71 < 4.5 (pixel-based: pseudo-element)",
+  "count": 6,
+  "ids": [
+   163,
+   164,
+   165,
+   166,
+   328
+  ],
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-11.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 172,
+  "sel": "div.mt-4 > div.flex > button.grid",
+  "fg": "#040812",
+  "need": 4.5,
+  "size": 14,
+  "fgAlpha": 0.5,
+  "reasons": [
+   "pseudo-element"
+  ],
+  "pixelBased": true,
+  "fgFrom": "css",
+  "fgRendered": "#84878c",
+  "ratio": 3.77,
+  "worst": 3.77,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.77 < 4.5 (pixel-based: pseudo-element)",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-12.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 178,
+  "sel": "button.grid > kbd.hidden > span.opacity-60",
+  "fg": "#6a7282",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#a7acb5",
+  "ratio": 2.28,
+  "worst": 2.28,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.28 < 4.5 (pixel-based: opacity)",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-13.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 331,
+  "sel": "div.grid > div.relative > div.flex",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "fgAlpha": 0.2,
+  "reasons": [
+   "no-opaque-background"
+  ],
+  "pixelBased": true,
+  "fgFrom": "css",
+  "fgRendered": "#d3d3d3",
+  "ratio": 1.61,
+  "worst": 1.61,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~1.61 < 4.5 (pixel-based: no-opaque-background)",
+  "count": 9,
+  "ids": [
+   331,
+   332,
+   558,
+   559,
+   1934
+  ],
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-14.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 555,
+  "sel": "div.relative > div.2xl:before:hidden > p.text-pink-500",
+  "fg": "#f6339a",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "pseudo-element"
+  ],
+  "pixelBased": true,
+  "fgFrom": "css",
+  "fgRendered": "#f6339a",
+  "ratio": 3.58,
+  "worst": 3.58,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.58 < 4.5 (pixel-based: pseudo-element)",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-15.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 598,
+  "sel": "div.flex > span.not-group-has-data-lg:opacity-40 > div.font-mono",
+  "fg": "#030712",
+  "need": 4.5,
+  "size": 13,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#9c9ea2",
+  "ratio": 2.55,
+  "worst": 2.27,
+  "bgLumRange": [
+   0.947,
+   0.947
+  ],
+  "msg": "contrast ~2.55 < 4.5 (pixel-based: opacity)",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-16.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 602,
+  "sel": "div.flex > span.not-group-has-data-xl:opacity-40 > div.font-mono",
+  "fg": "#030712",
+  "need": 4.5,
+  "size": 13,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#9fa0a4",
+  "ratio": 2.48,
+  "worst": 2.48,
+  "bgLumRange": [
+   0.947,
+   0.947
+  ],
+  "msg": "contrast ~2.48 < 4.5 (pixel-based: opacity)",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-17.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2073,
+  "sel": "div.relative > div.2xl:before:hidden > p.text-fuchsia-500",
+  "fg": "#e12afb",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "pseudo-element"
+  ],
+  "pixelBased": true,
+  "fgFrom": "css",
+  "fgRendered": "#e12afb",
+  "ratio": 3.54,
+  "worst": 3.54,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.54 < 4.5 (pixel-based: pseudo-element)",
+  "vw": 1280,
+  "crop": "crops/tailwind-1280-18.png"
+ }
+]

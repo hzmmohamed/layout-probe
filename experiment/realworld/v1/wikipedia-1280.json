@@ -1,0 +1,353 @@
+[
+ {
+  "probe": "overflow",
+  "id": 47,
+  "sel": "div#vector-main-menu-dropdown",
+  "axis": "x",
+  "by": 185,
+  "clipped": false,
+  "culprit": "div#vector-main-menu-dropdown > div.vector-dropdown-content",
+  "msg": "content is 185px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 47,
+  "sel": "div#vector-main-menu-dropdown",
+  "axis": "y",
+  "by": 32,
+  "clipped": false,
+  "culprit": "div#vector-main-menu-dropdown > div.vector-dropdown-content",
+  "msg": "content is 32px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 194,
+  "sel": "li#toc-mw-content-text > a.vector-toc-link",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "li#toc-mw-content-text > a.vector-toc-link > div.vector-toc-text",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 555,
+  "sel": "main#content > header.mw-body-header",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "div#p-lang-btn",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 876,
+  "sel": "main#content > div.vector-page-toolbar > div.vector-page-toolbar-container",
+  "axis": "x",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div#right-navigation",
+  "msg": "content is 8px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 910,
+  "sel": "li#ca-bookmark",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 915,
+  "sel": "div#vector-page-tools-dropdown",
+  "axis": "y",
+  "by": 32,
+  "clipped": false,
+  "culprit": "div#vector-page-tools-dropdown > div.vector-dropdown-content",
+  "msg": "content is 32px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1030,
+  "sel": "form > div.cdx-radio > span.cdx-radio__icon",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px wider than its box",
+  "count": 8,
+  "ids": [
+   1030,
+   1035,
+   1040,
+   1053,
+   1058
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1098,
+  "sel": "section#mwAQ",
+  "axis": "y",
+  "by": 1174,
+  "clipped": false,
+  "culprit": "table#mwDw",
+  "msg": "content is 1174px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1750,
+  "sel": "tr#mw1w",
+  "axis": "y",
+  "by": 35,
+  "clipped": false,
+  "culprit": "td#mw3Q",
+  "msg": "content is 35px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1764,
+  "sel": "tr#mw5Q",
+  "axis": "y",
+  "by": 69,
+  "clipped": false,
+  "culprit": "td#mw6w",
+  "msg": "content is 69px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1772,
+  "sel": "tr#mw7Q",
+  "axis": "y",
+  "by": 35,
+  "clipped": false,
+  "culprit": "td#mw8w",
+  "msg": "content is 35px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 3139,
+  "sel": "a#mwBYg",
+  "axis": "y",
+  "by": 11,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 3410,
+  "sel": "a#mwBmU",
+  "axis": "y",
+  "by": 11,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 11px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 6399,
+  "sel": "footer#footer",
+  "axis": "y",
+  "by": 44,
+  "clipped": false,
+  "culprit": "ul#footer-icons",
+  "msg": "content is 44px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 571,
+  "sel": "label#p-lang-btn-label > span.vector-dropdown-label-text",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 568,
+    "sel": "input#p-lang-btn-checkbox",
+    "position": "absolute",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 1489,
+  "sel": "p#mwEg",
+  "fraction": 0.4,
+  "by": [
+   {
+    "id": 1115,
+    "sel": "tbody > tr:nth-of-type(1) > th.infobox-above",
+    "position": "static",
+    "fraction": 0.1
+   },
+   {
+    "id": 1117,
+    "sel": "tbody > tr:nth-of-type(2) > td.infobox-image",
+    "position": "static",
+    "fraction": 0.2
+   },
+   {
+    "id": 1120,
+    "sel": "span > a.mw-file-description > img.mw-file-element",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "43% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 1512,
+  "sel": "p#mwJw",
+  "fraction": 0.4,
+  "by": [
+   {
+    "id": 1135,
+    "sel": "tbody > tr:nth-of-type(3) > td.infobox-image",
+    "position": "static",
+    "fraction": 0.3
+   },
+   {
+    "id": 1138,
+    "sel": "span > a.mw-file-description > img.mw-file-element",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "43% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 1525,
+  "sel": "p#mwMw",
+  "fraction": 0.4,
+  "by": [
+   {
+    "id": 1143,
+    "sel": "tr:nth-of-type(4) > th.infobox-label > a",
+    "position": "static",
+    "fraction": 0.1
+   },
+   {
+    "id": 1149,
+    "sel": "tr:nth-of-type(5) > th.infobox-label > a",
+    "position": "static",
+    "fraction": 0
+   },
+   {
+    "id": 1146,
+    "sel": "tr:nth-of-type(4) > td.infobox-data > div.monospaced",
+    "position": "static",
+    "fraction": 0.1
+   },
+   {
+    "id": 1144,
+    "sel": "tbody > tr:nth-of-type(4) > td.infobox-data",
+    "position": "static",
+    "fraction": 0.1
+   },
+   {
+    "id": 1153,
+    "sel": "tr:nth-of-type(5) > td.infobox-data > div.monospaced",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "43% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5281,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ccccff",
+  "ratio": 3.49,
+  "msg": "contrast 3.49 < 4.5",
+  "count": 17,
+  "ids": [
+   5281,
+   5288,
+   5291,
+   5294,
+   5296
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5305,
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.05,
+  "msg": "contrast 4.05 < 4.5",
+  "count": 8,
+  "ids": [
+   5305,
+   5382,
+   5572,
+   5791,
+   5793
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5325,
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "fg": "#3366cc",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#e6e6ff",
+  "ratio": 4.38,
+  "msg": "contrast 4.38 < 4.5",
+  "count": 14,
+  "ids": [
+   5325,
+   5391,
+   5398,
+   5447,
+   5470
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 5869,
+  "sel": "ul > li:nth-of-type(1) > a.new",
+  "fg": "#bf3c2c",
+  "need": 4.5,
+  "size": 14.08,
+  "bg": "#ddddff",
+  "ratio": 4.07,
+  "msg": "contrast 4.07 < 4.5",
+  "vw": 1280
+ }
+]

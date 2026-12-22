@@ -1,0 +1,50 @@
+[
+ {
+  "crop": "crops/wikipedia-1280-1.png",
+  "probe": "overflow",
+  "sel": "li#toc-mw-content-text > a.vector-toc-link",
+  "verdict": "debatable",
+  "reason": "TOC '(Top)' text block is 16px wider than its link box; nothing visibly cut or colliding.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/wikipedia-1280-2.png",
+  "probe": "overflow",
+  "sel": "main#content > header.mw-body-header",
+  "verdict": "debatable",
+  "reason": "Title header 12px narrower than the language button content; no visible spill at 1280.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/wikipedia-1280-3.png",
+  "probe": "contrast",
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "verdict": "real",
+  "reason": "Navbox [show] toggle text #36c on #ccf measures 3.49:1, a genuine WCAG AA failure on small readable text (crop label covers the instance, neighbours visible).",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/wikipedia-1280-4.png",
+  "probe": "contrast",
+  "sel": "th.navbox-title > button.mw-collapsible-toggle > span.mw-collapsible-text",
+  "verdict": "real",
+  "reason": "Navbox [show] toggle #36c on #ddf at 4.05:1, below 4.5 for 14px text (label obscures the instance; colours consistent with neighbours).",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/wikipedia-1280-5.png",
+  "probe": "contrast",
+  "sel": "tr:nth-of-type(2) > th.navbox-group > a",
+  "verdict": "real",
+  "reason": "Navbox group links #36c on #e6e6ff at 4.38:1; narrow but genuine WCAG AA failure on small text.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/wikipedia-1280-6.png",
+  "probe": "contrast",
+  "sel": "ul > li:nth-of-type(1) > a.new",
+  "verdict": "real",
+  "reason": "Red (nonexistent-page) V/T/E link #bf3c2c on #ddf at 4.07:1, small text below AA.",
+  "carried": "v3b"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "probe": "overflow",
+  "id": 733,
+  "sel": "ul.prc-UnderlineNav-ItemsList-oj8gN > li.prc-UnderlineNav-UnderlineNavItem-syRjR > a.prc-components-UnderlineItem-7fP-n",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 8px taller than its box",
+  "count": 5,
+  "ids": [
+   733,
+   739,
+   746,
+   1433,
+   1439
+  ],
+  "vw": 375,
+  "crop": "crops/github-repo-375-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 1425,
+  "sel": "div.Box__PalQtd > div.Box_11__e1F7PX > div.Box_1__CzsAnb",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.Box_11__e1F7PX > div.Box_1__CzsAnb > div.Box_2__zaRucd",
+  "msg": "content is 16px wider than its box",
+  "vw": 375,
+  "crop": "crops/github-repo-375-2.png"
+ },
+ {
+  "probe": "occluded",
+  "id": 994,
+  "sel": "span.pc-AvatarStack--variant > div.pc-AvatarStackBody > img.pc-AvatarItem",
+  "fraction": 0.5,
+  "by": [
+   {
+    "id": 992,
+    "sel": "div.CommitAttributionContainer__AilSky > span.pc-AvatarStack--variant > div.pc-AvatarStackBody",
+    "position": "absolute",
+    "fraction": 0.5
+   }
+  ],
+  "msg": "53% covered",
+  "vw": 375,
+  "crop": "crops/github-repo-375-3.png"
+ }
+]

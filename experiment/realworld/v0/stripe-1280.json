@@ -1,0 +1,3313 @@
+[
+ {
+  "probe": "overflow",
+  "id": 338,
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > button.hds-button",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 343,
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > button.hds-button",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 348,
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > button.hds-button",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 353,
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > button.hds-button",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 358,
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > a.hds-button",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 400,
+  "sel": "li.hds-navigation-menu__item > a.hds-button > span.navigation-button-measure",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 419,
+  "sel": "div.hero-section__layout-grid > div.hero-section__eyebrow > span.hero-section__eyebrow-value",
+  "axis": "y",
+  "by": 18,
+  "clipped": false,
+  "culprit": "div.hero-section__eyebrow > span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-incoming",
+  "msg": "content is 18px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 453,
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "axis": "y",
+  "by": 3,
+  "clipped": false,
+  "culprit": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "msg": "content is 3px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 457,
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "axis": "y",
+  "by": 3,
+  "clipped": false,
+  "culprit": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "msg": "content is 3px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 482,
+  "sel": "div.section-background > div.single-wave > div.single-wave__layout",
+  "axis": "x",
+  "by": 377,
+  "clipped": false,
+  "culprit": "div.single-wave > div.single-wave__layout > div.single-wave__contents",
+  "msg": "content is 377px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 483,
+  "sel": "div.single-wave > div.single-wave__layout > div.single-wave__contents",
+  "axis": "y",
+  "by": 141,
+  "clipped": false,
+  "culprit": "div.single-wave__layout > div.single-wave__contents > div.single-wave__static",
+  "msg": "content is 141px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 493,
+  "sel": "div.section-container > div.logo-carousel > div.logo-carousel__marquee-container",
+  "axis": "x",
+  "by": 4946,
+  "clipped": true,
+  "culprit": "div.logo-carousel > div.logo-carousel__marquee-container > ul.logo-carousel__marquee",
+  "msg": "content is 4946px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 800,
+  "sel": "h3#bento-card-title-payments",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 801,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "x",
+  "by": 122,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 122px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 801,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "y",
+  "by": 189,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 189px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 822,
+  "sel": "div.payments-graphic__terminal-screen > div.payments-graphic__terminal-pay-label > div.payments-graphic__terminal-pay-label-values",
+  "axis": "y",
+  "by": 45,
+  "clipped": false,
+  "culprit": "div.payments-graphic__terminal-pay-label > div.payments-graphic__terminal-pay-label-values > div:nth-of-type(2)",
+  "msg": "content is 45px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 828,
+  "sel": "div.payments-graphic__terminal-screen > div.payments-graphic__terminal-payment-amount > div.payments-graphic__terminal-payment-amount-values",
+  "axis": "y",
+  "by": 91,
+  "clipped": false,
+  "culprit": "div.payments-graphic__terminal-payment-amount > div.payments-graphic__terminal-payment-amount-values > div.tabular-nums--tight",
+  "msg": "content is 91px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 834,
+  "sel": "div.payments-graphic__terminal-screen > div.payments-graphic__terminal-message > div.payments-graphic__terminal-message-values",
+  "axis": "y",
+  "by": 72,
+  "clipped": false,
+  "culprit": "div.payments-graphic__terminal-message > div.payments-graphic__terminal-message-values > div:nth-of-type(2)",
+  "msg": "content is 72px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 840,
+  "sel": "div.payments-graphic__terminal-screen > div.payments-graphic__terminal-transaction-details > div.payments-graphic__terminal-transaction-details-content",
+  "axis": "x",
+  "by": 534,
+  "clipped": false,
+  "culprit": "div.payments-graphic__terminal-transaction-details > div.payments-graphic__terminal-transaction-details-content > div.payments-graphic__terminal-transaction-details-block",
+  "msg": "content is 534px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 888,
+  "sel": "div.payments-graphic__terminal-transaction-button > div.payments-graphic__terminal-transaction-button-text > div.payments-graphic__terminal-transaction-button-text-values",
+  "axis": "y",
+  "by": 36,
+  "clipped": false,
+  "culprit": "div.payments-graphic__terminal-transaction-button-text > div.payments-graphic__terminal-transaction-button-text-values > div:nth-of-type(2)",
+  "msg": "content is 36px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 910,
+  "sel": "div.browser-graphic__url-box-text > div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values",
+  "axis": "x",
+  "by": 5,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "msg": "content is 5px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 910,
+  "sel": "div.browser-graphic__url-box-text > div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values",
+  "axis": "y",
+  "by": 36,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "msg": "content is 36px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 918,
+  "sel": "div.payments-graphic__checkout-header > div.payments-graphic__checkout-header-logos-wrapper > div.payments-graphic__checkout-header-logos",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-header-logos-wrapper > div.payments-graphic__checkout-header-logos > div:nth-of-type(2)",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 941,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values",
+  "axis": "y",
+  "by": 27,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values > div:nth-of-type(2)",
+  "msg": "content is 27px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 947,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input > div.payments-graphic__checkout-input-values",
+  "axis": "y",
+  "by": 60,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-input > div.payments-graphic__checkout-input-values > div:nth-of-type(2)",
+  "msg": "content is 60px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 963,
+  "sel": "div.payments-graphic__checkout-separator > div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values",
+  "axis": "y",
+  "by": 27,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values > div:nth-of-type(2)",
+  "msg": "content is 27px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 969,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values",
+  "axis": "y",
+  "by": 27,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values > div:nth-of-type(2)",
+  "msg": "content is 27px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 987,
+  "sel": "div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-icon > div.payments-graphic__checkout-payment-methods-card-icons",
+  "axis": "x",
+  "by": 28,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-methods-item-icon > div.payments-graphic__checkout-payment-methods-card-icons > div:nth-of-type(2)",
+  "msg": "content is 28px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1003,
+  "sel": "div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values",
+  "axis": "x",
+  "by": 96,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(2)",
+  "msg": "content is 96px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1004,
+  "sel": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(1)",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1005,
+  "sel": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(2)",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1006,
+  "sel": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(3)",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1007,
+  "sel": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(4)",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1027,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1043,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1055,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1063,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1072,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1082,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1092,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1100,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1103,
+  "sel": "div.payments-graphic__checkout-payment-button > div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values",
+  "axis": "y",
+  "by": 36,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(2)",
+  "msg": "content is 36px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1110,
+  "sel": "div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-order-summary-title > div.payments-graphic__checkout-order-summary-title-values",
+  "axis": "y",
+  "by": 54,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-order-summary-title > div.payments-graphic__checkout-order-summary-title-values > div:nth-of-type(2)",
+  "msg": "content is 54px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1116,
+  "sel": "div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents",
+  "axis": "x",
+  "by": 534,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content",
+  "msg": "content is 534px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1154,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1160,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents > div.payments-graphic__checkout-payment-table-row-value",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1167,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1173,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents > div.payments-graphic__checkout-payment-table-row-value",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1180,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1188,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1194,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents > div.payments-graphic__checkout-payment-table-row-value",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1200,
+  "sel": "div.modular-solutions-bento-card__content-inner > div.modular-solutions-bento-card__background > div.payments-graphic__background",
+  "axis": "x",
+  "by": 49,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 49px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1214,
+  "sel": "h3#bento-card-title-billing",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1215,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "x",
+  "by": 71,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 71px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1223,
+  "sel": "div.modular-solutions-bento-card__graphic > div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background",
+  "axis": "x",
+  "by": 151,
+  "clipped": false,
+  "culprit": "div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background > div.billing-plan-graphic__background-gradient-1",
+  "msg": "content is 151px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1223,
+  "sel": "div.modular-solutions-bento-card__graphic > div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background",
+  "axis": "y",
+  "by": 141,
+  "clipped": false,
+  "culprit": "div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background > div.billing-plan-graphic__background-gradient-1",
+  "msg": "content is 141px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1252,
+  "sel": "div.billing-plan-graphic__usage > div.billing-plan-graphic__usage-bar > div.billing-plan-graphic__usage-progress-wrapper",
+  "axis": "x",
+  "by": 230,
+  "clipped": true,
+  "culprit": "div.billing-plan-graphic__usage-bar > div.billing-plan-graphic__usage-progress-wrapper > div.billing-plan-graphic__usage-progress",
+  "msg": "content is 230px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1299,
+  "sel": "h3#bento-card-title-radar",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1300,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "x",
+  "by": 73,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 73px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1323,
+  "sel": "dl.radar-bento-graphic__fields > div.radar-bento-graphic__field > dt.radar-bento-graphic__field-label--hidden",
+  "axis": "x",
+  "by": 22,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 22px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1323,
+  "sel": "dl.radar-bento-graphic__fields > div.radar-bento-graphic__field > dt.radar-bento-graphic__field-label--hidden",
+  "axis": "y",
+  "by": 14,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 14px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1328,
+  "sel": "dl.radar-bento-graphic__fields > div.radar-bento-graphic__field > dt.radar-bento-graphic__field-label--hidden",
+  "axis": "x",
+  "by": 21,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 21px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1328,
+  "sel": "dl.radar-bento-graphic__fields > div.radar-bento-graphic__field > dt.radar-bento-graphic__field-label--hidden",
+  "axis": "y",
+  "by": 14,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 14px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1336,
+  "sel": "div.radar-bento-graphic__status > dl.radar-bento-graphic__status-copy > dt",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "dl.radar-bento-graphic__status-copy > dt > svg.radar-bento-graphic__status-spinner",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1354,
+  "sel": "dl.radar-bento-graphic__results > div:nth-of-type(1) > dt",
+  "axis": "x",
+  "by": 14,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 14px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1358,
+  "sel": "dl.radar-bento-graphic__results > div:nth-of-type(2) > dt",
+  "axis": "x",
+  "by": 14,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 14px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1364,
+  "sel": "div.dom-graphic > div.dom-graphic__content > div.radar-bento-background",
+  "axis": "y",
+  "by": 180,
+  "clipped": false,
+  "culprit": "div.dom-graphic__content > div.radar-bento-background > div.radar-bento-gradient",
+  "msg": "content is 180px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1366,
+  "sel": "div.radar-bento-background > div.radar-bento-grid > div.radar-bento-grid__lattice",
+  "axis": "x",
+  "by": 30,
+  "clipped": false,
+  "culprit": "div.radar-bento-grid > div.radar-bento-grid__lattice > div.radar-bento-grid-path-lines",
+  "msg": "content is 30px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1434,
+  "sel": "h3#bento-card-title-issuing",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1435,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "x",
+  "by": 73,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 73px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1450,
+  "sel": "h3#bento-card-title-crypto",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1451,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "x",
+  "by": 71,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 71px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1466,
+  "sel": "h3#bento-card-title-connect",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1467,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "x",
+  "by": 184,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 184px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1467,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "y",
+  "by": 573,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 573px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1496,
+  "sel": "div.sessions-register-content-text > div.sessions-register-content-copy > span.hds-heading",
+  "axis": "y",
+  "by": 5,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 5px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1516,
+  "sel": "section.hds-color-mode > span.stats-section__border > span.stats-section__border-inline-graphic",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1522,
+  "sel": "section.hds-color-mode > div.section-container > div.section-row",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "div.section-container > div.section-row > div.stats-section__stats-menu",
+  "msg": "content is 15px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1523,
+  "sel": "div.section-container > div.section-row > h2.hds-heading",
+  "axis": "y",
+  "by": 7,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 7px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1540,
+  "sel": "p#stat-payment-methods-value",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1544,
+  "sel": "p#stat-payments-volume-value",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1548,
+  "sel": "p#stat-historical-uptime-value",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1553,
+  "sel": "p#stat-active-subscriptions-value",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1570,
+  "sel": "section.hds-color-mode > div.section-container > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.section-container > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1578,
+  "sel": "header.section-header > div.section-header__primary > h3.hds-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1600,
+  "sel": "h3#summary-customer-content-Hertz",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1605,
+  "sel": "div.customer-story-button__container > div.customer-story-button__text > div",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1651,
+  "sel": "h3#summary-customer-content-URBN",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1654,
+  "sel": "div.customer-stories__customer-summary-action > a.hds-button > div.customer-story-button__container",
+  "axis": "x",
+  "by": 101,
+  "clipped": true,
+  "culprit": "a.hds-button > div.customer-story-button__container > div.customer-story-button__text",
+  "msg": "content is 101px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1656,
+  "sel": "div.customer-story-button__container > div.customer-story-button__text > div",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1703,
+  "sel": "h3#summary-customer-content-Instacart",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1706,
+  "sel": "div.customer-stories__customer-summary-action > a.hds-button > div.customer-story-button__container",
+  "axis": "x",
+  "by": 101,
+  "clipped": true,
+  "culprit": "a.hds-button > div.customer-story-button__container > div.customer-story-button__text",
+  "msg": "content is 101px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1708,
+  "sel": "div.customer-story-button__container > div.customer-story-button__text > div",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1757,
+  "sel": "h3#summary-customer-content-LeMonde",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1760,
+  "sel": "div.customer-stories__customer-summary-action > a.hds-button > div.customer-story-button__container",
+  "axis": "x",
+  "by": 101,
+  "clipped": true,
+  "culprit": "a.hds-button > div.customer-story-button__container > div.customer-story-button__text",
+  "msg": "content is 101px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1762,
+  "sel": "div.customer-story-button__container > div.customer-story-button__text > div",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1802,
+  "sel": "section.section-row > div.section-row > span.hds-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1887,
+  "sel": "header.section-header > div.section-header__primary > h3.hds-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1913,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1973,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1999,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2026,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2048,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2086,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2108,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2132,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2153,
+  "sel": "div.startups__program-card-grid > a.startups-program-card > div.startups-program-card__border",
+  "axis": "y",
+  "by": 85,
+  "clipped": true,
+  "culprit": "a.startups-program-card > div.startups-program-card__border > div.startups-program-card__border-color",
+  "msg": "content is 85px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2178,
+  "sel": "div.startups__program-card-grid > a.startups-program-card > div.startups-program-card__border",
+  "axis": "y",
+  "by": 85,
+  "clipped": true,
+  "culprit": "a.startups-program-card > div.startups-program-card__border > div.startups-program-card__border-color",
+  "msg": "content is 85px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2198,
+  "sel": "div.startups-program-card__inner > div.startups-program-card__graphic > div.startups__atlas-graphic",
+  "axis": "x",
+  "by": 101,
+  "clipped": false,
+  "culprit": "div.startups-program-card__graphic > div.startups__atlas-graphic > svg.startups__atlas-graphic-background",
+  "msg": "content is 101px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2198,
+  "sel": "div.startups-program-card__inner > div.startups-program-card__graphic > div.startups__atlas-graphic",
+  "axis": "y",
+  "by": 53,
+  "clipped": false,
+  "culprit": "div.startups-program-card__graphic > div.startups__atlas-graphic > svg.startups__atlas-graphic-background",
+  "msg": "content is 53px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2212,
+  "sel": "div.section-container > div.section-row > section.section-row",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.section-row > section.section-row > div.testimonial-carousel-container",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2215,
+  "sel": "header.section-header > div.section-header__primary > h3.hds-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2316,
+  "sel": "div.testimonial-carousel__cards > div.testimonial-card > q.testimonial-card__quote",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2334,
+  "sel": "div.testimonial-carousel__cards > div.testimonial-card > q.testimonial-card__quote",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2352,
+  "sel": "div.testimonial-carousel__cards > div.testimonial-card > q.testimonial-card__quote",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2370,
+  "sel": "div.testimonial-carousel__cards > div.testimonial-card > q.testimonial-card__quote",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2415,
+  "sel": "div.section-container > div.section-row > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.section-row > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2433,
+  "sel": "div.section-row > div.section-row > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.section-row > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2439,
+  "sel": "div.section-row > div.developers-scale-subsection > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.developers-scale-subsection > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2445,
+  "sel": "div.developers-scale-subsection__stats-grid > div.developers-scale-subsection__stats-grid-item > h4.hds-heading",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2448,
+  "sel": "div.developers-scale-subsection__stats-grid > div.developers-scale-subsection__stats-grid-item > h4.hds-heading",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2451,
+  "sel": "div.developers-scale-subsection__stats-grid > div.developers-scale-subsection__stats-grid-item > h4.hds-heading",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2455,
+  "sel": "div.section-row > div.section-row > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.section-row > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2519,
+  "sel": "h2#events-carousel-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2520,
+  "sel": "header.events-carousel__header > div.events-carousel__header-content > p.hds-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2643,
+  "sel": "div.section-row > section.section-row > div.sr-only",
+  "axis": "x",
+  "by": 405,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 405px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2643,
+  "sel": "div.section-row > section.section-row > div.sr-only",
+  "axis": "y",
+  "by": 20,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 20px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2810,
+  "sel": "div.section-row > div.section-title > h3.hds-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2811,
+  "sel": "div.section-row > div.section-title > p.hds-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2840,
+  "sel": "div.hds-button-group > a.book-button > span.book-button__text",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2846,
+  "sel": "div.hds-button-group > a.book-button > span.book-button__text",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2851,
+  "sel": "div.section-row > div.footer-cta-section__content-text > span.hds-heading",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 3091,
+  "sel": "div.newsletter-signup__buttons-container > button.hds-button > span.newsletter-signup__button-content",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 3109,
+  "sel": "div:nth-of-type(1) > button.hds-button > span",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "button.hds-button > span > span.locale-switcher__trigger-region",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 453,
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Financial infrastructure to grow your revenue.",
+   "Accept payments, handle business banking,1 and",
+   "implement custom revenue models—from your",
+   "first transaction to your billionth."
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 455,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Accept payments, handle business banking,1 and",
+   "implement custom revenue models—from your",
+   "first transaction to your billionth."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 457,
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Financial infrastructure to grow your revenue.",
+   "Accept payments, handle business banking,1 and",
+   "implement custom revenue models—from your",
+   "first transaction to your billionth."
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 459,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Accept payments, handle business banking,1 and",
+   "implement custom revenue models—from your",
+   "first transaction to your billionth."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 786,
+  "sel": "section.hds-color-mode > div.section-container > div.section-title",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Flexible solutions for every business model.Grow your",
+   "business with a comprehensive set of payments and",
+   "financial tools⁠—⁠designed to work individually or together."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1109,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-order-summary-title",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Order summary",
+   "Zusammenfassung der Bestellung",
+   "注文概要",
+   "Order summary"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1110,
+  "sel": "div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-order-summary-title > div.payments-graphic__checkout-order-summary-title-values",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Order summary",
+   "Zusammenfassung der Bestellung",
+   "注文概要",
+   "Order summary"
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1450,
+  "sel": "h3#bento-card-title-crypto",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Access borderless",
+   "money movement with",
+   "stablecoins and crypto"
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1576,
+  "sel": "div.section-row > section.section-row > header.section-header",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Transform your enterprise with agile",
+   "financial infrastructure",
+   "Stripe for enterprises50% of Fortune 100 companies have used Stripe to grow theirbusinesses—from expanding internationally to reimaginingthe customer experience."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 1885,
+  "sel": "div.section-row > section.section-row > header.section-header",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Build a foundation for your startup that",
+   "enables faster growth",
+   "Stripe for startupsFrom stablecoin pioneers to 88% of the Forbes AI 50,Stripe helps startups build what’s next on easy-to-integratefinancial infrastructure."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 2213,
+  "sel": "div.section-row > section.section-row > header.section-header",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Make your SaaS platform a complete",
+   "financial operating system",
+   "Stripe for platformsFrom the Fortune 100 to the Forbes Cloud 100, vertical SaaSplatforms use Stripe to expand their product offerings withembedded payments and financial services."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 2433,
+  "sel": "div.section-row > div.section-row > div.section-title",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Connect to existing systems.Orchestrate payments across",
+   "multiple processors, build custom workflows, and connect to",
+   "third parties using APIs, partner apps, or prebuilt integrations."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 2439,
+  "sel": "div.section-row > div.developers-scale-subsection > div.section-title",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Scale with confidence.Handle thousands of transactions per",
+   "second with consistent speed and reliability, even during peak",
+   "traffic periods."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "lines",
+  "id": 2455,
+  "sel": "div.section-row > div.section-row > div.section-title",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Choose an integration path.With AI-powered support, rich",
+   "documentation, and built-in debugging tools, you can quickly",
+   "get started with the best option for your business."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 805,
+  "sel": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__inner > div.modular-solutions-bento-card__content",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Pay RoasteryCartsy bezahlenShowflix に支払うPay Roastery$5.46€26",
+  "hidden": "ngUnverzichtbarerHoodieMarineblauMittel€41.70ストリーミング月次サブスクリプ",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".38\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 827,
+  "sel": "div.payments-graphic__terminal > div.payments-graphic__terminal-screen > div.payments-graphic__terminal-payment-amount",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "$5.46€26.89¥5,000$5.46",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 946,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input",
+  "kind": "clip",
+  "side": "end",
+  "visible": "jane.diaz@stripe.com",
+  "hidden": "damian.michelfelder@example.comtaro.yamada@example.comjane.d",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".com\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1002,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "CardKarteカードCard",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1115,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Electric Kettle withTemperatureControl$150.00",
+  "hidden": "UnverzichtbarerHoodieMarineblauMittel€41.70ストリーミング月次サブスクリプショ",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".00\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1159,
+  "sel": "div.payments-graphic__checkout-payment-table > div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block",
+  "kind": "clip",
+  "side": "end",
+  "visible": "$150.00",
+  "hidden": "€41.70¥1,886$150.00",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".00\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1172,
+  "sel": "div.payments-graphic__checkout-payment-table > div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block",
+  "kind": "clip",
+  "side": "end",
+  "visible": "$15.38",
+  "hidden": "€7.92¥189.00$15.38",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".38\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1193,
+  "sel": "div.payments-graphic__checkout-payment-table > div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block",
+  "kind": "clip",
+  "side": "end",
+  "visible": "$165.38",
+  "hidden": "€49.62¥2,075.00$165.38",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".38\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1323,
+  "sel": "dl.radar-bento-graphic__fields > div.radar-bento-graphic__field > dt.radar-bento-graphic__field-label--hidden",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Date",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1328,
+  "sel": "dl.radar-bento-graphic__fields > div.radar-bento-graphic__field > dt.radar-bento-graphic__field-label--hidden",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "CVC",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 2643,
+  "sel": "div.section-row > section.section-row > div.sr-only",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Item 1 of 8: Businesses on Stripe generated $1.9T in 2025.",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 421,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(1)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 422,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(2)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 422,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(2)",
+  "fraction": 0.4,
+  "by": [
+   {
+    "id": 423,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(3)",
+    "position": "static",
+    "fraction": 0.4
+   }
+  ],
+  "msg": "43% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 423,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(3)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 424,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(4)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 424,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(4)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 425,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(5)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 425,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(5)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 426,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(6)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 426,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(6)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 427,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(7)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 427,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(7)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 428,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(8)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 428,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(8)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 429,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(9)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 429,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(9)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 430,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(10)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 430,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(10)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 431,
+    "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(11)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 454,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 458,
+    "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+    "position": "static",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 455,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 459,
+    "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+    "position": "static",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 456,
+  "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 460,
+    "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+    "position": "relative",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 534,
+  "sel": "ul.logo-carousel__marquee > li.logo-carousel__item > a.hds-link",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 3116,
+    "sel": "div#__NAUTILUS_ROOT__ > div._notifications-shell_3s8oc_1",
+    "position": "fixed",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 544,
+  "sel": "ul.logo-carousel__marquee > li.logo-carousel__item > a.hds-link",
+  "fraction": 0.3,
+  "by": [
+   {
+    "id": 3116,
+    "sel": "div#__NAUTILUS_ROOT__ > div._notifications-shell_3s8oc_1",
+    "position": "fixed",
+    "fraction": 0.3
+   }
+  ],
+  "msg": "33% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 553,
+  "sel": "ul.logo-carousel__marquee > li.logo-carousel__item > a.hds-link",
+  "fraction": 0.3,
+  "by": [
+   {
+    "id": 3116,
+    "sel": "div#__NAUTILUS_ROOT__ > div._notifications-shell_3s8oc_1",
+    "position": "fixed",
+    "fraction": 0.3
+   }
+  ],
+  "msg": "28% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 11,
+  "sel": "div.UniversalChatCtaCard__header > div.UniversalChatCtaCard__avatars > img.UniversalChatCtaCard__avatar",
+  "fraction": 0.3,
+  "by": [
+   {
+    "id": 3116,
+    "sel": "div#__NAUTILUS_ROOT__ > div._notifications-shell_3s8oc_1",
+    "position": "fixed",
+    "fraction": 0.3
+   }
+  ],
+  "msg": "28% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 455,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "fg": "#81b81a",
+  "need": 3,
+  "size": 48,
+  "bg": "#ffffff",
+  "ratio": 2.39,
+  "msg": "contrast 2.39 < 3",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 456,
+  "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+  "fg": "#81b81a",
+  "need": 3,
+  "size": 32,
+  "bg": "#ffffff",
+  "ratio": 2.39,
+  "msg": "contrast 2.39 < 3",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 889,
+  "sel": "div.payments-graphic__terminal-transaction-button-text > div.payments-graphic__terminal-transaction-button-text-values > div:nth-of-type(1)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 890,
+  "sel": "div.payments-graphic__terminal-transaction-button-text > div.payments-graphic__terminal-transaction-button-text-values > div:nth-of-type(2)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 891,
+  "sel": "div.payments-graphic__terminal-transaction-button-text > div.payments-graphic__terminal-transaction-button-text-values > div:nth-of-type(3)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 892,
+  "sel": "div.payments-graphic__terminal-transaction-button-text > div.payments-graphic__terminal-transaction-button-text-values > div:nth-of-type(4)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1104,
+  "sel": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(1)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1105,
+  "sel": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(2)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1106,
+  "sel": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(3)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1107,
+  "sel": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(4)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1315,
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 10.99,
+  "bg": "#ffffff",
+  "ratio": 1,
+  "msg": "contrast 1.00 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1320,
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 10.99,
+  "bg": "#ffffff",
+  "ratio": 1,
+  "msg": "contrast 1.00 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1325,
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 10.99,
+  "bg": "#ffffff",
+  "ratio": 1,
+  "msg": "contrast 1.00 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1330,
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 10.99,
+  "bg": "#ffffff",
+  "ratio": 1,
+  "msg": "contrast 1.00 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1545,
+  "sel": "span#stat-payments-volume-description",
+  "fg": "#7d8ba4",
+  "need": 4.5,
+  "size": 16,
+  "bg": "#ffffff",
+  "ratio": 3.44,
+  "msg": "contrast 3.44 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1549,
+  "sel": "span#stat-historical-uptime-description",
+  "fg": "#7d8ba4",
+  "need": 4.5,
+  "size": 16,
+  "bg": "#ffffff",
+  "ratio": 3.44,
+  "msg": "contrast 3.44 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1550,
+  "sel": "span#stat-historical-uptime-description > a.hds-link",
+  "fg": "#7d8ba4",
+  "need": 4.5,
+  "size": 16,
+  "bg": "#ffffff",
+  "ratio": 3.44,
+  "msg": "contrast 3.44 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1554,
+  "sel": "span#stat-active-subscriptions-description",
+  "fg": "#7d8ba4",
+  "need": 4.5,
+  "size": 16,
+  "bg": "#ffffff",
+  "ratio": 3.44,
+  "msg": "contrast 3.44 < 4.5",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 422,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(2)",
+  "fg": "#64748d",
+  "need": 4.5,
+  "size": 14,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#9ba5b5",
+  "ratio": 2.49,
+  "worst": 2.49,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.49 < 4.5 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 429,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(9)",
+  "fg": "#64748d",
+  "need": 4.5,
+  "size": 14,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#6d7c94",
+  "ratio": 4.23,
+  "worst": 3.51,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~4.23 < 4.5 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 431,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(11)",
+  "fg": "#64748d",
+  "need": 4.5,
+  "size": 14,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#728197",
+  "ratio": 3.96,
+  "worst": 3.96,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.96 < 4.5 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 458,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "fg": "#2d2564",
+  "need": 3,
+  "size": 48,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#522dba",
+  "ratio": 1.82,
+  "worst": 1,
+  "bgLumRange": [
+   0.345,
+   0.579
+  ],
+  "msg": "contrast ~1.82 < 3 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 459,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "fg": "#000eff",
+  "need": 3,
+  "size": 48,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#41668e",
+  "ratio": 2.5,
+  "worst": 1.99,
+  "bgLumRange": [
+   0.3,
+   0.544
+  ],
+  "msg": "contrast ~2.50 < 3 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 460,
+  "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+  "fg": "#000eff",
+  "need": 3,
+  "size": 32,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#7f44b3",
+  "ratio": 2.3,
+  "worst": 2.22,
+  "bgLumRange": [
+   0.332,
+   0.392
+  ],
+  "msg": "contrast ~2.30 < 3 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 911,
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "backdrop-filter"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#dcc4b4",
+  "ratio": 1.09,
+  "worst": 1,
+  "bgLumRange": [
+   0.124,
+   0.798
+  ],
+  "msg": "contrast ~1.09 < 4.5 (pixel-based: backdrop-filter)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 912,
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "backdrop-filter"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#747b89",
+  "ratio": 3.24,
+  "worst": 3.24,
+  "bgLumRange": [
+   0.749,
+   0.797
+  ],
+  "msg": "contrast ~3.24 < 4.5 (pixel-based: backdrop-filter)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1027,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "fg": "#1a2c44",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#415064",
+  "ratio": 3.41,
+  "worst": 2,
+  "bgLumRange": [
+   0.954,
+   0.954
+  ],
+  "msg": "contrast ~3.41 < 4.5 (pixel-based: opacity)",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "font-sizes",
+  "count": 20,
+  "max": 6,
+  "sizes": [
+   "14px",
+   "48px",
+   "32px",
+   "16px",
+   "26px",
+   "10px",
+   "9px",
+   "8px",
+   "12px",
+   "11px",
+   "10.99px",
+   "8.4px",
+   "9.45px",
+   "15px",
+   "13px",
+   "56px",
+   "18px",
+   "22px",
+   "21px",
+   "20px"
+  ],
+  "msg": "20 distinct font sizes (max 6)",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 331,
+  "sel": "nav#navigation-menu",
+  "axis": "x",
+  "gap": 28,
+  "between": [
+   332,
+   335
+  ],
+  "msg": "28px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 331,
+  "sel": "nav#navigation-menu",
+  "axis": "x",
+  "gap": 422.1,
+  "between": [
+   335,
+   390
+  ],
+  "msg": "422.1px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 817,
+  "sel": "div.dom-graphic__content > div.payments-graphic__terminal > div.payments-graphic__terminal-screen",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   821,
+   827
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 817,
+  "sel": "div.dom-graphic__content > div.payments-graphic__terminal > div.payments-graphic__terminal-screen",
+  "axis": "y",
+  "gap": 22,
+  "between": [
+   833,
+   839
+  ],
+  "msg": "22px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 899,
+  "sel": "div.browser-graphic > div.browser-graphic__window > div.browser-graphic__window-top-bar",
+  "axis": "x",
+  "gap": 132,
+  "between": [
+   900,
+   904
+  ],
+  "msg": "132px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 939,
+  "sel": "div.browser-graphic__page > div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details",
+  "axis": "y",
+  "gap": 18,
+  "between": [
+   961,
+   968
+  ],
+  "msg": "18px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 952,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-instant-buttons",
+  "axis": "x",
+  "gap": 6,
+  "between": [
+   953,
+   958
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 974,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-payment-methods",
+  "axis": "y",
+  "gap": 77,
+  "between": [
+   979,
+   1016
+  ],
+  "msg": "77px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1008,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-card-details",
+  "axis": "x",
+  "gap": 5,
+  "between": [
+   1010,
+   1011
+  ],
+  "msg": "5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1008,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-card-details",
+  "axis": "y",
+  "gap": 5,
+  "between": [
+   1009,
+   1010
+  ],
+  "msg": "5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1108,
+  "sel": "div.browser-graphic__page > div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary",
+  "axis": "y",
+  "gap": 14,
+  "between": [
+   1109,
+   1115
+  ],
+  "msg": "14px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1108,
+  "sel": "div.browser-graphic__page > div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary",
+  "axis": "y",
+  "gap": 18,
+  "between": [
+   1115,
+   1151
+  ],
+  "msg": "18px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1117,
+  "sel": "div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1118,
+   1122
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1122,
+  "sel": "div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content > div.payments-graphic__checkout-item-card-details",
+  "axis": "y",
+  "gap": 10,
+  "between": [
+   1123,
+   1124
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1125,
+  "sel": "div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1126,
+   1130
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1130,
+  "sel": "div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content > div.payments-graphic__checkout-item-card-details",
+  "axis": "y",
+  "gap": 10,
+  "between": [
+   1133,
+   1134
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1135,
+  "sel": "div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1136,
+   1140
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1140,
+  "sel": "div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content > div.payments-graphic__checkout-item-card-details",
+  "axis": "y",
+  "gap": 10,
+  "between": [
+   1141,
+   1142
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1143,
+  "sel": "div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1144,
+   1148
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1148,
+  "sel": "div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content > div.payments-graphic__checkout-item-card-details",
+  "axis": "y",
+  "gap": 10,
+  "between": [
+   1149,
+   1150
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1228,
+  "sel": "div.modular-solutions-bento-card__graphic > div.billing-plan-graphic__wrapper > div.billing-plan-graphic__plan-grid",
+  "axis": "y",
+  "gap": 13.8,
+  "between": [
+   1229,
+   1254
+  ],
+  "msg": "13.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1231,
+  "sel": "div.dom-graphic > div.dom-graphic__content > div.billing-plan-graphic__plan-content",
+  "axis": "y",
+  "gap": 14,
+  "between": [
+   1232,
+   1240
+  ],
+  "msg": "14px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1232,
+  "sel": "div.dom-graphic__content > div.billing-plan-graphic__plan-content > div.billing-plan-graphic__plan-overview",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   1233,
+   1237
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1240,
+  "sel": "div.dom-graphic__content > div.billing-plan-graphic__plan-content > div.billing-plan-graphic__plan-item",
+  "axis": "y",
+  "gap": 3,
+  "between": [
+   1241,
+   1242
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1336,
+  "sel": "div.radar-bento-graphic__status > dl.radar-bento-graphic__status-copy > dt",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   25,
+   1345
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 39,
+  "sel": "html > head > link:nth-of-type(34)",
+  "axis": "x",
+  "gap": 9.5,
+  "between": [
+   40,
+   41
+  ],
+  "msg": "9.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 41,
+  "sel": "html > head > link:nth-of-type(36)",
+  "axis": "x",
+  "gap": 3.2,
+  "between": [
+   42,
+   43
+  ],
+  "msg": "3.2px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 45,
+  "sel": "html > head > link:nth-of-type(40)",
+  "axis": "x",
+  "gap": 9,
+  "between": [
+   46,
+   47
+  ],
+  "msg": "9px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 47,
+  "sel": "html > head > link:nth-of-type(42)",
+  "axis": "x",
+  "gap": 3,
+  "between": [
+   48,
+   49
+  ],
+  "msg": "3px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 63,
+  "sel": "html > head > meta:nth-of-type(5)",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   64,
+   68
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 77,
+  "sel": "html > head > link:nth-of-type(67)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   78,
+   79
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 86,
+  "sel": "html > head > link:nth-of-type(76)",
+  "axis": "y",
+  "gap": 7,
+  "between": [
+   87,
+   99
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 137,
+  "sel": "html > head > link:nth-of-type(127)",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   138,
+   145
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 146,
+  "sel": "html > head > link:nth-of-type(136)",
+  "axis": "y",
+  "gap": 10,
+  "between": [
+   162,
+   183
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 162,
+  "sel": "html > head > meta:nth-of-type(10)",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   163,
+   170
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 170,
+  "sel": "html > head > meta:nth-of-type(18)",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   171,
+   178
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 208,
+  "sel": "html > head > link:nth-of-type(182)",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   209,
+   224
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 230,
+  "sel": "html > head > link:nth-of-type(204)",
+  "axis": "x",
+  "gap": 7,
+  "between": [
+   231,
+   232
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 242,
+  "sel": "html > head > link:nth-of-type(216)",
+  "axis": "y",
+  "gap": 7,
+  "between": [
+   243,
+   252
+  ],
+  "msg": "7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 291,
+  "sel": "html > head > link:nth-of-type(265)",
+  "axis": "x",
+  "gap": 181,
+  "between": [
+   292,
+   296
+  ],
+  "msg": "181px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1574,
+  "sel": "section.hds-color-mode > div.section-container > div.section-row",
+  "axis": "y",
+  "gap": 160,
+  "between": [
+   1575,
+   1884
+  ],
+  "msg": "160px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1576,
+  "sel": "div.section-row > section.section-row > header.section-header",
+  "axis": "x",
+  "gap": 221,
+  "between": [
+   1577,
+   1590
+  ],
+  "msg": "221px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1885,
+  "sel": "div.section-row > section.section-row > header.section-header",
+  "axis": "x",
+  "gap": 221,
+  "between": [
+   1886,
+   1899
+  ],
+  "msg": "221px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2213,
+  "sel": "div.section-row > section.section-row > header.section-header",
+  "axis": "x",
+  "gap": 221,
+  "between": [
+   2214,
+   2227
+  ],
+  "msg": "221px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 568,
+  "sel": "li.logo-carousel__item > a.hds-link > div",
+  "axis": "y",
+  "gap": 53,
+  "between": [
+   614,
+   619
+  ],
+  "msg": "53px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 592,
+  "sel": "ul.logo-carousel__marquee > li.logo-carousel__item > a.hds-link",
+  "axis": "x",
+  "gap": 204.1,
+  "between": [
+   593,
+   597
+  ],
+  "msg": "204.1px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2438,
+  "sel": "div.section-container > div.section-row > div.developers-scale-subsection",
+  "axis": "y",
+  "gap": 340,
+  "between": [
+   2439,
+   2443
+  ],
+  "msg": "340px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 672,
+  "sel": "div.logo-carousel__marquee-container > ul.logo-carousel__marquee > li.logo-carousel__item",
+  "axis": "y",
+  "gap": 17.7,
+  "between": [
+   673,
+   674
+  ],
+  "msg": "17.7px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 672,
+  "sel": "div.logo-carousel__marquee-container > ul.logo-carousel__marquee > li.logo-carousel__item",
+  "axis": "y",
+  "gap": 9.8,
+  "between": [
+   674,
+   675
+  ],
+  "msg": "9.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 683,
+  "sel": "svg > g > path:nth-of-type(2)",
+  "axis": "y",
+  "gap": 10.1,
+  "between": [
+   684,
+   688
+  ],
+  "msg": "10.1px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 692,
+  "sel": "svg > g > path:nth-of-type(1)",
+  "axis": "y",
+  "gap": 25.6,
+  "between": [
+   693,
+   716
+  ],
+  "msg": "25.6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 693,
+  "sel": "svg > g > path:nth-of-type(2)",
+  "axis": "x",
+  "gap": 25.6,
+  "between": [
+   694,
+   698
+  ],
+  "msg": "25.6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 716,
+  "sel": "svg > g > path:nth-of-type(2)",
+  "axis": "x",
+  "gap": 25.6,
+  "between": [
+   717,
+   723
+  ],
+  "msg": "25.6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 745,
+  "sel": "div > svg > g",
+  "axis": "x",
+  "gap": 25.6,
+  "between": [
+   746,
+   755
+  ],
+  "msg": "25.6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 818,
+  "sel": "div.payments-graphic__terminal > div.payments-graphic__terminal-screen > div.payments-graphic__terminal-screen-icon",
+  "axis": "x",
+  "gap": 14.8,
+  "between": [
+   819,
+   820
+  ],
+  "msg": "14.8px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2813,
+  "sel": "div.section-row > div:nth-of-type(2) > div.book-of-the-week",
+  "axis": "x",
+  "gap": 118.5,
+  "between": [
+   2814,
+   2817
+  ],
+  "msg": "118.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 13,
+  "sel": "html > head > link:nth-of-type(8)",
+  "axis": "x",
+  "gap": 6,
+  "between": [
+   14,
+   15
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 1280
+ }
+]

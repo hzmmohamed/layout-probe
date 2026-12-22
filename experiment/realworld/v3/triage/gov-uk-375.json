@@ -1,0 +1,20 @@
+[
+ {
+  "crop": "crops/gov-uk-375-1.png",
+  "probe": "overflow",
+  "sel": "div#global-cookie-message > div.govuk-cookie-banner__message",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Cookie banner renders cleanly; govuk-grid-row uses the standard -15px gutter margins, nothing spills visibly.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/gov-uk-375-2.png",
+  "probe": "overflow",
+  "sel": "div.gem-c-layout-super-navigation-header__nav-wrapper > div.gem-c-layout-super-navigation-header__container > nav.gem-c-layout-super-navigation-header__content",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Header bar (logo, Menu, search) looks intact; the 15px is the grid-row negative gutter.",
+  "carried": "v3b"
+ }
+]

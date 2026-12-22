@@ -1,0 +1,126 @@
+[
+ {
+  "crop": "crops/stripe-375-1.png",
+  "probe": "overflow",
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "verdict": "debatable",
+  "reason": "Hero heading is 4px taller than its box (stacked duplicate text layers); nothing visibly clipped."
+ },
+ {
+  "crop": "crops/stripe-375-2.png",
+  "probe": "overflow",
+  "sel": "div.logo-carousel > div.logo-carousel__marquee-container > ul.logo-carousel__marquee",
+  "verdict": "debatable",
+  "reason": "Logo marquee items are 4px taller than the list; no visible harm."
+ },
+ {
+  "crop": "crops/stripe-375-3.png",
+  "probe": "overflow",
+  "sel": "section.hds-color-mode > div.section-container > div.section-row",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Stats grid renders normally inside the section; 16px is a negative-margin gutter."
+ },
+ {
+  "crop": "crops/stripe-375-4.png",
+  "probe": "overflow",
+  "sel": "div.section-row > section.section-row > section.startups-carousel",
+  "verdict": "noise",
+  "cause": "carousel",
+  "reason": "Startup stories carousel with the next card peeking is an intentional horizontal scroller."
+ },
+ {
+  "crop": "crops/stripe-375-5.png",
+  "probe": "overflow",
+  "sel": "div.testimonial-carousel-container > div.testimonial-carousel__navigation-customers > div.testimonial-carousel__navigation-customers-inner",
+  "verdict": "noise",
+  "cause": "carousel",
+  "reason": "Customer logo navigation strip (Jobber, Substack...) is an intentional scrolling carousel."
+ },
+ {
+  "crop": "crops/stripe-375-6.png",
+  "probe": "overflow",
+  "sel": "div.section-row > section.section-row > div.events-mobile-carousel",
+  "verdict": "noise",
+  "cause": "carousel",
+  "reason": "Events carousel intentionally overflows with peeking cards."
+ },
+ {
+  "crop": "crops/stripe-375-7.png",
+  "probe": "truncated",
+  "sel": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__inner > div.modular-solutions-bento-card__content",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Mock checkout illustration in a bento card is deliberately cropped; hidden text is other locale variants of the animated mock."
+ },
+ {
+  "crop": "crops/stripe-375-8.png",
+  "probe": "truncated",
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Email field shows the full \"jane.diaz@stripe.com\"; hidden text is the other rotating locale values."
+ },
+ {
+  "crop": "crops/stripe-375-9.png",
+  "probe": "truncated",
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Order item card shows the full kettle item; hidden text belongs to other rotating mock variants."
+ },
+ {
+  "crop": "crops/stripe-375-10.png",
+  "probe": "truncated",
+  "sel": "div.payments-graphic__checkout-payment-table > div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "\"$150.00\" is shown in full; hidden values are the other rotating currency variants."
+ },
+ {
+  "crop": "crops/stripe-375-11.png",
+  "probe": "occluded",
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "verdict": "noise",
+  "cause": "duplicate-text-layer",
+  "reason": "Hero heading is covered by its own duplicate layer used for the gradient blend effect; text is visible."
+ },
+ {
+  "crop": "crops/stripe-375-12.png",
+  "probe": "contrast",
+  "sel": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(1)",
+  "verdict": "debatable",
+  "reason": "Orange \"Continue\" on peach (2.41:1) inside a mock checkout illustration; legible and arguably incidental text in a picture."
+ },
+ {
+  "crop": "crops/stripe-375-13.png",
+  "probe": "contrast",
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Black-on-white at 1.00:1 means the mock card-holder text is not rendered yet (typing animation); field appears empty."
+ },
+ {
+  "crop": "crops/stripe-375-14.png",
+  "probe": "contrast",
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(2)",
+  "verdict": "noise",
+  "cause": "animation",
+  "reason": "Digit of the animated GDP ticker in its outgoing state; the settled value is readable."
+ },
+ {
+  "crop": "crops/stripe-375-15.png",
+  "probe": "contrast",
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "verdict": "noise",
+  "cause": "pixel-sampling",
+  "reason": "Hero headline dark purple over the gradient; its own numbers (fg lum ~0.08, bg lum 0.38-0.61) give 3.4-5.2:1, above 3:1, and it reads clearly."
+ },
+ {
+  "crop": "crops/stripe-375-16.png",
+  "probe": "contrast",
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "verdict": "debatable",
+  "reason": "9px grey \"roastery.com/checkout\" in a mock browser bar (2.86:1); low contrast but incidental text in an illustration."
+ }
+]

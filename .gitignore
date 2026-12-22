@@ -1,3 +1,6 @@
 node_modules/
 experiment/runs/
 .direnv/
+# real-world captures: keep JSON + triage, not third-party screenshots
+experiment/realworld/*/crops/
+experiment/realworld/*/*.png

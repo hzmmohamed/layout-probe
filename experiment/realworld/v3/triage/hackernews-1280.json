@@ -1,0 +1,10 @@
+[
+ {
+  "crop": "crops/hackernews-1280-1.png",
+  "probe": "contrast",
+  "sel": "tr#51002442 > td.title > span.rank",
+  "verdict": "real",
+  "reason": "HN grey #828282 rank/subtext on #f6f6ef is 3.54:1 at ~13px across 232 elements; genuine AA failure.",
+  "carried": "v3b"
+ }
+]

@@ -1,0 +1,849 @@
+{
+  "date": "2026-12-22",
+  "widths": [
+    375,
+    1280
+  ],
+  "summary": [
+    {
+      "name": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cascading_Style_Sheets",
+      "width": 375,
+      "stylesheets": 24,
+      "loadMs": 3040,
+      "elements": 6510,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 197
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 28
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 184
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 169
+        },
+        "contrast": {
+          "raw": 40,
+          "n": 4,
+          "ms": 22154
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 443
+        }
+      },
+      "fails": 4,
+      "jsonBytes": 923
+    },
+    {
+      "name": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cascading_Style_Sheets",
+      "width": 1280,
+      "stylesheets": 24,
+      "loadMs": 2632,
+      "elements": 6510,
+      "perProbe": {
+        "overflow": {
+          "raw": 2,
+          "n": 2,
+          "ms": 194
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 25
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 188
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 203
+        },
+        "contrast": {
+          "raw": 40,
+          "n": 4,
+          "ms": 21134
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 931
+        }
+      },
+      "fails": 6,
+      "jsonBytes": 1411
+    },
+    {
+      "name": "hackernews",
+      "url": "https://news.ycombinator.com/",
+      "width": 375,
+      "stylesheets": 1,
+      "loadMs": 3463,
+      "elements": 777,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 29
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 5
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 15
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 68
+        },
+        "contrast": {
+          "raw": 232,
+          "n": 1,
+          "ms": 58
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 41
+        }
+      },
+      "fails": 1,
+      "jsonBytes": 214
+    },
+    {
+      "name": "hackernews",
+      "url": "https://news.ycombinator.com/",
+      "width": 1280,
+      "stylesheets": 1,
+      "loadMs": 3011,
+      "elements": 777,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 35
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 6
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 18
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 80
+        },
+        "contrast": {
+          "raw": 232,
+          "n": 1,
+          "ms": 58
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 40
+        }
+      },
+      "fails": 1,
+      "jsonBytes": 215
+    },
+    {
+      "name": "github-repo",
+      "url": "https://github.com/hzmmohamed/layout-probe",
+      "width": 375,
+      "stylesheets": 24,
+      "loadMs": 4518,
+      "elements": 2060,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 63
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 11
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 38
+        },
+        "occluded": {
+          "raw": 1,
+          "n": 1,
+          "ms": 98
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 344
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 111
+        }
+      },
+      "fails": 1,
+      "jsonBytes": 315
+    },
+    {
+      "name": "github-repo",
+      "url": "https://github.com/hzmmohamed/layout-probe",
+      "width": 1280,
+      "stylesheets": 24,
+      "loadMs": 3956,
+      "elements": 2060,
+      "perProbe": {
+        "overflow": {
+          "raw": 4,
+          "n": 4,
+          "ms": 74
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 8
+        },
+        "truncated": {
+          "raw": 2,
+          "n": 1,
+          "ms": 48
+        },
+        "occluded": {
+          "raw": 1,
+          "n": 1,
+          "ms": 148
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 500
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 101
+        }
+      },
+      "fails": 6,
+      "jsonBytes": 1717
+    },
+    {
+      "name": "mdn",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow",
+      "width": 375,
+      "stylesheets": 18,
+      "loadMs": 3116,
+      "elements": 5371,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 117
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 19
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 67
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 77
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 1123
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 426
+        }
+      },
+      "fails": 0,
+      "jsonBytes": 2
+    },
+    {
+      "name": "mdn",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow",
+      "width": 1280,
+      "stylesheets": 18,
+      "loadMs": 3162,
+      "elements": 5371,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 314
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 32
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 129
+        },
+        "occluded": {
+          "raw": 4,
+          "n": 4,
+          "ms": 405
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 4556
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 335
+        }
+      },
+      "fails": 4,
+      "jsonBytes": 949
+    },
+    {
+      "name": "gov-uk",
+      "url": "https://www.gov.uk/",
+      "width": 375,
+      "stylesheets": 2,
+      "loadMs": 2431,
+      "elements": 618,
+      "perProbe": {
+        "overflow": {
+          "raw": 2,
+          "n": 2,
+          "ms": 21
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 4
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 10
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 19
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 93
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 34
+        }
+      },
+      "fails": 2,
+      "jsonBytes": 609
+    },
+    {
+      "name": "gov-uk",
+      "url": "https://www.gov.uk/",
+      "width": 1280,
+      "stylesheets": 2,
+      "loadMs": 2369,
+      "elements": 618,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 26
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 3
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 11
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 23
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 89
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 30
+        }
+      },
+      "fails": 0,
+      "jsonBytes": 2
+    },
+    {
+      "name": "bbc-news",
+      "url": "https://www.bbc.com/news",
+      "width": 375,
+      "stylesheets": 6,
+      "loadMs": 12589,
+      "elements": 1416,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 36
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 7
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 30
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 34
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 9589
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 150
+        }
+      },
+      "fails": 0,
+      "jsonBytes": 2
+    },
+    {
+      "name": "bbc-news",
+      "url": "https://www.bbc.com/news",
+      "width": 1280,
+      "stylesheets": 6,
+      "loadMs": 14725,
+      "elements": 1449,
+      "perProbe": {
+        "overflow": {
+          "raw": 1,
+          "n": 1,
+          "ms": 61
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 10
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 23
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 72
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 14736
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 102
+        }
+      },
+      "fails": 1,
+      "jsonBytes": 421
+    },
+    {
+      "name": "stripe",
+      "url": "https://stripe.com/",
+      "width": 375,
+      "stylesheets": 41,
+      "loadMs": 6878,
+      "elements": 3054,
+      "perProbe": {
+        "overflow": {
+          "raw": 5,
+          "n": 4,
+          "ms": 91
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 26
+        },
+        "truncated": {
+          "raw": 6,
+          "n": 4,
+          "ms": 56
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 77
+        },
+        "contrast": {
+          "raw": 5,
+          "n": 2,
+          "ms": 10733
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 295
+        }
+      },
+      "fails": 10,
+      "jsonBytes": 3713
+    },
+    {
+      "name": "stripe",
+      "url": "https://stripe.com/",
+      "width": 1280,
+      "stylesheets": 42,
+      "loadMs": 6547,
+      "elements": 3082,
+      "perProbe": {
+        "overflow": {
+          "raw": 2,
+          "n": 1,
+          "ms": 96
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 24
+        },
+        "truncated": {
+          "raw": 7,
+          "n": 5,
+          "ms": 52
+        },
+        "occluded": {
+          "raw": 4,
+          "n": 2,
+          "ms": 174
+        },
+        "contrast": {
+          "raw": 18,
+          "n": 8,
+          "ms": 10197
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 192
+        }
+      },
+      "fails": 16,
+      "jsonBytes": 5530
+    },
+    {
+      "name": "nixos",
+      "url": "https://nixos.org/",
+      "width": 375,
+      "stylesheets": 3,
+      "loadMs": 2505,
+      "elements": 498,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 16
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 2
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 7
+        },
+        "occluded": {
+          "raw": 1,
+          "n": 1,
+          "ms": 16
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 1244
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 21
+        }
+      },
+      "fails": 1,
+      "jsonBytes": 194
+    },
+    {
+      "name": "nixos",
+      "url": "https://nixos.org/",
+      "width": 1280,
+      "stylesheets": 3,
+      "loadMs": 2436,
+      "elements": 498,
+      "perProbe": {
+        "overflow": {
+          "raw": 0,
+          "n": 0,
+          "ms": 18
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 4
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 8
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 18
+        },
+        "contrast": {
+          "raw": 0,
+          "n": 0,
+          "ms": 2445
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 22
+        }
+      },
+      "fails": 0,
+      "jsonBytes": 2
+    },
+    {
+      "name": "tailwind",
+      "url": "https://tailwindcss.com/",
+      "width": 375,
+      "stylesheets": 2,
+      "loadMs": 4262,
+      "elements": 2431,
+      "perProbe": {
+        "overflow": {
+          "raw": 5,
+          "n": 5,
+          "ms": 83
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 15
+        },
+        "truncated": {
+          "raw": 1,
+          "n": 1,
+          "ms": 38
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 71
+        },
+        "contrast": {
+          "raw": 28,
+          "n": 12,
+          "ms": 10445
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 236
+        }
+      },
+      "fails": 18,
+      "jsonBytes": 5265
+    },
+    {
+      "name": "tailwind",
+      "url": "https://tailwindcss.com/",
+      "width": 1280,
+      "stylesheets": 2,
+      "loadMs": 4356,
+      "elements": 2435,
+      "perProbe": {
+        "overflow": {
+          "raw": 6,
+          "n": 6,
+          "ms": 79
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 12
+        },
+        "truncated": {
+          "raw": 1,
+          "n": 1,
+          "ms": 46
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 77
+        },
+        "contrast": {
+          "raw": 29,
+          "n": 11,
+          "ms": 11952
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 129
+        }
+      },
+      "fails": 18,
+      "jsonBytes": 5270
+    },
+    {
+      "name": "linear",
+      "url": "https://linear.app/",
+      "width": 375,
+      "stylesheets": 60,
+      "loadMs": 3894,
+      "elements": 3871,
+      "perProbe": {
+        "overflow": {
+          "raw": 12,
+          "n": 6,
+          "ms": 85
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 17
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 53
+        },
+        "occluded": {
+          "raw": 0,
+          "n": 0,
+          "ms": 59
+        },
+        "contrast": {
+          "raw": 12,
+          "n": 10,
+          "ms": 4101
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 211
+        }
+      },
+      "fails": 16,
+      "jsonBytes": 4682
+    },
+    {
+      "name": "linear",
+      "url": "https://linear.app/",
+      "width": 1280,
+      "stylesheets": 68,
+      "loadMs": 4178,
+      "elements": 3902,
+      "perProbe": {
+        "overflow": {
+          "raw": 9,
+          "n": 4,
+          "ms": 81
+        },
+        "lines": {
+          "raw": 0,
+          "n": 0,
+          "ms": 19
+        },
+        "truncated": {
+          "raw": 0,
+          "n": 0,
+          "ms": 69
+        },
+        "occluded": {
+          "raw": 1,
+          "n": 1,
+          "ms": 99
+        },
+        "contrast": {
+          "raw": 32,
+          "n": 24,
+          "ms": 8256
+        },
+        "lint": {
+          "raw": 0,
+          "n": 0,
+          "ms": 222
+        }
+      },
+      "fails": 29,
+      "jsonBytes": 8925
+    }
+  ]
+}

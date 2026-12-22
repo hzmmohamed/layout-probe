@@ -1,0 +1,959 @@
+[
+ {
+  "probe": "overflow",
+  "id": 333,
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > button.hds-button",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "count": 4,
+  "ids": [
+   333,
+   338,
+   343,
+   348
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 353,
+  "sel": "ul.hds-navigation-menu__list > li.hds-navigation-menu__item > a.hds-button",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 12px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 414,
+  "sel": "div.hero-section__layout-grid > div.hero-section__eyebrow > span.hero-section__eyebrow-value",
+  "axis": "y",
+  "by": 18,
+  "clipped": false,
+  "culprit": "div.hero-section__eyebrow > span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-incoming",
+  "msg": "content is 18px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 448,
+  "sel": "div.section-container > div.hero-section__layout-grid > h1.hds-heading",
+  "axis": "y",
+  "by": 3,
+  "clipped": false,
+  "culprit": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "msg": "content is 3px taller than its box",
+  "count": 2,
+  "ids": [
+   448,
+   452
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 477,
+  "sel": "div.section-background > div.single-wave > div.single-wave__layout",
+  "axis": "x",
+  "by": 377,
+  "clipped": false,
+  "culprit": "div.single-wave > div.single-wave__layout > div.single-wave__contents",
+  "msg": "content is 377px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 478,
+  "sel": "div.single-wave > div.single-wave__layout > div.single-wave__contents",
+  "axis": "y",
+  "by": 141,
+  "clipped": false,
+  "culprit": "div.single-wave__layout > div.single-wave__contents > div.single-wave__static",
+  "msg": "content is 141px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 488,
+  "sel": "div.section-container > div.logo-carousel > div.logo-carousel__marquee-container",
+  "axis": "x",
+  "by": 4946,
+  "clipped": true,
+  "culprit": "div.logo-carousel > div.logo-carousel__marquee-container > ul.logo-carousel__marquee",
+  "msg": "content is 4946px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 796,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "x",
+  "by": 122,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 122px wider than its box",
+  "count": 6,
+  "ids": [
+   796,
+   1210,
+   1295,
+   1430,
+   1446
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 796,
+  "sel": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "axis": "y",
+  "by": 189,
+  "clipped": true,
+  "culprit": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__border > div.modular-solutions-bento-card__border-color",
+  "msg": "content is 189px taller than its box",
+  "count": 2,
+  "ids": [
+   796,
+   1462
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 807,
+  "sel": "div:nth-of-type(1) > div.dom-graphic > div.dom-graphic__content",
+  "axis": "x",
+  "by": 18,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 18px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 807,
+  "sel": "div:nth-of-type(1) > div.dom-graphic > div.dom-graphic__content",
+  "axis": "y",
+  "by": 139,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 139px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 905,
+  "sel": "div.browser-graphic__url-box-text > div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values",
+  "axis": "x",
+  "by": 5,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "msg": "content is 5px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 905,
+  "sel": "div.browser-graphic__url-box-text > div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values",
+  "axis": "y",
+  "by": 36,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "msg": "content is 36px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 913,
+  "sel": "div.payments-graphic__checkout-header > div.payments-graphic__checkout-header-logos-wrapper > div.payments-graphic__checkout-header-logos",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-header-logos-wrapper > div.payments-graphic__checkout-header-logos > div:nth-of-type(2)",
+  "msg": "content is 48px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 936,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values",
+  "axis": "y",
+  "by": 27,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-input-label > div.payments-graphic__checkout-input-label-values > div:nth-of-type(2)",
+  "msg": "content is 27px taller than its box",
+  "count": 2,
+  "ids": [
+   936,
+   964
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 942,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input > div.payments-graphic__checkout-input-values",
+  "axis": "y",
+  "by": 60,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-input > div.payments-graphic__checkout-input-values > div:nth-of-type(2)",
+  "msg": "content is 60px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 958,
+  "sel": "div.payments-graphic__checkout-separator > div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values",
+  "axis": "y",
+  "by": 27,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-separator-text > div.payments-graphic__checkout-separator-text-values > div:nth-of-type(2)",
+  "msg": "content is 27px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 974,
+  "sel": "div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item",
+  "axis": "y",
+  "by": 66,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-card-details",
+  "msg": "content is 66px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 982,
+  "sel": "div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-icon > div.payments-graphic__checkout-payment-methods-card-icons",
+  "axis": "x",
+  "by": 28,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-methods-item-icon > div.payments-graphic__checkout-payment-methods-card-icons > div:nth-of-type(2)",
+  "msg": "content is 28px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 998,
+  "sel": "div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values",
+  "axis": "x",
+  "by": 96,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-methods-item-label > div.payments-graphic__checkout-payment-methods-item-label-values > div:nth-of-type(2)",
+  "msg": "content is 96px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1098,
+  "sel": "div.payments-graphic__checkout-payment-button > div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values",
+  "axis": "y",
+  "by": 36,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-button-text > div.payments-graphic__checkout-payment-button-text-values > div:nth-of-type(2)",
+  "msg": "content is 36px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1105,
+  "sel": "div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-order-summary-title > div.payments-graphic__checkout-order-summary-title-values",
+  "axis": "y",
+  "by": 54,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-order-summary-title > div.payments-graphic__checkout-order-summary-title-values > div:nth-of-type(2)",
+  "msg": "content is 54px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1111,
+  "sel": "div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents",
+  "axis": "x",
+  "by": 534,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-item-card > div.payments-graphic__checkout-item-card-contents > div.payments-graphic__checkout-item-card-brand-content",
+  "msg": "content is 534px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1149,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-label-block > div.payments-graphic__checkout-payment-table-row-label-block-contents > div.payments-graphic__checkout-payment-table-row-label",
+  "msg": "content is 48px taller than its box",
+  "count": 4,
+  "ids": [
+   1149,
+   1162,
+   1175,
+   1183
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1155,
+  "sel": "div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents",
+  "axis": "y",
+  "by": 48,
+  "clipped": false,
+  "culprit": "div.payments-graphic__checkout-payment-table-row-value-block > div.payments-graphic__checkout-payment-table-row-value-block-contents > div.payments-graphic__checkout-payment-table-row-value",
+  "msg": "content is 48px taller than its box",
+  "count": 3,
+  "ids": [
+   1155,
+   1168,
+   1189
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1195,
+  "sel": "div.modular-solutions-bento-card__content-inner > div.modular-solutions-bento-card__background > div.payments-graphic__background",
+  "axis": "x",
+  "by": 49,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 49px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1218,
+  "sel": "div.modular-solutions-bento-card__graphic > div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background",
+  "axis": "x",
+  "by": 151,
+  "clipped": false,
+  "culprit": "div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background > div.billing-plan-graphic__background-gradient-1",
+  "msg": "content is 151px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1218,
+  "sel": "div.modular-solutions-bento-card__graphic > div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background",
+  "axis": "y",
+  "by": 141,
+  "clipped": false,
+  "culprit": "div.billing-plan-graphic__wrapper > div.billing-plan-graphic__background > div.billing-plan-graphic__background-gradient-1",
+  "msg": "content is 141px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1247,
+  "sel": "div.billing-plan-graphic__usage > div.billing-plan-graphic__usage-bar > div.billing-plan-graphic__usage-progress-wrapper",
+  "axis": "x",
+  "by": 230,
+  "clipped": true,
+  "culprit": "div.billing-plan-graphic__usage-bar > div.billing-plan-graphic__usage-progress-wrapper > div.billing-plan-graphic__usage-progress",
+  "msg": "content is 230px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1331,
+  "sel": "div.radar-bento-graphic__status > dl.radar-bento-graphic__status-copy > dt",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "dl.radar-bento-graphic__status-copy > dt > svg.radar-bento-graphic__status-spinner",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1349,
+  "sel": "dl.radar-bento-graphic__results > div:nth-of-type(1) > dt",
+  "axis": "x",
+  "by": 14,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 14px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1353,
+  "sel": "dl.radar-bento-graphic__results > div:nth-of-type(2) > dt",
+  "axis": "x",
+  "by": 14,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 14px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1359,
+  "sel": "div.dom-graphic > div.dom-graphic__content > div.radar-bento-background",
+  "axis": "y",
+  "by": 180,
+  "clipped": false,
+  "culprit": "div.dom-graphic__content > div.radar-bento-background > div.radar-bento-gradient",
+  "msg": "content is 180px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1361,
+  "sel": "div.radar-bento-background > div.radar-bento-grid > div.radar-bento-grid__lattice",
+  "axis": "x",
+  "by": 30,
+  "clipped": false,
+  "culprit": "div.radar-bento-grid > div.radar-bento-grid__lattice > div.radar-bento-grid-path-lines",
+  "msg": "content is 30px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1422,
+  "sel": "div.modular-solutions-bento__content > div.modular-solutions-bento__layout > button.modular-solutions-bento-card",
+  "axis": "y",
+  "by": 7,
+  "clipped": false,
+  "culprit": "div.modular-solutions-bento__layout > button.modular-solutions-bento-card > div.modular-solutions-bento-card__border",
+  "msg": "content is 7px taller than its box",
+  "count": 2,
+  "ids": [
+   1422,
+   1438
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1511,
+  "sel": "section.hds-color-mode > span.stats-section__border > span.stats-section__border-inline-graphic",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1517,
+  "sel": "section.hds-color-mode > div.section-container > div.section-row",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "div.section-container > div.section-row > div.stats-section__stats-menu",
+  "msg": "content is 15px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1565,
+  "sel": "section.hds-color-mode > div.section-container > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.section-container > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1649,
+  "sel": "div.customer-stories__customer-summary-action > a.hds-button > div.customer-story-button__container",
+  "axis": "x",
+  "by": 101,
+  "clipped": true,
+  "culprit": "a.hds-button > div.customer-story-button__container > div.customer-story-button__text",
+  "msg": "content is 101px wider than its box",
+  "count": 3,
+  "ids": [
+   1649,
+   1701,
+   1755
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 1908,
+  "sel": "div.carousel__inner > a.case-study-card > div.case-study-card__media",
+  "axis": "x",
+  "by": 6,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 6px wider than its box",
+  "count": 8,
+  "ids": [
+   1908,
+   1968,
+   1994,
+   2021,
+   2043
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2148,
+  "sel": "div.startups__program-card-grid > a.startups-program-card > div.startups-program-card__border",
+  "axis": "y",
+  "by": 85,
+  "clipped": true,
+  "culprit": "a.startups-program-card > div.startups-program-card__border > div.startups-program-card__border-color",
+  "msg": "content is 85px taller than its box",
+  "count": 2,
+  "ids": [
+   2148,
+   2173
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2193,
+  "sel": "div.startups-program-card__inner > div.startups-program-card__graphic > div.startups__atlas-graphic",
+  "axis": "x",
+  "by": 101,
+  "clipped": false,
+  "culprit": "div.startups-program-card__graphic > div.startups__atlas-graphic > svg.startups__atlas-graphic-background",
+  "msg": "content is 101px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2193,
+  "sel": "div.startups-program-card__inner > div.startups-program-card__graphic > div.startups__atlas-graphic",
+  "axis": "y",
+  "by": 53,
+  "clipped": false,
+  "culprit": "div.startups-program-card__graphic > div.startups__atlas-graphic > svg.startups__atlas-graphic-background",
+  "msg": "content is 53px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2207,
+  "sel": "div.section-container > div.section-row > section.section-row",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.section-row > section.section-row > div.testimonial-carousel-container",
+  "msg": "content is 16px wider than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2410,
+  "sel": "div.section-container > div.section-row > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.section-row > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2428,
+  "sel": "div.section-row > div.section-row > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.section-row > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "count": 2,
+  "ids": [
+   2428,
+   2450
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 2434,
+  "sel": "div.section-row > div.developers-scale-subsection > div.section-title",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.developers-scale-subsection > div.section-title > p.hds-heading",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 3104,
+  "sel": "div:nth-of-type(1) > button.hds-button > span",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "button.hds-button > span > span.locale-switcher__trigger-region",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 800,
+  "sel": "button.modular-solutions-bento-card > div.modular-solutions-bento-card__inner > div.modular-solutions-bento-card__content",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Pay RoasteryCartsy bezahlenShowflix に支払うPay Roastery$5.46€26",
+  "hidden": "ngUnverzichtbarerHoodieMarineblauMittel€41.70ストリーミング月次サブスクリプ",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".38\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 941,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-payment-details > div.payments-graphic__checkout-input",
+  "kind": "clip",
+  "side": "end",
+  "visible": "jane.diaz@stripe.com",
+  "hidden": "damian.michelfelder@example.comtaro.yamada@example.comjane.d",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".com\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 997,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "CardKarteカードCard",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1110,
+  "sel": "div.payments-graphic__checkout-body > div.payments-graphic__checkout-order-summary > div.payments-graphic__checkout-item-card",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Electric Kettle withTemperatureControl$150.00",
+  "hidden": "UnverzichtbarerHoodieMarineblauMittel€41.70ストリーミング月次サブスクリプショ",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".00\"); truncate in the middle or start",
+  "vw": 1280
+ },
+ {
+  "probe": "truncated",
+  "id": 1154,
+  "sel": "div.payments-graphic__checkout-payment-table > div.payments-graphic__checkout-payment-table-row > div.payments-graphic__checkout-payment-table-row-value-block",
+  "kind": "clip",
+  "side": "end",
+  "visible": "$150.00",
+  "hidden": "€41.70¥1,886$150.00",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".00\"); truncate in the middle or start",
+  "count": 3,
+  "ids": [
+   1154,
+   1167,
+   1188
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 449,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 453,
+    "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+    "position": "static",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 450,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 454,
+    "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+    "position": "static",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 451,
+  "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 455,
+    "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+    "position": "relative",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 450,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "fg": "#81b81a",
+  "need": 3,
+  "size": 48,
+  "bg": "#ffffff",
+  "ratio": 2.39,
+  "msg": "contrast 2.39 < 3",
+  "count": 2,
+  "ids": [
+   450,
+   451
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 884,
+  "sel": "div.payments-graphic__terminal-transaction-button-text > div.payments-graphic__terminal-transaction-button-text-values > div:nth-of-type(1)",
+  "fg": "#ff6118",
+  "need": 4.5,
+  "size": 10,
+  "bg": "#ffe0d1",
+  "ratio": 2.41,
+  "msg": "contrast 2.41 < 4.5",
+  "count": 8,
+  "ids": [
+   884,
+   885,
+   886,
+   887,
+   1099
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1310,
+  "sel": "div.radar-bento-graphic__field > dd > span.radar-bento-graphic__field-text",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 10.99,
+  "bg": "#ffffff",
+  "ratio": 1,
+  "msg": "contrast 1.00 < 4.5",
+  "count": 4,
+  "ids": [
+   1310,
+   1315,
+   1320,
+   1325
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1540,
+  "sel": "span#stat-payments-volume-description",
+  "fg": "#7d8ba4",
+  "need": 4.5,
+  "size": 16,
+  "bg": "#ffffff",
+  "ratio": 3.44,
+  "msg": "contrast 3.44 < 4.5",
+  "count": 4,
+  "ids": [
+   1540,
+   1544,
+   1545,
+   1549
+  ],
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 417,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(2)",
+  "fg": "#64748d",
+  "need": 4.5,
+  "size": 14,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#9ba5b5",
+  "ratio": 2.49,
+  "worst": 2.49,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.49 < 4.5 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 426,
+  "sel": "span.hero-section__eyebrow-value > span.hero-section__eyebrow-value__content-outgoing > span:nth-of-type(11)",
+  "fg": "#64748d",
+  "need": 4.5,
+  "size": 14,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#728197",
+  "ratio": 3.96,
+  "worst": 3.96,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~3.96 < 4.5 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 453,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > em.hero-section__title-main",
+  "fg": "#2d2564",
+  "need": 3,
+  "size": 48,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#572dbd",
+  "ratio": 1.85,
+  "worst": 1.01,
+  "bgLumRange": [
+   0.346,
+   0.546
+  ],
+  "msg": "contrast ~1.85 < 3 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 454,
+  "sel": "div.hero-section__layout-grid > h1.hds-heading > span.hero-section__title-copy",
+  "fg": "#000eff",
+  "need": 3,
+  "size": 48,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#41668e",
+  "ratio": 2.5,
+  "worst": 1.98,
+  "bgLumRange": [
+   0.298,
+   0.868
+  ],
+  "msg": "contrast ~2.50 < 3 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 455,
+  "sel": "h1.hds-heading > span.hero-section__title-copy > sup",
+  "fg": "#000eff",
+  "need": 3,
+  "size": 32,
+  "reasons": [
+   "blend-mode"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#7f44b1",
+  "ratio": 2.27,
+  "worst": 2.2,
+  "bgLumRange": [
+   0.333,
+   0.38
+  ],
+  "msg": "contrast ~2.27 < 3 (pixel-based: blend-mode)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 906,
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "backdrop-filter"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#dcc4b4",
+  "ratio": 1.09,
+  "worst": 1,
+  "bgLumRange": [
+   0.124,
+   0.798
+  ],
+  "msg": "contrast ~1.09 < 4.5 (pixel-based: backdrop-filter)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 907,
+  "sel": "div.payments-graphic__checkout-browser-url-block > div.payments-graphic__checkout-browser-url-values > div.payments-graphic__checkout-browser-url",
+  "fg": "#50617a",
+  "need": 4.5,
+  "size": 9,
+  "reasons": [
+   "backdrop-filter"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#747b89",
+  "ratio": 3.24,
+  "worst": 3.24,
+  "bgLumRange": [
+   0.749,
+   0.797
+  ],
+  "msg": "contrast ~3.24 < 4.5 (pixel-based: backdrop-filter)",
+  "vw": 1280
+ },
+ {
+  "probe": "contrast",
+  "id": 1087,
+  "sel": "div.payments-graphic__checkout-payment-methods > div.payments-graphic__checkout-payment-methods-item > div.payments-graphic__checkout-payment-methods-item-label",
+  "fg": "#3c4f69",
+  "need": 4.5,
+  "size": 10,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#5f6f84",
+  "ratio": 4.34,
+  "worst": 4.34,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~4.34 < 4.5 (pixel-based: opacity)",
+  "vw": 1280
+ }
+]

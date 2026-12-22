@@ -1,0 +1,318 @@
+[
+ {
+  "probe": "overflow",
+  "id": 453,
+  "sel": "div._7bwwmq_root > div.Fzcv4W_inset > h1.Text",
+  "axis": "y",
+  "by": 30,
+  "clipped": false,
+  "culprit": "div.Fzcv4W_inset > h1.Text > span.QI8oKG_titleLine",
+  "msg": "content is 30px taller than its box",
+  "vw": 375,
+  "crop": "crops/linear-375-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 2093,
+  "sel": "div._1pOi_G_body > div.MwJdiW_logos > a.MR81zG_logosLink",
+  "axis": "x",
+  "by": 332,
+  "clipped": false,
+  "culprit": "div.MwJdiW_logos > a.MR81zG_logosLink > div.MR81zG_mobileMarqueeWrapper",
+  "msg": "content is 332px wider than its box",
+  "vw": 375,
+  "crop": "crops/linear-375-2.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 2210,
+  "sel": "div._7bwwmq_root > section.b-30Va_root > div:nth-of-type(2)",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "section.b-30Va_root > div:nth-of-type(2) > div.hTDO6a_root",
+  "msg": "content is 16px wider than its box",
+  "vw": 375,
+  "crop": "crops/linear-375-3.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 2479,
+  "sel": "a.I_mUeq_root > div.Ey56KW_mobileCard > div.ImRUSq_root",
+  "axis": "y",
+  "by": 11,
+  "clipped": false,
+  "culprit": "div.Ey56KW_mobileCard > div.ImRUSq_root > span.Ey56KW_logo",
+  "msg": "content is 11px taller than its box",
+  "count": 5,
+  "ids": [
+   2479,
+   2489,
+   2765,
+   2777,
+   2787
+  ],
+  "vw": 375,
+  "crop": "crops/linear-375-4.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 2499,
+  "sel": "div.NAY0wa_inner > div.Ey56KW_mobileCard > div.ImRUSq_root",
+  "axis": "y",
+  "by": 11,
+  "clipped": false,
+  "culprit": "div.Ey56KW_mobileCard > div.ImRUSq_root > span.Ey56KW_logo",
+  "msg": "content is 11px taller than its box",
+  "vw": 375,
+  "crop": "crops/linear-375-5.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 2739,
+  "sel": "div._3_H5eq_featureLockupLinked > a.qqCMlG_root > span.Text",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "a.qqCMlG_root > span.Text > span",
+  "msg": "content is 4px taller than its box",
+  "count": 3,
+  "ids": [
+   2739,
+   2747,
+   2755
+  ],
+  "vw": 375,
+  "crop": "crops/linear-375-6.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 484,
+  "sel": "a.QI8oKG_newFeatureLink > span._1pOi_G_enter > span.Text",
+  "fg": "#62666d",
+  "need": 4.5,
+  "size": 14,
+  "bg": "#08090a",
+  "ratio": 3.45,
+  "msg": "contrast 3.45 < 4.5",
+  "count": 2,
+  "ids": [
+   484,
+   2740
+  ],
+  "vw": 375,
+  "crop": "crops/linear-375-7.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2329,
+  "sel": "div.GbhNca_root > div.GbhNca_project > span.Text",
+  "fg": "#d0d6e0",
+  "need": 4.5,
+  "size": 13,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#5d6166",
+  "ratio": 3.2,
+  "worst": 3.2,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~3.20 < 4.5 (pixel-based: opacity)",
+  "vw": 375,
+  "crop": "crops/linear-375-8.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2335,
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "fg": "#8a8f98",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#2f3134",
+  "ratio": 1.53,
+  "worst": 1.53,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~1.53 < 4.5 (pixel-based: opacity)",
+  "vw": 375,
+  "crop": "crops/linear-375-9.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2336,
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "fg": "#d0d6e0",
+  "need": 4.5,
+  "size": 13,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#2c2e31",
+  "ratio": 1.46,
+  "worst": 1.46,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~1.46 < 4.5 (pixel-based: opacity)",
+  "vw": 375,
+  "crop": "crops/linear-375-10.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2342,
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "fg": "#8a8f98",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#242628",
+  "ratio": 1.31,
+  "worst": 1.31,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~1.31 < 4.5 (pixel-based: opacity)",
+  "vw": 375,
+  "crop": "crops/linear-375-11.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2343,
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "fg": "#d0d6e0",
+  "need": 4.5,
+  "size": 13,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#212225",
+  "ratio": 1.25,
+  "worst": 1.25,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~1.25 < 4.5 (pixel-based: opacity)",
+  "vw": 375,
+  "crop": "crops/linear-375-12.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2349,
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "fg": "#8a8f98",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#191a1c",
+  "ratio": 1.14,
+  "worst": 1.14,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~1.14 < 4.5 (pixel-based: opacity)",
+  "vw": 375,
+  "crop": "crops/linear-375-13.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2350,
+  "sel": "div.GbhNca_root > div.GbhNca_issue > span.Text",
+  "fg": "#d0d6e0",
+  "need": 4.5,
+  "size": 13,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#181a1b",
+  "ratio": 1.14,
+  "worst": 1.14,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~1.14 < 4.5 (pixel-based: opacity)",
+  "vw": 375,
+  "crop": "crops/linear-375-14.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2357,
+  "sel": "div.GbhNca_root > div.GbhNca_project > span.Text",
+  "fg": "#d0d6e0",
+  "need": 4.5,
+  "size": 13,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgFrom": "pixels",
+  "fgRendered": "#111213",
+  "ratio": 1.06,
+  "worst": 1.06,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~1.06 < 4.5 (pixel-based: opacity)",
+  "vw": 375,
+  "crop": "crops/linear-375-15.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 2748,
+  "sel": "a.qqCMlG_root > span.Text > span",
+  "fg": "#62666d",
+  "need": 4.5,
+  "size": 14,
+  "reasons": [
+   "pseudo-element"
+  ],
+  "pixelBased": true,
+  "fgFrom": "css",
+  "fgRendered": "#62666d",
+  "ratio": 3.45,
+  "worst": 3.45,
+  "bgLumRange": [
+   0.003,
+   0.003
+  ],
+  "msg": "contrast ~3.45 < 4.5 (pixel-based: pseudo-element)",
+  "count": 2,
+  "ids": [
+   2748,
+   2756
+  ],
+  "vw": 375,
+  "crop": "crops/linear-375-16.png"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "probe": "overflow",
+  "id": 41,
+  "sel": "div#global-cookie-message > div.govuk-cookie-banner__message",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "div#global-cookie-message > div.govuk-cookie-banner__message > div.govuk-grid-row",
+  "msg": "content is 15px wider than its box",
+  "vw": 1280,
+  "crop": "crops/gov-uk-1280-1.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 186,
+  "sel": "main#content > header.homepage-header > div.govuk-width-container",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "header.homepage-header > div.govuk-width-container > div.govuk-grid-row",
+  "msg": "content is 15px wider than its box",
+  "vw": 1280,
+  "crop": "crops/gov-uk-1280-2.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 211,
+  "sel": "main#content > section.homepage-section > div.govuk-width-container",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "section.homepage-section > div.govuk-width-container > div.govuk-grid-row",
+  "msg": "content is 15px wider than its box",
+  "vw": 1280,
+  "crop": "crops/gov-uk-1280-3.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 278,
+  "sel": "main#content > div.govuk-width-container > div.border-top-blue-from-desktop",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "div.govuk-width-container > div.border-top-blue-from-desktop > div.govuk-grid-row",
+  "msg": "content is 15px wider than its box",
+  "count": 2,
+  "ids": [
+   278,
+   404
+  ],
+  "vw": 1280,
+  "crop": "crops/gov-uk-1280-4.png"
+ },
+ {
+  "probe": "overflow",
+  "id": 524,
+  "sel": "body.gem-c-layout-for-public > footer.gem-c-layout-footer > div.govuk-width-container",
+  "axis": "x",
+  "by": 15,
+  "clipped": false,
+  "culprit": "footer.gem-c-layout-footer > div.govuk-width-container > div.govuk-footer__navigation",
+  "msg": "content is 15px wider than its box",
+  "vw": 1280,
+  "crop": "crops/gov-uk-1280-5.png"
+ },
+ {
+  "probe": "truncated",
+  "id": 206,
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "kind": "clip",
+  "side": "all",
+  "visible": "",
+  "hidden": "Search GOV.UK",
+  "direction": "ltr",
+  "msg": "text is entirely hidden",
+  "vw": 1280,
+  "crop": "crops/gov-uk-1280-6.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 206,
+  "sel": "div.gem-c-search__item-wrapper > div.gem-c-search__item > button.gem-c-search__submit",
+  "fg": "#1d70b8",
+  "need": 4.5,
+  "size": 13.3333,
+  "bg": "#d2e2f1",
+  "ratio": 3.91,
+  "msg": "contrast 3.91 < 4.5",
+  "vw": 1280,
+  "crop": "crops/gov-uk-1280-7.png"
+ }
+]

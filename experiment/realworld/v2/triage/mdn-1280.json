@@ -1,0 +1,34 @@
+[
+  {
+    "crop": "crops/mdn-1280-1.png",
+    "probe": "occluded",
+    "sel": "ol > li:nth-of-type(106) > a",
+    "verdict": "noise",
+    "cause": "sticky-header",
+    "reason": "Sidebar entry sits under the sticky sidebar header only at the current scroll offset (intended sticky behaviour); crop shows it unobstructed."
+  },
+  {
+    "crop": "crops/mdn-1280-2.png",
+    "probe": "occluded",
+    "sel": "li:nth-of-type(106) > a > code",
+    "verdict": "noise",
+    "cause": "sticky-header",
+    "reason": "Sidebar entry sits under the sticky sidebar header only at the current scroll offset (intended sticky behaviour); crop shows it unobstructed."
+  },
+  {
+    "crop": "crops/mdn-1280-3.png",
+    "probe": "occluded",
+    "sel": "ol > li:nth-of-type(107) > a",
+    "verdict": "noise",
+    "cause": "sticky-header",
+    "reason": "Sidebar entry sits under the sticky sidebar header only at the current scroll offset (intended sticky behaviour); crop shows it unobstructed."
+  },
+  {
+    "crop": "crops/mdn-1280-4.png",
+    "probe": "occluded",
+    "sel": "li:nth-of-type(107) > a > code",
+    "verdict": "noise",
+    "cause": "sticky-header",
+    "reason": "Sidebar entry sits under the sticky sidebar header only at the current scroll offset (intended sticky behaviour); crop shows it unobstructed."
+  }
+]

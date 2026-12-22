@@ -1,0 +1,85 @@
+[
+ {
+  "probe": "occluded",
+  "id": 57,
+  "sel": "div.my-2 > a.grid > img.col-start-1",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 53,
+    "sel": "header#site-header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280,
+  "crop": "crops/nixos-1280-1.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 140,
+  "sel": "div.flex > h3.font-heading > span.block",
+  "fg": "#ffffff",
+  "need": 3,
+  "size": 39.056,
+  "reasons": [
+   "image"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#ffffff",
+  "ratio": 1.05,
+  "worst": 1,
+  "bgLumRange": [
+   0.09,
+   1
+  ],
+  "msg": "contrast ~1.05 < 3 (pixel-based: image)",
+  "vw": 1280,
+  "crop": "crops/nixos-1280-2.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 141,
+  "sel": "h3.font-heading > span.block > span.text-secondary-argentinian-blue-85",
+  "fg": "#a4d5f7",
+  "need": 3,
+  "size": 39.056,
+  "reasons": [
+   "image"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#a4d5f7",
+  "ratio": 1,
+  "worst": 1,
+  "bgLumRange": [
+   0.09,
+   0.09
+  ],
+  "msg": "contrast ~1.00 < 3 (pixel-based: image)",
+  "vw": 1280,
+  "crop": "crops/nixos-1280-3.png"
+ },
+ {
+  "probe": "contrast",
+  "id": 166,
+  "sel": "main.flex-1 > div.inline-svg-landing-search-top > h2.font-heading",
+  "fg": "#4d6fb7",
+  "need": 3,
+  "size": 39.056,
+  "reasons": [
+   "image"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#8fa4d2",
+  "ratio": 2.5,
+  "worst": 2.5,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.50 < 3 (pixel-based: image)",
+  "vw": 1280,
+  "crop": "crops/nixos-1280-4.png"
+ }
+]

@@ -1,0 +1,153 @@
+[
+ {
+  "crop": "crops/tailwind-375-1.png",
+  "probe": "overflow",
+  "sel": "div.@container > div.relative > div.flex",
+  "verdict": "noise",
+  "cause": "negative-margin-gutter",
+  "reason": "Card renders correctly; the photo deliberately bleeds past the padded box with negative margins.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-2.png",
+  "probe": "overflow",
+  "sel": "div.isolate > div.relative > div.col-start-1",
+  "verdict": "noise",
+  "cause": "clipped-by-ancestor",
+  "reason": "Light/dark comparison phone mockup is intentionally taller than its slot and cropped by the card frame.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-3.png",
+  "probe": "overflow",
+  "sel": "div.-mt-18 > div.bg-white > div.mt-6",
+  "verdict": "debatable",
+  "reason": "Image-grid demo is wider than its box and bleeds off the card edge by design, but the 'Lakefront cottages' label visibly runs past its tile at 375px.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-4.png",
+  "probe": "overflow",
+  "sel": "div.@container > div.h-112 > div.flex",
+  "verdict": "debatable",
+  "reason": "The ltr/rtl demo card extends 80px below its flex box, but it stays inside the dotted demo panel and nothing collides or gets cut.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-5.png",
+  "probe": "overflow",
+  "sel": "div.@container > div.h-112 > div.grid",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Portrait demo is intentionally offset with -translate-y/shadow; nothing is cut or broken.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-6.png",
+  "probe": "truncated",
+  "sel": "div.grid > div.@container > div.h-112",
+  "verdict": "real",
+  "reason": "At 375px the fixed-size performance-panel demo cuts off the start of the heading and paragraph ('mance', 'tched speed and efficiency'), plainly broken text.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-7.png",
+  "probe": "contrast",
+  "sel": "div:nth-of-type(1) > span.mt-2 > span.text-pink-300",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Flagged element is the pink-300 middle-dot separator between '(128 reviews)' and 'Bayfield, ON', not readable text.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-8.png",
+  "probe": "contrast",
+  "sel": "div.grid > div.@min-[theme(--breakpoint-lg)]:hidden > button.w-full",
+  "verdict": "real",
+  "reason": "White 'Check availability' text on pink-500 button is 3.58:1 at 14px.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-9.png",
+  "probe": "contrast",
+  "sel": "div.grid > div:nth-of-type(1) > div.flex",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Faint 'text-4xl text-gray-950 tracking-tighter' class-name annotation above the hero, a deliberate decorative guide label.",
+  "carried": "v3a"
+ },
+ {
+  "crop": "crops/tailwind-375-10.png",
+  "probe": "contrast",
+  "sel": "div:nth-of-type(1) > div.flex > span.hidden",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Part of the same faint decorative class-name annotation above the hero heading.",
+  "carried": "v3a"
+ },
+ {
+  "crop": "crops/tailwind-375-11.png",
+  "probe": "contrast",
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "verdict": "real",
+  "reason": "Inline code like 'flex' and 'pt-4' in the hero paragraph is sky-500 on white at 2.71:1, readable body content.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-12.png",
+  "probe": "contrast",
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "verdict": "real",
+  "reason": "Inline code like 'flex' and 'pt-4' in the hero paragraph is sky-500 on white at 2.71:1, readable body content.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-13.png",
+  "probe": "contrast",
+  "sel": "div.mt-4 > div.flex > button.grid",
+  "verdict": "real",
+  "reason": "'Quick search' button label is mid-grey on white (~3.6:1) as rendered, visibly light in the crop.",
+  "carried": "v3a"
+ },
+ {
+  "crop": "crops/tailwind-375-14.png",
+  "probe": "contrast",
+  "sel": "button.grid > kbd.hidden > span.opacity-60",
+  "verdict": "real",
+  "reason": "'Ctrl' keyboard hint rendered at 60% opacity is visibly washed out, ~2.28:1.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-15.png",
+  "probe": "contrast",
+  "sel": "div.grid > div.relative > div.flex",
+  "verdict": "noise",
+  "cause": "decorative",
+  "reason": "Faint 'text-base text-gray-950' class-name annotation under the heading, a decorative guide label.",
+  "carried": "v3a"
+ },
+ {
+  "crop": "crops/tailwind-375-16.png",
+  "probe": "contrast",
+  "sel": "div.relative > div.2xl:before:hidden > p.text-pink-500",
+  "verdict": "real",
+  "reason": "'WHY TAILWIND CSS?' section eyebrow is pink-500 on white at 3.58:1 at 14px.",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-17.png",
+  "probe": "contrast",
+  "sel": "div.relative > div.absolute > span.text-sm/6",
+  "verdict": "real",
+  "reason": "White 'Entire house' label over the light house photo is visibly hard to read (pixel ratio ~1.5).",
+  "carried": "v3b"
+ },
+ {
+  "crop": "crops/tailwind-375-18.png",
+  "probe": "contrast",
+  "sel": "div.relative > div.2xl:before:hidden > p.text-fuchsia-500",
+  "verdict": "real",
+  "reason": "'TAILWIND IN THE WILD' section eyebrow is fuchsia-500 on white at 3.54:1 at 14px.",
+  "carried": "v3b"
+ }
+]

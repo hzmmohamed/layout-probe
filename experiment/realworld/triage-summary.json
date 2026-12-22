@@ -1,0 +1,111 @@
+{
+ "v2": {
+  "n": 233,
+  "real": 26,
+  "deb": 45,
+  "noise": 162,
+  "byProbe": {
+   "contrast": {
+    "n": 77,
+    "real": 25,
+    "deb": 14,
+    "noise": 38
+   },
+   "overflow": {
+    "n": 120,
+    "real": 0,
+    "deb": 29,
+    "noise": 91
+   },
+   "truncated": {
+    "n": 14,
+    "real": 1,
+    "deb": 2,
+    "noise": 11
+   },
+   "occluded": {
+    "n": 22,
+    "real": 0,
+    "deb": 0,
+    "noise": 22
+   }
+  },
+  "causes": {
+   "icon-label-hidden": 8,
+   "full-bleed-media": 1,
+   "hidden-menu": 4,
+   "avatar-stack": 2,
+   "negative-margin-gutter": 17,
+   "offscreen": 9,
+   "transparent-overlap": 1,
+   "decorative": 17,
+   "sticky-header": 4,
+   "wrong-hit-test": 2,
+   "wrong-background": 3,
+   "pixel-sampling": 3,
+   "hidden-overlay": 3,
+   "carousel": 6,
+   "animation": 14,
+   "duplicate-text-layer": 5,
+   "other": 9,
+   "clipped-by-ancestor": 3,
+   "rotated-text": 33,
+   "float-layout": 3,
+   "table-rowspan": 6,
+   "inline-box": 4,
+   "invisible-overlay": 2,
+   "float-wrap": 3
+  }
+ },
+ "v3": {
+  "n": 134,
+  "real": 28,
+  "deb": 25,
+  "noise": 81,
+  "byProbe": {
+   "contrast": {
+    "n": 77,
+    "real": 27,
+    "deb": 4,
+    "noise": 46
+   },
+   "overflow": {
+    "n": 35,
+    "real": 0,
+    "deb": 19,
+    "noise": 16
+   },
+   "truncated": {
+    "n": 12,
+    "real": 1,
+    "deb": 2,
+    "noise": 9
+   },
+   "occluded": {
+    "n": 10,
+    "real": 0,
+    "deb": 0,
+    "noise": 10
+   }
+  },
+  "causes": {
+   "hidden-menu": 4,
+   "avatar-stack": 2,
+   "negative-margin-gutter": 4,
+   "offscreen": 9,
+   "decorative": 36,
+   "marquee": 1,
+   "sticky-header": 4,
+   "hidden-overlay": 3,
+   "animation": 11,
+   "duplicate-text-layer": 1,
+   "wrong-background": 1,
+   "carousel": 2,
+   "clipped-by-ancestor": 3
+  }
+ },
+ "recall": {
+  "v2realKeptInV3": 26,
+  "lost": []
+ }
+}

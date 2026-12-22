@@ -1,0 +1,302 @@
+[
+ {
+  "probe": "overflow",
+  "id": 79,
+  "sel": "mdn-dropdown > button.menu__tab-button > span.menu__tab-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 121,
+  "sel": "mdn-dropdown > button.menu__tab-button > span.menu__tab-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 169,
+  "sel": "mdn-dropdown > button.menu__tab-button > span.menu__tab-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 206,
+  "sel": "mdn-dropdown > button.menu__tab-button > span.menu__tab-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 246,
+  "sel": "mdn-dropdown > button.menu__tab-button > span.menu__tab-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 286,
+  "sel": "mdn-dropdown > button.menu__tab-button > span.menu__tab-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 326,
+  "sel": "mdn-dropdown > button.menu__tab-button > span.menu__tab-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 353,
+  "sel": "mdn-dropdown > button.menu__tab-button > span.menu__tab-label",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 367,
+  "sel": "div.navigation__menu > nav.menu > div.menu__tab",
+  "axis": "y",
+  "by": 6,
+  "clipped": false,
+  "culprit": "nav.menu > div.menu__tab > a.menu__tab-link",
+  "msg": "content is 6px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 404,
+  "sel": "main#content > div.layout__header > h1",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.layout__header > h1 > code",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "overflow",
+  "id": 467,
+  "sel": "div.layout__body > section.content-section > interactive-example",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 2948,
+  "sel": "ol > li:nth-of-type(106) > a",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 898,
+    "sel": "aside#main-sidebar > nav.left-sidebar > div.left-sidebar__header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 2949,
+  "sel": "li:nth-of-type(106) > a > code",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 898,
+    "sel": "aside#main-sidebar > nav.left-sidebar > div.left-sidebar__header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 2951,
+  "sel": "ol > li:nth-of-type(107) > a",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 898,
+    "sel": "aside#main-sidebar > nav.left-sidebar > div.left-sidebar__header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "occluded",
+  "id": 2952,
+  "sel": "li:nth-of-type(107) > a > code",
+  "fraction": 1,
+  "by": [
+   {
+    "id": 898,
+    "sel": "aside#main-sidebar > nav.left-sidebar > div.left-sidebar__header",
+    "position": "sticky",
+    "fraction": 1
+   }
+  ],
+  "msg": "100% covered",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "font-sizes",
+  "count": 7,
+  "max": 6,
+  "sizes": [
+   "16px",
+   "40px",
+   "12px",
+   "12.8px",
+   "24px",
+   "32px",
+   "20px"
+  ],
+  "msg": "7 distinct font sizes (max 6)",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 373,
+  "sel": "body.page-layout > header.page-layout__header > div.breadcrumbs-bar",
+  "axis": "x",
+  "gap": 591.6,
+  "between": [
+   375,
+   397
+  ],
+  "msg": "591.6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 407,
+  "sel": "div.layout__header > details.baseline-indicator > summary",
+  "axis": "x",
+  "gap": 126.6,
+  "between": [
+   411,
+   412
+  ],
+  "msg": "126.6px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 865,
+  "sel": "div.layout__body > section.content-section > div.article-footer__inner",
+  "axis": "y",
+  "gap": 145.5,
+  "between": [
+   887,
+   890
+  ],
+  "msg": "145.5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 3849,
+  "sel": "ol > li:nth-of-type(7) > a",
+  "axis": "x",
+  "gap": 5,
+  "between": [
+   3851,
+   3852
+  ],
+  "msg": "5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4169,
+  "sel": "ol > li:nth-of-type(3) > a",
+  "axis": "x",
+  "gap": 5,
+  "between": [
+   4171,
+   4172
+  ],
+  "msg": "5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4174,
+  "sel": "ol > li:nth-of-type(4) > a",
+  "axis": "x",
+  "gap": 5,
+  "between": [
+   4176,
+   4177
+  ],
+  "msg": "5px gap is not on the spacing scale",
+  "vw": 1280
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 4183,
+  "sel": "ol > li:nth-of-type(6) > a",
+  "axis": "x",
+  "gap": 5,
+  "between": [
+   4185,
+   4186
+  ],
+  "msg": "5px gap is not on the spacing scale",
+  "vw": 1280
+ }
+]

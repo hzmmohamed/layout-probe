@@ -1,0 +1,17 @@
+[
+ {
+  "crop": "crops/bbc-news-1280-1.png",
+  "probe": "overflow",
+  "sel": "div.Header-styles__HeaderContentStyled-sc-36071384-1 > div.Header-styles__HeaderLogoContainerStyled-sc-36071384-5 > div.Header-styles__HeaderLogoStyled-sc-36071384-2",
+  "verdict": "debatable",
+  "reason": "BBC logo blocks are 4px taller than their wrapper (likely inline-SVG baseline gap); no visible harm."
+ },
+ {
+  "crop": "crops/bbc-news-1280-2.png",
+  "probe": "overflow",
+  "sel": "div.SocialFollowUs-styles__SocialFollowUsContainerStyled-sc-2bdeae3a-0 > div.SocialFollowUs-styles__SocialFollowUsFlexContainerStyled-sc-2bdeae3a-2 > button.SocialFollowUs-styles__TriangleContainerStyled-sc-2bdeae3a-5",
+  "verdict": "noise",
+  "cause": "icon-label-hidden",
+  "reason": "Social follow icon buttons render correctly; overflow comes from the hidden label text."
+ }
+]

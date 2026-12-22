@@ -1,0 +1,2201 @@
+[
+ {
+  "probe": "overflow",
+  "id": 153,
+  "sel": "div:nth-of-type(1) > div.relative > h1.px-2",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 326,
+  "sel": "div.relative > div.relative > h2.max-w-lg",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 345,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 359,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 368,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 378,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 386,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 403,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 420,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 431,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 445,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 454,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 467,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 477,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 485,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 496,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 511,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 523,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 534,
+  "sel": "div.relative > ul.grid > li.max-lg:nth-[2n+1]:line-y",
+  "axis": "x",
+  "by": 197,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 197px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 553,
+  "sel": "div.relative > div.relative > h2.max-w-lg",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 576,
+  "sel": "div.grid > div.@container > div.h-112",
+  "axis": "y",
+  "by": 28,
+  "clipped": true,
+  "culprit": "div.@container > div.h-112 > div.group",
+  "msg": "content is 28px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 602,
+  "sel": "div.@container > div.relative > div.flex",
+  "axis": "x",
+  "by": 16,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.relative",
+  "msg": "content is 16px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 718,
+  "sel": "div.my-4 > div:nth-of-type(2) > div.absolute",
+  "axis": "x",
+  "by": 12,
+  "clipped": false,
+  "culprit": "div:nth-of-type(2) > div.absolute > div.absolute",
+  "msg": "content is 12px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 718,
+  "sel": "div.my-4 > div:nth-of-type(2) > div.absolute",
+  "axis": "y",
+  "by": 12,
+  "clipped": false,
+  "culprit": "div:nth-of-type(2) > div.absolute > div.absolute",
+  "msg": "content is 12px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 726,
+  "sel": "div.isolate > div.relative > div.col-start-1",
+  "axis": "y",
+  "by": 67,
+  "clipped": false,
+  "culprit": "div.relative > div.col-start-1 > img",
+  "msg": "content is 67px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 771,
+  "sel": "div.grid > div.@container > div.h-112",
+  "axis": "x",
+  "by": 48,
+  "clipped": true,
+  "culprit": "div.@container > div.h-112 > div.-mr-16",
+  "msg": "content is 48px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 771,
+  "sel": "div.grid > div.@container > div.h-112",
+  "axis": "y",
+  "by": 60,
+  "clipped": true,
+  "culprit": "div.@container > div.h-112 > div.-mr-16",
+  "msg": "content is 60px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 954,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(2)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(2) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 955,
+  "sel": "div.group > div:nth-of-type(2) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(2) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 958,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(3)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(3) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 961,
+  "sel": "div.pointer-events-none > div.rotate-(--angle) > div.font-mono",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 962,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(4)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(4) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 963,
+  "sel": "div.group > div:nth-of-type(4) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(4) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 966,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(5)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(5) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 969,
+  "sel": "div.pointer-events-none > div.rotate-(--angle) > div.font-mono",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 970,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(6)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(6) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 971,
+  "sel": "div.group > div:nth-of-type(6) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(6) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 974,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(7)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(7) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 975,
+  "sel": "div.group > div:nth-of-type(7) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(7) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 978,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(8)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(8) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 981,
+  "sel": "div.pointer-events-none > div.rotate-(--angle) > div.font-mono",
+  "axis": "x",
+  "by": 10,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 10px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 982,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(9)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(9) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 983,
+  "sel": "div.group > div:nth-of-type(9) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(9) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 986,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(10)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(10) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 987,
+  "sel": "div.group > div:nth-of-type(10) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(10) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 990,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(11)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(11) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 991,
+  "sel": "div.group > div:nth-of-type(11) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(11) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 994,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(12)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(12) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 995,
+  "sel": "div.group > div:nth-of-type(12) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(12) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 998,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(13)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(13) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1001,
+  "sel": "div.pointer-events-none > div.rotate-(--angle) > div.font-mono",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1002,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(14)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(14) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1005,
+  "sel": "div.pointer-events-none > div.rotate-(--angle) > div.font-mono",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1006,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(15)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(15) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1009,
+  "sel": "div.pointer-events-none > div.rotate-(--angle) > div.font-mono",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1010,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(16)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(16) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1013,
+  "sel": "div.pointer-events-none > div.rotate-(--angle) > div.font-mono",
+  "axis": "x",
+  "by": 10,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 10px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1014,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(17)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(17) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1015,
+  "sel": "div.group > div:nth-of-type(17) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(17) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1018,
+  "sel": "div.mt-8 > div.group > div:nth-of-type(18)",
+  "axis": "y",
+  "by": 8,
+  "clipped": false,
+  "culprit": "div.group > div:nth-of-type(18) > div.pointer-events-none",
+  "msg": "content is 8px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1019,
+  "sel": "div.group > div:nth-of-type(18) > div.pointer-events-none",
+  "axis": "x",
+  "by": 4,
+  "clipped": false,
+  "culprit": "div:nth-of-type(18) > div.pointer-events-none > div.rotate-(--angle)",
+  "msg": "content is 4px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1022,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1024,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1026,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1026,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1030,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1030,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1034,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1034,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1038,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1038,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1042,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1042,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1046,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1046,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1050,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1050,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1054,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1054,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1058,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1058,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1062,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1062,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1066,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1066,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1070,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1070,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1074,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1074,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1078,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1078,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1082,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1082,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1086,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1086,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1090,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "x",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 2px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1090,
+  "sel": "div.mt-8 > div.group > div.group",
+  "axis": "y",
+  "by": 772,
+  "clipped": false,
+  "culprit": "div.group > div.group > div.pointer-events-none",
+  "msg": "content is 772px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1094,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1096,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1132,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1134,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1170,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1172,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1208,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1210,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1246,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1248,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1284,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1286,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1322,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1324,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1360,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1362,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1398,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1400,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1436,
+  "sel": "div.mt-8 > div.group > div.relative",
+  "axis": "x",
+  "by": 335,
+  "clipped": false,
+  "culprit": "div.group > div.relative > div.absolute",
+  "msg": "content is 335px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1438,
+  "sel": "div.group > div.relative > div.flex",
+  "axis": "y",
+  "by": 2,
+  "clipped": false,
+  "culprit": "div.relative > div.flex > div.font-mono",
+  "msg": "content is 2px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1489,
+  "sel": "div.-mt-18 > div.bg-white > div.mt-6",
+  "axis": "x",
+  "by": 65,
+  "clipped": false,
+  "culprit": "div.bg-white > div.mt-6 > div.relative",
+  "msg": "content is 65px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1503,
+  "sel": "div.bg-white > div.mt-6 > div.relative",
+  "axis": "y",
+  "by": 4,
+  "clipped": true,
+  "culprit": "div.mt-6 > div.relative > img.aspect-2/1",
+  "msg": "content is 4px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1539,
+  "sel": "div.grid > div.flex > div.@container",
+  "axis": "y",
+  "by": 12,
+  "clipped": false,
+  "culprit": "div.flex > div.@container > div.absolute",
+  "msg": "content is 12px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1552,
+  "sel": "div.grid > div.flex > div.@container",
+  "axis": "y",
+  "by": 12,
+  "clipped": false,
+  "culprit": "div.flex > div.@container > div.absolute",
+  "msg": "content is 12px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1565,
+  "sel": "div.grid > div.flex > div.@container",
+  "axis": "y",
+  "by": 12,
+  "clipped": false,
+  "culprit": "div.flex > div.@container > div.absolute",
+  "msg": "content is 12px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1578,
+  "sel": "div.grid > div.flex > div.@container",
+  "axis": "y",
+  "by": 12,
+  "clipped": false,
+  "culprit": "div.flex > div.@container > div.absolute",
+  "msg": "content is 12px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1599,
+  "sel": "div.grid > div.@container > div.h-112",
+  "axis": "x",
+  "by": 48,
+  "clipped": true,
+  "culprit": "div.@container > div.h-112 > div.-mr-16",
+  "msg": "content is 48px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1599,
+  "sel": "div.grid > div.@container > div.h-112",
+  "axis": "y",
+  "by": 84,
+  "clipped": true,
+  "culprit": "div.@container > div.h-112 > div.-mr-16",
+  "msg": "content is 84px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1688,
+  "sel": "div.@container > div.h-112 > div.flex",
+  "axis": "y",
+  "by": 80,
+  "clipped": false,
+  "culprit": "div.h-112 > div.flex > div.w-full",
+  "msg": "content is 80px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1711,
+  "sel": "div.flex > div.flex > span.text-sm/6",
+  "axis": "x",
+  "by": 32,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 32px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1755,
+  "sel": "div.grid > div.@container > div.h-112",
+  "axis": "x",
+  "by": 48,
+  "clipped": true,
+  "culprit": "div.@container > div.h-112 > div.-mr-16",
+  "msg": "content is 48px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1755,
+  "sel": "div.grid > div.@container > div.h-112",
+  "axis": "y",
+  "by": 108,
+  "clipped": true,
+  "culprit": "div.@container > div.h-112 > div.-mr-16",
+  "msg": "content is 108px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1878,
+  "sel": "div.grid > div.@container > div.h-112",
+  "axis": "x",
+  "by": 480,
+  "clipped": true,
+  "culprit": "div.@container > div.h-112 > div.-mt-27",
+  "msg": "content is 480px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1917,
+  "sel": "div.@container > div.h-112 > div.grid",
+  "axis": "x",
+  "by": 9,
+  "clipped": false,
+  "culprit": "div.h-112 > div.grid > div.-translate-y-4",
+  "msg": "content is 9px wider than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1929,
+  "sel": "div.relative > div.relative > h2.mt-4",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 1948,
+  "sel": "div.flex > div.flex > div.isolate",
+  "axis": "y",
+  "by": 110,
+  "clipped": true,
+  "culprit": "text",
+  "msg": "content is 110px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "overflow",
+  "id": 2071,
+  "sel": "div.relative > div.relative > h2.max-w-lg",
+  "axis": "y",
+  "by": 4,
+  "clipped": false,
+  "culprit": "text",
+  "msg": "content is 4px taller than its box",
+  "vw": 375
+ },
+ {
+  "probe": "lines",
+  "id": 153,
+  "sel": "div:nth-of-type(1) > div.relative > h1.px-2",
+  "lines": 3,
+  "max": 2,
+  "breaks": [
+   "Rapidly build modern",
+   "websites without ever",
+   "leaving your HTML."
+  ],
+  "msg": "wraps to 3 lines (max 2)",
+  "vw": 375
+ },
+ {
+  "probe": "lines",
+  "id": 2071,
+  "sel": "div.relative > div.relative > h2.max-w-lg",
+  "lines": 4,
+  "max": 2,
+  "breaks": [
+   "Build whatever",
+   "you want,",
+   "without touching",
+   "your CSS file."
+  ],
+  "msg": "wraps to 4 lines (max 2)",
+  "vw": 375
+ },
+ {
+  "probe": "truncated",
+  "id": 1878,
+  "sel": "div.grid > div.@container > div.h-112",
+  "kind": "clip",
+  "side": "end",
+  "visible": "Power Meets PrecisionRedefining real-tiOur next-generation r",
+  "hidden": "me performancene delivers unmatched speed and efficiency,dar",
+  "direction": "ltr",
+  "msg": "end is cut but the tail is meaningful (\".7x\"); truncate in the middle or start",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 190,
+  "sel": "code > span.line > span:nth-of-type(1)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 191,
+    "sel": "code > span.line > span:nth-of-type(2)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 194,
+  "sel": "code > span.line > span:nth-of-type(5)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 195,
+    "sel": "code > span.line > span:nth-of-type(6)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 205,
+  "sel": "code > span.line > span:nth-of-type(2)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 206,
+    "sel": "code > span.line > span:nth-of-type(3)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 210,
+  "sel": "code > span.line > span:nth-of-type(2)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 211,
+    "sel": "code > span.line > span:nth-of-type(3)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 214,
+  "sel": "code > span.line > span:nth-of-type(6)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 215,
+    "sel": "code > span.line > span:nth-of-type(7)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 218,
+  "sel": "code > span.line > span:nth-of-type(10)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 219,
+    "sel": "code > span.line > span:nth-of-type(11)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 232,
+  "sel": "code > span.line > span:nth-of-type(2)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 233,
+    "sel": "code > span.line > span:nth-of-type(3)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "occluded",
+  "id": 236,
+  "sel": "code > span.line > span:nth-of-type(6)",
+  "fraction": 0.1,
+  "by": [
+   {
+    "id": 237,
+    "sel": "code > span.line > span:nth-of-type(7)",
+    "position": "static",
+    "fraction": 0.1
+   }
+  ],
+  "msg": "14% covered",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 144,
+  "sel": "div.grid > div:nth-of-type(1) > div.flex",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 145,
+  "sel": "div:nth-of-type(1) > div.flex > span.hidden",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 149,
+  "sel": "div:nth-of-type(1) > div.flex > span.inline",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 154,
+  "sel": "div.grid > div:nth-of-type(1) > div.flex",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 155,
+  "sel": "div:nth-of-type(1) > div.flex > span.inline",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 159,
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "fg": "#00a6f4",
+  "need": 4.5,
+  "size": 17,
+  "bg": "#ffffff",
+  "ratio": 2.71,
+  "msg": "contrast 2.71 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 160,
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "fg": "#00a6f4",
+  "need": 4.5,
+  "size": 17,
+  "bg": "#ffffff",
+  "ratio": 2.71,
+  "msg": "contrast 2.71 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 161,
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "fg": "#00a6f4",
+  "need": 4.5,
+  "size": 17,
+  "bg": "#ffffff",
+  "ratio": 2.71,
+  "msg": "contrast 2.71 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 162,
+  "sel": "div.relative > p.max-w-(--breakpoint-md) > span.font-mono",
+  "fg": "#00a6f4",
+  "need": 4.5,
+  "size": 17,
+  "bg": "#ffffff",
+  "ratio": 2.71,
+  "msg": "contrast 2.71 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 168,
+  "sel": "div.mt-4 > div.flex > button.grid",
+  "fg": "#040812",
+  "need": 4.5,
+  "size": 14,
+  "bg": "#ffffff",
+  "ratio": 3.79,
+  "msg": "contrast 3.79 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 324,
+  "sel": "div.relative > div.2xl:before:hidden > p.text-sky-500",
+  "fg": "#00a6f4",
+  "need": 4.5,
+  "size": 14,
+  "bg": "#ffffff",
+  "ratio": 2.71,
+  "msg": "contrast 2.71 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 327,
+  "sel": "div.grid > div.relative > div.flex",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 328,
+  "sel": "div.relative > div.flex > span.inline",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 551,
+  "sel": "div.relative > div.2xl:before:hidden > p.text-pink-500",
+  "fg": "#f6339a",
+  "need": 4.5,
+  "size": 14,
+  "bg": "#ffffff",
+  "ratio": 3.58,
+  "msg": "contrast 3.58 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 554,
+  "sel": "div.grid > div.relative > div.flex",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 555,
+  "sel": "div.relative > div.flex > span.inline",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 621,
+  "sel": "div:nth-of-type(1) > span.mt-2 > span.text-pink-300",
+  "fg": "#fda5d5",
+  "need": 4.5,
+  "size": 16,
+  "bg": "#ffffff",
+  "ratio": 1.82,
+  "msg": "contrast 1.82 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 624,
+  "sel": "div.grid > div.@min-[theme(--breakpoint-lg)]:hidden > button.w-full",
+  "fg": "#ffffff",
+  "need": 4.5,
+  "size": 14,
+  "bg": "#f6339a",
+  "ratio": 3.58,
+  "msg": "contrast 3.58 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1927,
+  "sel": "div.relative > div.2xl:before:hidden > p.text-sky-500",
+  "fg": "#00a6f4",
+  "need": 4.5,
+  "size": 14,
+  "bg": "#ffffff",
+  "ratio": 2.71,
+  "msg": "contrast 2.71 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1930,
+  "sel": "div.grid > div.relative > div.flex",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 1931,
+  "sel": "div.relative > div.flex > span.inline",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 2065,
+  "sel": "div.grid > div.relative > div.h-6",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 2066,
+  "sel": "div.relative > div.h-6 > span.inline",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 2069,
+  "sel": "div.relative > div.2xl:before:hidden > p.text-fuchsia-500",
+  "fg": "#e12afb",
+  "need": 4.5,
+  "size": 14,
+  "bg": "#ffffff",
+  "ratio": 3.54,
+  "msg": "contrast 3.54 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 2072,
+  "sel": "div.grid > div.relative > div.flex",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 2073,
+  "sel": "div.relative > div.flex > span.inline",
+  "fg": "#000000",
+  "need": 4.5,
+  "size": 12,
+  "bg": "#ffffff",
+  "ratio": 1.61,
+  "msg": "contrast 1.61 < 4.5",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 174,
+  "sel": "button.grid > kbd.hidden > span.opacity-60",
+  "fg": "#6a7282",
+  "need": 4.5,
+  "size": 12,
+  "reasons": [
+   "opacity"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#a7acb5",
+  "ratio": 2.28,
+  "worst": 2.28,
+  "bgLumRange": [
+   1,
+   1
+  ],
+  "msg": "contrast ~2.28 < 4.5 (pixel-based: opacity)",
+  "vw": 375
+ },
+ {
+  "probe": "contrast",
+  "id": 609,
+  "sel": "div.relative > div.absolute > span.text-sm/6",
+  "fg": "#ffffff",
+  "need": 4.5,
+  "size": 14,
+  "reasons": [
+   "gradient"
+  ],
+  "pixelBased": true,
+  "fgRendered": "#d6d8d1",
+  "ratio": 1.53,
+  "worst": 1.16,
+  "bgLumRange": [
+   0.008,
+   0.135
+  ],
+  "msg": "contrast ~1.53 < 4.5 (pixel-based: gradient)",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "font-sizes",
+  "count": 10,
+  "max": 6,
+  "sizes": [
+   "12px",
+   "36px",
+   "18px",
+   "17px",
+   "14px",
+   "13px",
+   "16px",
+   "40px",
+   "20px",
+   "30px"
+  ],
+  "msg": "10 distinct font sizes (max 6)",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 132,
+  "sel": "div.bg-white > div.flex > div.flex",
+  "axis": "x",
+  "gap": 10,
+  "between": [
+   133,
+   136
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 140,
+  "sel": "div.isolate > div.max-w-screen > div.grid",
+  "axis": "y",
+  "gap": 1,
+  "between": [
+   142,
+   2161
+  ],
+  "msg": "1px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 952,
+  "sel": "div.h-112 > div.mt-8 > div.group",
+  "axis": "x",
+  "gap": 6,
+  "between": [
+   953,
+   954
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 952,
+  "sel": "div.h-112 > div.mt-8 > div.group",
+  "axis": "y",
+  "gap": 6,
+  "between": [
+   953,
+   1022
+  ],
+  "msg": "6px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1530,
+  "sel": "div.grid > div.relative > div.flex",
+  "axis": "y",
+  "gap": 37.3,
+  "between": [
+   1531,
+   1544
+  ],
+  "msg": "37.3px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1688,
+  "sel": "div.@container > div.h-112 > div.flex",
+  "axis": "y",
+  "gap": 52,
+  "between": [
+   1689,
+   1691
+  ],
+  "msg": "52px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1886,
+  "sel": "div.mt-10 > div.flex > div.flex",
+  "axis": "y",
+  "gap": 10,
+  "between": [
+   1887,
+   1888
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1891,
+  "sel": "div.mt-10 > div.flex > div.flex",
+  "axis": "y",
+  "gap": 10,
+  "between": [
+   1892,
+   1893
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1896,
+  "sel": "div.mt-10 > div.flex > div.flex",
+  "axis": "y",
+  "gap": 10,
+  "between": [
+   1897,
+   1898
+  ],
+  "msg": "10px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 1948,
+  "sel": "div.flex > div.flex > div.isolate",
+  "axis": "y",
+  "gap": 1,
+  "between": [
+   1949,
+   1953
+  ],
+  "msg": "1px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2033,
+  "sel": "div.flex > div.flex > div.isolate",
+  "axis": "y",
+  "gap": 1,
+  "between": [
+   2034,
+   2036
+  ],
+  "msg": "1px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2040,
+  "sel": "div.flex > div.flex > div.isolate",
+  "axis": "y",
+  "gap": 1,
+  "between": [
+   2041,
+   2043
+  ],
+  "msg": "1px gap is not on the spacing scale",
+  "vw": 375
+ },
+ {
+  "probe": "lint",
+  "rule": "gap",
+  "id": 2064,
+  "sel": "div.grid > div.grid > div.relative",
+  "axis": "y",
+  "gap": 72,
+  "between": [
+   2075,
+   2077
+  ],
+  "msg": "72px gap is not on the spacing scale",
+  "vw": 375
+ }
+]

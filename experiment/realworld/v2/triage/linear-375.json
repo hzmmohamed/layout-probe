@@ -1,0 +1,274 @@
+[
+ {
+  "crop": "crops/linear-375-1.png",
+  "probe": "overflow",
+  "sel": "html",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Page scrolls 292px horizontally, but the crop shows an unstyled page where the hero mockup spills out because its stylesheet did not load."
+ },
+ {
+  "crop": "crops/linear-375-2.png",
+  "probe": "overflow",
+  "sel": "div._7bwwmq_root > div.Fzcv4W_inset > h1.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "H1 box is empty in the crop (title text not rendered) on the unstyled page; nothing visibly spills."
+ },
+ {
+  "crop": "crops/linear-375-3.png",
+  "probe": "overflow",
+  "sel": "div.YX15kq_wrapper > div.YX15kq_frameWrapper > div.YX15kq_stage",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Mockup stage 11px wider on the unstyled page; the cut-off mockup is a symptom of missing CSS."
+ },
+ {
+  "crop": "crops/linear-375-4.png",
+  "probe": "overflow",
+  "sel": "div._1pOi_G_body > div.MwJdiW_logos > a.MR81zG_logosLink",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Logo marquee 340px wider than its box; the crop shows an empty box, and a marquee track is meant to be wider than its viewport anyway."
+ },
+ {
+  "crop": "crops/linear-375-5.png",
+  "probe": "overflow",
+  "sel": "div._7bwwmq_root > section.b-30Va_root > div:nth-of-type(2)",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Section div 8px wider than its box on the unstyled page; crop shows floating icons with no visible spill."
+ },
+ {
+  "crop": "crops/linear-375-6.png",
+  "probe": "overflow",
+  "sel": "div._3_H5eq_featureLockupLinked > a.qqCMlG_root > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Arrow glyph 4px wider next to 'more' link on the unstyled page; no visible harm."
+ },
+ {
+  "crop": "crops/linear-375-7.png",
+  "probe": "overflow",
+  "sel": "div._3_H5eq_featureLockupLinked > a.qqCMlG_root > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Same arrow glyph 4px taller on the unstyled page; no visible harm."
+ },
+ {
+  "crop": "crops/linear-375-8.png",
+  "probe": "overflow",
+  "sel": "div.Ey56KW_footer > a.qqCMlG_root > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Footer arrow 4px wider on the unstyled page; no visible harm."
+ },
+ {
+  "crop": "crops/linear-375-9.png",
+  "probe": "overflow",
+  "sel": "div.Ey56KW_footer > a.qqCMlG_root > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Footer arrow 4px taller on the unstyled page; no visible harm."
+ },
+ {
+  "crop": "crops/linear-375-10.png",
+  "probe": "occluded",
+  "sel": "body > div:nth-of-type(1) > a.LSqk9q_root",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Announcement link 'covered' by a sibling banner box; crop shows an empty box with no visible text on the unstyled page."
+ },
+ {
+  "crop": "crops/linear-375-11.png",
+  "probe": "occluded",
+  "sel": "span.vJC9Aa_content > span.vJC9Aa_message > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Banner message 14% covered by the absolutely positioned bar; crop shows an empty box (white-on-white text) on the unstyled page."
+ },
+ {
+  "crop": "crops/linear-375-12.png",
+  "probe": "occluded",
+  "sel": "button#base-ui-_R_tfpn9j6l5a_",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Button 'covered' by H1 title lines; the crop shows an empty tiny button under the stacked unstyled nav links."
+ },
+ {
+  "crop": "crops/linear-375-13.png",
+  "probe": "occluded",
+  "sel": "div._1pOi_G_descriptionContainer > div._1pOi_G_enter > a.S36ykG_root",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "'Get started' link covered by H1 title spans that only overlap because the hero is unstyled; real-looking only as a side effect of missing CSS."
+ },
+ {
+  "crop": "crops/linear-375-14.png",
+  "probe": "contrast",
+  "sel": "body > div:nth-of-type(1) > a.LSqk9q_root",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "#9e9eff link colour on white (2.39) across 58 elements; the colour and white background come from the unstyled render, and the first crop shows an empty box."
+ },
+ {
+  "crop": "crops/linear-375-15.png",
+  "probe": "contrast",
+  "sel": "span.vJC9Aa_content > span.vJC9Aa_message > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "White text on white (1.00) in the banner; crop box is empty, the dark banner background did not render."
+ },
+ {
+  "crop": "crops/linear-375-16.png",
+  "probe": "contrast",
+  "sel": "div.Jmh1Wq_inner > div.Jmh1Wq_section > h3.Jmh1Wq_sectionTitle",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "White footer section titles on white (1.00); crop box is empty because the dark footer background did not render."
+ },
+ {
+  "crop": "crops/linear-375-17.png",
+  "probe": "contrast",
+  "sel": "div.b-30Va_header > div.Fzcv4W_inset > h2.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "White H2 measured at 1.29 via opacity; crop shows an empty box, text invisible on the unstyled page."
+ },
+ {
+  "crop": "crops/linear-375-18.png",
+  "probe": "contrast",
+  "sel": "div.Fzcv4W_inset > h2.Text > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "White H2 span at 1.43; crop shows an empty box on the unstyled page."
+ },
+ {
+  "crop": "crops/linear-375-19.png",
+  "probe": "contrast",
+  "sel": "a.kmKW8a_joinedCard > div.kmKW8a_joinedCaption > p.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Light-violet underlined caption link on white (2.39) is legible but low contrast only because default/unstyled link styling applied."
+ },
+ {
+  "crop": "crops/linear-375-20.png",
+  "probe": "contrast",
+  "sel": "div.kmKW8a_joinedCaption > p.Text > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Same unstyled light-violet caption span (2.37)."
+ },
+ {
+  "crop": "crops/linear-375-21.png",
+  "probe": "contrast",
+  "sel": "div.ImRUSq_root > div.Ey56KW_authorInfo > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled author name link over a pale blue block (1.98)."
+ },
+ {
+  "crop": "crops/linear-375-22.png",
+  "probe": "contrast",
+  "sel": "div.ImRUSq_root > div.Ey56KW_authorInfo > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled company name 'Coinbase' in pale violet (1.51)."
+ },
+ {
+  "crop": "crops/linear-375-23.png",
+  "probe": "contrast",
+  "sel": "div.ImRUSq_root > div.Ey56KW_authorInfo > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled author name link (1.66); crop shows default underlined link text."
+ },
+ {
+  "crop": "crops/linear-375-24.png",
+  "probe": "contrast",
+  "sel": "div.Ey56KW_customerCards > a.Ey56KW_customerCard > p.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled customer quote paragraph in pale violet on white (2.16)."
+ },
+ {
+  "crop": "crops/linear-375-25.png",
+  "probe": "contrast",
+  "sel": "a.qqCMlG_root > span.Text > span",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Empty box beside 'more' link arrow on the unstyled page (2.04)."
+ },
+ {
+  "crop": "crops/linear-375-26.png",
+  "probe": "contrast",
+  "sel": "div.ImRUSq_root > div.Ey56KW_authorInfo > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled company name 'Scale' (1.64)."
+ },
+ {
+  "crop": "crops/linear-375-27.png",
+  "probe": "contrast",
+  "sel": "a.I_mUeq_root > div.Ey56KW_mobileCard > blockquote.Ey56KW_quote",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled quote squeezed into a narrow column over a yellow card (1.93)."
+ },
+ {
+  "crop": "crops/linear-375-28.png",
+  "probe": "contrast",
+  "sel": "div.ImRUSq_root > div.Ey56KW_authorInfo > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled 'Ramp' company name over yellow card (1.54)."
+ },
+ {
+  "crop": "crops/linear-375-29.png",
+  "probe": "contrast",
+  "sel": "a.I_mUeq_root > div.Ey56KW_mobileCard > blockquote.Ey56KW_quote",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled quote in a narrow column over a blue card (1.55)."
+ },
+ {
+  "crop": "crops/linear-375-30.png",
+  "probe": "contrast",
+  "sel": "div.ImRUSq_root > div.Ey56KW_authorInfo > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled author name over blue card (1.55)."
+ },
+ {
+  "crop": "crops/linear-375-31.png",
+  "probe": "contrast",
+  "sel": "div.ImRUSq_root > div.Ey56KW_authorInfo > span.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled company name partly over a black area (1.29)."
+ },
+ {
+  "crop": "crops/linear-375-32.png",
+  "probe": "contrast",
+  "sel": "div.Ey56KW_customerCards > a.Ey56KW_customerCard > p.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled quote paragraph on white (2.34)."
+ },
+ {
+  "crop": "crops/linear-375-33.png",
+  "probe": "contrast",
+  "sel": "div.Ey56KW_customerCards > a.Ey56KW_customerCard > p.Text",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled quote paragraph on white (2.18)."
+ },
+ {
+  "crop": "crops/linear-375-34.png",
+  "probe": "contrast",
+  "sel": "a.qqCMlG_root > span.Text > span",
+  "verdict": "noise",
+  "cause": "css-not-loaded",
+  "reason": "Unstyled footer arrow glyph (2.02)."
+ }
+]

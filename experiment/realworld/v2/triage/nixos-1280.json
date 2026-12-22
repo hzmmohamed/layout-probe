@@ -1,0 +1,34 @@
+[
+ {
+  "crop": "crops/nixos-1280-1.png",
+  "probe": "occluded",
+  "sel": "div.my-2 > a.grid > img.col-start-1",
+  "verdict": "noise",
+  "cause": "wrong-hit-test",
+  "reason": "Header logo is fully visible; the \"cover\" is its own sticky header."
+ },
+ {
+  "crop": "crops/nixos-1280-2.png",
+  "probe": "contrast",
+  "sel": "div.flex > h3.font-heading > span.block",
+  "verdict": "noise",
+  "cause": "wrong-background",
+  "reason": "White \"Every\" on dark navy is clearly high contrast (~7:1); background sampling hit the text pixels (bg lum range up to 1)."
+ },
+ {
+  "crop": "crops/nixos-1280-3.png",
+  "probe": "contrast",
+  "sel": "h3.font-heading > span.block > span.text-secondary-argentinian-blue-85",
+  "verdict": "noise",
+  "cause": "wrong-background",
+  "reason": "Light blue \"dependency.\" on dark navy is readable (~5:1); reported 1.00 is a sampling error."
+ },
+ {
+  "crop": "crops/nixos-1280-4.png",
+  "probe": "contrast",
+  "sel": "main.flex-1 > div.inline-svg-landing-search-top > h2.font-heading",
+  "verdict": "noise",
+  "cause": "pixel-sampling",
+  "reason": "\"Features of the Nix ecosystem\" #4d6fb7 on white is ~4.9:1, passing 3:1 for large text; the lighter rendered fg is antialiasing."
+ }
+]
