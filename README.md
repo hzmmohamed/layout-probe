@@ -2,7 +2,7 @@
 
 **Check web layouts by measuring the page, not by looking at screenshots.**
 
-When a coding agent needs to know whether a layout is broken, the usual move
+When a coding agent needs to know whether a layout is broken, the usual approach
 is to take a screenshot and inspect it. But most layout bugs are numbers:
 is the content wider than its box, how many lines does this title wrap to,
 what sits on top of this button, what's the contrast ratio of this text?
