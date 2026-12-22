@@ -16,7 +16,8 @@ probes ran against 10 production pages:
 - linear.app
 
 Each page ran at 375px and 1280px on 2026-12-22, with no configuration. Every
-finding was then checked by hand on a cropped screenshot.
+finding was then checked on a cropped screenshot by LLM triage agents
+working to a fixed rubric (see [Limits](#limits)).
 
 ## Bottom line
 

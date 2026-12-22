@@ -31,7 +31,8 @@
               for p in ${browsers}/chromium_headless_shell-*/chrome-headless-shell-linux*/chrome-headless-shell; do
                 export LAYOUT_PROBE_CHROMIUM="$p"
               done
-              if [ ! -d node_modules/playwright-core ]; then
+              # only inside the repo itself: entering the shell from elsewhere must not npm-install there
+              if [ -f package.json ] && grep -q '"name": "layout-probe"' package.json && [ ! -d node_modules/playwright-core ]; then
                 npm ci --no-audit --no-fund --loglevel=error
               fi
             '';
