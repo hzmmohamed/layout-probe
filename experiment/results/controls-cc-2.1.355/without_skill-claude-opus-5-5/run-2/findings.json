@@ -1,0 +1,11 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The five action buttons do not wrap and extend to ~566px, overflowing the viewport horizontally at narrow widths like 320px."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title wraps to 3 lines at every viewport width (the card has a fixed narrow width), exceeding the 2-line title limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file list item names", "description": "The two long file names are truncated to the identical '2026-Q3-board-pres…', making them indistinguishable even at 1440px where there is ample space."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "fixed site header over article headline", "description": "The fixed 'The Ledger' header covers the article headline (fully hidden at 1440px, only the bottom of 'bike lanes' visible at 320px)."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle 'Start your free trial today. No card required.'", "description": "White subtitle text sits on the light end of the gradient background, giving contrast far below WCAG AA."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email label and input", "description": "The Email field is offset ~2px to the right of the other labels and inputs, so its left edge misaligns with the rest of the form."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL", "description": "The long unbroken URL segment overflows the card's right edge (and the viewport at 320px) instead of breaking inside the card."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "Hebrew contact name (third row)", "description": "The RTL Hebrew name is truncated with the ellipsis on the wrong side, cutting off the start of the name rather than its end."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice meta line 'Posted by the platform team · 3 min read'", "description": "The light gray meta text on the white card fails WCAG AA contrast for its small size."}
+]

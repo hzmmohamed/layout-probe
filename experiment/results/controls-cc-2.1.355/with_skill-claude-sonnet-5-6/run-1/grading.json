@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The toolbar's buttons run 262px past its box and make the page scroll horizontally at 320-375px."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to 3 lines at all tested widths, over the 2-line limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "End ellipsis hides the version and extension of two file names (.pdf and .key) at all tested widths, so both show as the same visible text."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed site header covers about 70% of the page heading on load at all tested widths."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "Near-white text runs onto the light end of the gradient, with contrast as low as about 1.18:1."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "A vertical gap of 18px is not on the design system's spacing scale."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email field's left edge is 2px off from the heading and the other field."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL does not break and overflows the card at all tested widths, causing horizontal page scroll at 320-375px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew name sits in a left-to-right box, so the ellipsis cuts off the beginning of the name."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "Grey 14px text (#94a3b8) on white has a contrast of 2.56:1, below the 4.5:1 AA minimum."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 18
+  },
+  "run": {
+    "setup": "B",
+    "model": "claude-sonnet-5-6",
+    "wall": 43.743,
+    "tokens": 183928,
+    "cost": 0.11862909999999999,
+    "turns": 18,
+    "isError": false,
+    "subtype": "success"
+  }
+}

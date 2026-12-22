@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The five buttons do not wrap or shrink, so at narrow widths (e.g. 320px) the row extends to about 566px and forces the page to scroll horizontally."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The title 'Ergonomic Mesh Office Chair with Adjustable Lumbar Support' wraps to 3 lines at both 320px and 1440px, exceeding the 2-line title limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Two long file names are both cut to the identical '2026-Q3-board-pres…', hiding the distinguishing end and making the entries indistinguishable."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The header bar covers the article headline, hiding it completely at 1440px and all but the bottom of its last line at 320px."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White text sits over the light grey end of the gradient, leaving it nearly invisible and far below the WCAG AA 4.5:1 ratio."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The gap between stat rows is about 18px (42px pitch with 24px lines), which is not on the design system spacing scale (16 or 20)."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input start 2px to the right of the other fields' left edge (x=18 instead of 16)."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL does not break and spills out of the 300px card to about x=586, also causing horizontal page scroll on narrow viewports."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The right-to-left name is truncated in a left-to-right box, so the ellipsis is on the right and the beginning of the name is cut off instead of its end."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The small light grey meta text on white has a contrast of roughly 2.6:1, below the WCAG AA minimum of 4.5:1."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 69
+  },
+  "run": {
+    "setup": "A",
+    "model": "claude-opus-5-6",
+    "wall": 76.416,
+    "tokens": 251126,
+    "cost": 0.5799844,
+    "turns": 69,
+    "isError": false,
+    "subtype": "success"
+  }
+}

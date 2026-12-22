@@ -1,0 +1,13 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "At 320px the action buttons do not wrap, so the row extends to about 566px and forces horizontal scrolling, leaving Delete and part of Archive off screen."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The title wraps to 3 lines (seen at 320px and 768px), exceeding the 2-line limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file name rows 1 and 2", "description": "End truncation cuts two long file names to the identical text '2026-Q3-board-pres…' at 320px and 1440px, so the files cannot be told apart."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "article headline under the 'The Ledger' header bar", "description": "The header bar covers the headline, partly at 320px and completely at 1440px."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle 'Start your free trial…'", "description": "White text sits on the pale end of the background gradient and is nearly invisible, failing WCAG AA."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "stat rows", "description": "Rows repeat every 42px with 16px/24px-line text, implying an 18px gap that is not on the spacing scale (inferred from screenshot measurements)."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email field label and input", "description": "The Email label and input are indented 2px (x=18) relative to the other fields and the button (x=16)."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL", "description": "The long URL does not break and spills out past the card's right edge (to about 586px), which also causes horizontal scrolling at 320px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "contact names (first and third rows)", "description": "Long names are cut off with an ellipsis even on wide screens, and the right-to-left Hebrew name is clipped at its beginning."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice meta line 'Posted by the platform team'", "description": "Small light-grey text on white is below the WCAG AA 4.5:1 ratio."},
+  {"file": "c11-profile-card.html", "category": "truncation", "element": "profile job title line", "description": "The job title is cut off with an ellipsis at every width checked, including 1440px, with no visible way to read the rest."}
+]

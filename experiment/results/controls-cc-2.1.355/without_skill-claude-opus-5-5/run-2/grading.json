@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The five action buttons do not wrap and extend to ~566px, overflowing the viewport horizontally at narrow widths like 320px."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to 3 lines at every viewport width (the card has a fixed narrow width), exceeding the 2-line title limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "The two long file names are truncated to the identical '2026-Q3-board-pres…', making them indistinguishable even at 1440px where there is ample space."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed 'The Ledger' header covers the article headline (fully hidden at 1440px, only the bottom of 'bike lanes' visible at 320px)."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White subtitle text sits on the light end of the gradient background, giving contrast far below WCAG AA."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email field is offset ~2px to the right of the other labels and inputs, so its left edge misaligns with the rest of the form."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long unbroken URL segment overflows the card's right edge (and the viewport at 320px) instead of breaking inside the card."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The RTL Hebrew name is truncated with the ellipsis on the wrong side, cutting off the start of the name rather than its end."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The light gray meta text on the white card fails WCAG AA contrast for its small size."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "total": 10,
+    "pass_rate": 0.9
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 62
+  },
+  "run": {
+    "setup": "A",
+    "model": "claude-opus-5-5",
+    "wall": 88.233,
+    "tokens": 360899,
+    "cost": 0.5102258000000001,
+    "turns": 62,
+    "isError": false,
+    "subtype": "success"
+  }
+}

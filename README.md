@@ -35,30 +35,36 @@ outperform an agent with screenshots only?
 
 | controlled | varied | measured |
 |---|---|---|
-| 13 test pages (10 with one planted bug, 3 clean); identical prompt; 4 Claude models × 3 runs; no source-code access; answer key hidden; automatic scoring | the agent's tool: probes + skill, or screenshots only | bugs found, false alarms, tokens, wall time |
+| 13 test pages (10 with one planted bug, 3 clean); identical prompt; 6 Claude models × 3 runs; no source-code access; answer key hidden; automatic scoring | the agent's tool: probes + skill, or screenshots only | bugs found, false alarms, tokens, wall time |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/results-dark.svg">
-  <img alt="Per model, probe runs find 10 of 10 bugs in every run with fewer tokens and less time; screenshot-only runs find 7 to 9" src="docs/img/results-light.svg">
+  <img alt="Per model, probe runs find 10 of 10 bugs in every run with fewer tokens and less time; screenshot-only runs find 7 to 10, and only Opus 5.6 finds all 10 every time" src="docs/img/results-light.svg">
 </picture>
 
 With the probes, every run found every bug with no false alarms, using fewer
-tokens and less time. Screenshot-only runs were less accurate on every model.
+tokens and less time. With screenshots only, five of the six models missed at
+least one bug across their runs. The exception is Opus 5.6, which found all
+10 in all three runs, using 1.8× the tokens, 1.9× the time and 2.8× the cost
+of its own probe runs.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/per-bug-dark.svg">
-  <img alt="Share of runs that found each bug: screenshot-only runs mostly miss the off-scale gap and often the RTL truncation; probe runs find every bug" src="docs/img/per-bug-light.svg">
+  <img alt="Share of runs that found each bug: before the 5.6 models, screenshot-only runs mostly miss the off-scale gap and often the RTL truncation; probe runs find every bug" src="docs/img/per-bug-light.svg">
 </picture>
 
 The screenshot-only misses were concentrated in two bugs: a gap 2px off the
-spacing scale, and right-to-left text truncated at the wrong end.
+spacing scale, and right-to-left text truncated at the wrong end. Opus 5.6 and
+Sonnet 5.6 found the gap in every run, by working out pixel distances from the
+screenshots; the earlier models found it in 1 of 11.
 
 **Interpretation.** Layout defects are mostly quantities: widths, gaps, line
 counts, contrast ratios, which characters are clipped. A probe returns them
 directly. From a screenshot, the model has to estimate them at image
-resolution, which fails for differences of a few pixels and for properties
-that depend on knowing the text direction. Each image also costs more tokens
-than a short JSON result.
+resolution. Models before 5.6 usually failed at that for differences of a few
+pixels, and for properties that depend on knowing the text direction. The 5.6
+models mostly succeed, so for them the probes' advantage on these pages is
+mainly cost and speed: each image costs more tokens than a short JSON result.
 
 **External check.** The probes were also run on 10 live sites with no answer
 key, and each finding was reviewed.
@@ -72,7 +78,8 @@ Contrast findings transferred well. Layout findings on finished sites were
 mostly deliberate design rather than defects.
 
 **Limitations**
-- Small sample: 13 pages, 3 runs per setup.
+- Small sample: 13 pages, 3 runs per setup. With Opus 5.6 at 10/10 in both
+  setups, these pages are too easy to separate the two on accuracy.
 - The probes were developed on the same test pages, so the test-page results
   are an upper bound.
 - Scoring matches page and bug category, so it doesn't measure how precise a

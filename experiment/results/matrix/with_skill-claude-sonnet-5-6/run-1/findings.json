@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "div.toolbar", "description": "At 320 and 375px the toolbar's buttons run up to 262px past its box and make the whole page scroll horizontally."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "article.card > h3.product-title", "description": "The product title wraps to 3 lines at all tested widths (320-1440px), over the 2-line limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "div.file > span.file-name", "description": "End ellipsis hides the version and extension (\"-final-v7.pdf\" / \".key\"), so the two files look identical at all tested widths."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "main > h1", "description": "The fixed site header covers about 70% of the article heading at all tested widths."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "section.hero > p.hero-note", "description": "Near-white note text sits over the light end of the gradient, with contrast as low as about 1.18:1."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "section.panel > div.stats", "description": "The vertical gap of 18px between stats is not on the design system's spacing scale."},
+  {"file": "c07-form.html", "category": "alignment", "element": "form > div.field (node 14)", "description": "One form field's left edge is 2px off from its sibling fields."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "div.link-card > p.link-url", "description": "The long URL does not wrap and spills out of the card at all tested widths, causing horizontal page scroll at 320 and 375px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "li.rtl-contact > span.contact-name", "description": "The Hebrew name is laid out left-to-right, so the ellipsis cuts off its beginning."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "div.notice > p.notice-meta", "description": "Grey #94a3b8 text at 14px on white has a contrast of 2.56:1, below the WCAG AA minimum of 4.5:1."}
+]

@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The five buttons do not wrap or shrink, so at narrow widths (e.g. 320px) the row extends to about 566px and forces the page to scroll horizontally."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The title 'Ergonomic Mesh Office Chair with Adjustable Lumbar Support' wraps to 3 lines at both 320px and 1440px, exceeding the 2-line title limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file names in the first two rows", "description": "Two long file names are both cut to the identical '2026-Q3-board-pres…', hiding the distinguishing end and making the entries indistinguishable."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "article headline under the 'The Ledger' header bar", "description": "The header bar covers the article headline, hiding it completely at 1440px and all but the bottom of its last line at 320px."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero paragraph 'Start your free trial today. No card required.'", "description": "White text sits over the light grey end of the gradient, leaving it nearly invisible and far below the WCAG AA 4.5:1 ratio."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "stat rows (Visitors / Sign-ups / Revenue)", "description": "The gap between stat rows is about 18px (42px pitch with 24px lines), which is not on the design system spacing scale (16 or 20)."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email field (label and input)", "description": "The Email label and input start 2px to the right of the other fields' left edge (x=18 instead of 16)."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "URL link in the card", "description": "The long URL does not break and spills out of the 300px card to about x=586, also causing horizontal page scroll on narrow viewports."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "third contact name (Hebrew)", "description": "The right-to-left name is truncated in a left-to-right box, so the ellipsis is on the right and the beginning of the name is cut off instead of its end."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "meta line 'Posted by the platform team · 3 min read'", "description": "The small light grey meta text on white has a contrast of roughly 2.6:1, below the WCAG AA minimum of 4.5:1."}
+]

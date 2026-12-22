@@ -1,0 +1,11 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The five action buttons do not wrap and extend to ~566px, overflowing the viewport and causing horizontal scrolling at widths below ~580px (e.g. 320px)."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title wraps to 3 lines at every viewport width (the card is fixed at ~300px even at 1440px), exceeding the 2-line title limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "file list item names", "description": "Two long file names are truncated to the identical '2026-Q3-board-pres…' in a fixed ~240px card at all widths, so the files cannot be told apart."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "article headline (h1) under sticky/fixed header", "description": "The 'The Ledger' fixed header covers the article headline: at 320px only the bottom of 'bike lanes' peeks out, and at 1440px the headline is hidden entirely."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero subtitle text", "description": "The white subtitle 'Start your free trial today. No card required.' sits on the light end of the gradient (~#e2e8f0), which is far below WCAG AA contrast at all widths."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email label and input", "description": "The Email label and input are offset ~2px to the right of the Full name and Password fields, so the left edges don't line up."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "link card URL", "description": "The long URL's first segment does not break and spills out past the right edge of the ~300px card (and past the 320px viewport)."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "Hebrew contact name (RTL row)", "description": "The Hebrew name is truncated with the ellipsis on the right, as if it were LTR text, so the RTL name is cut at the wrong end."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "notice meta line ('Posted by the platform team · 3 min read')", "description": "The meta text is light gray (~#94a3b8) on white, about 2.5:1, which fails WCAG AA for small text."}
+]

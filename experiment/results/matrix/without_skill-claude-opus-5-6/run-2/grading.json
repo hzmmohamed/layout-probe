@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The five-button row does not wrap or shrink and is about 566px wide, so at 320px it runs past the viewport and forces horizontal page scrolling."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The title 'Ergonomic Mesh Office Chair with Adjustable Lumbar Support' wraps to 3 lines at every width, exceeding the 2-line limit for titles."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Two different list entries are both cut to the identical text '2026-Q3-board-pres…', hiding the distinguishing end of the name so they cannot be told apart."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The 64px header bar covers the article heading, hiding it entirely at 768px and all but the bottom of its last line at 320px."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White text sits on the pale grey end of the hero gradient, giving a contrast of roughly 1.2:1, far below WCAG AA."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The vertical gap between stat rows is 18px (42px pitch with 24px lines), which is not on the design system's spacing scale (16 or 20)."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input start 2px to the right of the other fields, at x=18 instead of x=16, breaking the form's left edge."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL does not break and extends about 270px beyond the card's right border, also causing horizontal page scrolling at 320px."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The right-to-left Hebrew name is truncated as left-to-right text, so the ellipsis is on the right and the beginning of the name is cut off instead of its end."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The small light grey meta text on white has a contrast of roughly 2.6:1, below the WCAG AA minimum of 4.5:1."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 78
+  },
+  "run": {
+    "setup": "A",
+    "model": "claude-opus-5-6",
+    "wall": 79.602,
+    "tokens": 153114,
+    "cost": 0.5605066,
+    "turns": 78,
+    "isError": false,
+    "subtype": "success"
+  }
+}

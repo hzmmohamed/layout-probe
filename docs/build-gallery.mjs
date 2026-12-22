@@ -15,13 +15,12 @@ const W = 375;
 
 // screenshot-only detection rate per bug across all finished A runs
 const RES = join(ROOT, 'experiment/results/matrix');
-const aRuns = [];
-for (const d of readdirSync(RES).filter((d) => d.startsWith('without_skill'))) {
-  for (const r of readdirSync(join(RES, d))) {
-    const g = JSON.parse(readFileSync(join(RES, d, r, 'grading.json'), 'utf8'));
-    if (!g.run.findingsError) aRuns.push(g);
-  }
-}
+const gradings = (prefix) => readdirSync(RES).filter((d) => d.startsWith(prefix))
+  .flatMap((d) => readdirSync(join(RES, d)).map((r) => JSON.parse(readFileSync(join(RES, d, r, 'grading.json'), 'utf8'))));
+const aRuns = gradings('without_skill').filter((g) => !g.run.findingsError);
+const bRuns = gradings('with_skill');
+const bPerfect = bRuns.filter((g) => g.summary.failed === 0).length;
+const nModels = readdirSync(RES).filter((d) => d.startsWith('without_skill')).length;
 const aRate = (id) => `${aRuns.filter((g) => g.expectations.find((e) => e.text.includes(`: ${id} `))?.passed).length}/${aRuns.length}`;
 const aFalse = (file) => aRuns.filter((g) => g.false_alarm_list.some((f) => f.file === file)).length;
 
@@ -53,8 +52,8 @@ let md = `# Testbed gallery
 
 Every page rendered at **${W}px**. Pink boxes are what \`layout-probe check\` flags at
 that width, labelled with the probe. The last column is how many of the
-${aRuns.length} finished screenshot-only agent runs (4 models, setup A) reported
-the planted bug. Every probe-skill run (12 of 12) reported every bug.
+${aRuns.length} finished screenshot-only agent runs (${nModels} models, setup A) reported
+the planted bug. ${bPerfect} of ${bRuns.length} probe-skill runs reported every bug.
 
 Regenerate with \`node docs/build-gallery.mjs\` (inside \`nix develop\`).
 

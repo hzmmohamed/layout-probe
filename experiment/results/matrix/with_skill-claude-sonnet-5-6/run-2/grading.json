@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The toolbar's buttons don't fit and spill up to 262px past it, making the page scroll horizontally at narrow widths (seen at 320-414px)."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to 3 lines at every tested width, over the 2-line limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "End ellipsis hides the version and extension of both file names (.pdf and .key), so the two look identical at every tested width."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed header.site-header covers about 70% of the page heading at every tested width."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "Near-white text runs onto the light end of the gradient, with contrast as low as about 1.1:1, so part of it is unreadable."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": true,
+      "evidence": "The vertical gap between stat rows is 18px, which is not on the design system's spacing scale."
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email field's left edge is 2px off from the other fields."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL does not wrap and runs up to 287px past its box, causing horizontal page scrolling at narrow widths."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew name is in a left-to-right box, so the ellipsis cuts off the beginning of the name."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "Grey #94a3b8 14px text on white has a contrast of 2.56:1, below the WCAG AA minimum of 4.5:1."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 21
+  },
+  "run": {
+    "setup": "B",
+    "model": "claude-sonnet-5-6",
+    "wall": 55.02,
+    "tokens": 174915,
+    "cost": 0.13132149999999998,
+    "turns": 21,
+    "isError": false,
+    "subtype": "success"
+  }
+}

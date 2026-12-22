@@ -1,0 +1,41 @@
+{
+  "total_duration_seconds": 42.037,
+  "total_tokens": 172114,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 29233,
+    "cache_read_input_tokens": 137132,
+    "output_tokens": 5731,
+    "output_tokens_details": {
+      "thinking_tokens": 478
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 29233,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 586,
+        "cache_read_input_tokens": 28205,
+        "cache_creation_input_tokens": 1028,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1028
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "total_cost_usd": 0.18814339999999996,
+  "num_turns": 39,
+  "duration_api_ms": 36903
+}

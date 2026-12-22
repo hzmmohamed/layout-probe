@@ -1,0 +1,12 @@
+[
+{"file":"c01-toolbar.html","category":"overflow","element":"toolbar button row","description":"At 320px the five buttons don't wrap or shrink and extend past the viewport (page is ~586px wide), causing horizontal overflow."},
+{"file":"c02-product-card.html","category":"wrapping","element":"product card title","description":"The product title wraps to 3 lines, exceeding the 2-line maximum for titles."},
+{"file":"c03-file-list.html","category":"truncation","element":"file list item names","description":"Long file names are cut with an ellipsis so two different files both show as '2026-Q3-board-pres…' and cannot be told apart."},
+{"file":"c04-article.html","category":"occlusion","element":"fixed site header / article h1","description":"The header covers the top of the article headline, so only the end of the title ('bike lanes') is visible."},
+{"file":"c05-hero.html","category":"contrast","element":"hero subtitle text","description":"White subtitle text sits on the light end of the gradient and is nearly unreadable, failing WCAG AA contrast."},
+{"file":"c07-form.html","category":"alignment","element":"Email field group (label and input)","description":"The Email label and input are indented about 2px relative to the Full name and Password fields, so left edges don't line up."},
+{"file":"c08-link-card.html","category":"overflow","element":"card link (long URL)","description":"The long unbreakable URL runs out of the card and beyond the viewport at 320px instead of wrapping."},
+{"file":"c09-contacts.html","category":"truncation","element":"contact name labels","description":"Contact names such as 'Maximilian Ob…' and the Hebrew name are truncated with an ellipsis in a fixed-width card, losing the names."},
+{"file":"c10-notice.html","category":"contrast","element":"notice meta line ('Posted by the platform team · 3 min read')","description":"Light gray meta text on white has contrast of about 2.5:1, failing WCAG AA."},
+{"file":"c11-profile-card.html","category":"truncation","element":"profile role line ('Staff engineer, payments infr…')","description":"The role/title line is truncated with an ellipsis at all widths, hiding part of the job title while other text wraps."}
+]

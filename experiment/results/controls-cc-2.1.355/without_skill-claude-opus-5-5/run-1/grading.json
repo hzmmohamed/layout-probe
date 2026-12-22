@@ -1,0 +1,76 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "The five action buttons do not wrap and extend to ~566px, overflowing the viewport and causing horizontal scrolling at widths below ~580px (e.g. 320px)."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "The product title wraps to 3 lines at every viewport width (the card is fixed at ~300px even at 1440px), exceeding the 2-line title limit."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Two long file names are truncated to the identical '2026-Q3-board-pres…' in a fixed ~240px card at all widths, so the files cannot be told apart."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The 'The Ledger' fixed header covers the article headline: at 320px only the bottom of 'bike lanes' peeks out, and at 1440px the headline is hidden entirely."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "The white subtitle 'Start your free trial today. No card required.' sits on the light end of the gradient (~#e2e8f0), which is far below WCAG AA contrast at all widths."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input are offset ~2px to the right of the Full name and Password fields, so the left edges don't line up."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long URL's first segment does not break and spills out past the right edge of the ~300px card (and past the 320px viewport)."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "The Hebrew name is truncated with the ellipsis on the right, as if it were LTR text, so the RTL name is cut at the wrong end."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "The meta text is light gray (~#94a3b8) on white, about 2.5:1, which fails WCAG AA for small text."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "total": 10,
+    "pass_rate": 0.9
+  },
+  "false_alarms": 0,
+  "false_alarms_on_controls": 0,
+  "false_alarm_list": [],
+  "execution_metrics": {
+    "total_tool_calls": 65
+  },
+  "run": {
+    "setup": "A",
+    "model": "claude-opus-5-5",
+    "wall": 93.153,
+    "tokens": 343323,
+    "cost": 0.6013086,
+    "turns": 65,
+    "isError": false,
+    "subtype": "success"
+  }
+}

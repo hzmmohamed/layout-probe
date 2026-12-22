@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "toolbar button row", "description": "The five buttons do not wrap or shrink, so the row extends to about 566px and causes horizontal page overflow on narrow viewports such as 320px."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "product card title", "description": "The product title wraps to 3 lines at both 320px and 1440px, exceeding the design system's 2-line maximum."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "first two file names in the list", "description": "Two long file names are cut to the identical text '2026-Q3-board-pres…', so the entries cannot be told apart."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "article headline under the 'The Ledger' header bar", "description": "The header bar covers the article headline, hiding it completely at 1440px and all but part of its last line at 320px."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "hero text 'Start your free trial today. No card required.'", "description": "White text sits on the pale end of the gradient and is nearly invisible, far below the WCAG AA 4.5:1 ratio."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "stat rows (Visitors, Sign-ups, Revenue)", "description": "The gap between stat rows is about 18px, which is not on the design system's spacing scale (16 or 20)."},
+  {"file": "c07-form.html", "category": "alignment", "element": "Email field (label and input)", "description": "The Email label and input start 2px to the right of the other fields' left edge (18px instead of 16px)."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "long URL link in the card", "description": "The long URL does not break and spills about 270px past the card's right border, also causing horizontal page overflow on narrow viewports."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "third contact name (Hebrew)", "description": "The right-to-left name is truncated in a left-to-right box, so the ellipsis is on the right and the start of the name is cut off instead of its end."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "meta line 'Posted by the platform team · 3 min read'", "description": "The small light grey meta text on white has a contrast of roughly 2.6:1, below the WCAG AA minimum of 4.5:1."}
+]

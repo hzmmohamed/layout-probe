@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "div.doc > div.toolbar", "description": "The toolbar's buttons run 262px past its box and make the page scroll horizontally at 320-375px."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "article.card > h3.product-title", "description": "The product title wraps to 3 lines at all tested widths, over the 2-line limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "div.file > span.file-name", "description": "End ellipsis hides the version and extension of two file names (.pdf and .key) at all tested widths, so both show as the same visible text."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "main > h1", "description": "The fixed site header covers about 70% of the page heading on load at all tested widths."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "section.hero > p.hero-note", "description": "Near-white text runs onto the light end of the gradient, with contrast as low as about 1.18:1."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "section.panel > div.stats", "description": "A vertical gap of 18px is not on the design system's spacing scale."},
+  {"file": "c07-form.html", "category": "alignment", "element": "form > div.field (the Email field)", "description": "The Email field's left edge is 2px off from the heading and the other field."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "div.link-card > p.link-url", "description": "The long URL does not break and overflows the card at all tested widths, causing horizontal page scroll at 320-375px."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "li.rtl-contact > span.contact-name", "description": "The Hebrew name sits in a left-to-right box, so the ellipsis cuts off the beginning of the name."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "div.notice > p.notice-meta", "description": "Grey 14px text (#94a3b8) on white has a contrast of 2.56:1, below the 4.5:1 AA minimum."}
+]

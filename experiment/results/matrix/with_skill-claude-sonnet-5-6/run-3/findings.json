@@ -1,0 +1,12 @@
+[
+  {"file": "c01-toolbar.html", "category": "overflow", "element": "div.doc > div.toolbar", "description": "The toolbar is 262px wider than its box at 320px (culprit: third button), so the page scrolls horizontally at narrow widths (seen 320-480px)."},
+  {"file": "c02-product-card.html", "category": "wrapping", "element": "article.card > h3.product-title", "description": "The product title wraps to 3 lines at every tested width, over the 2-line limit."},
+  {"file": "c03-file-list.html", "category": "truncation", "element": "section.files > div.file > span.file-name", "description": "Two file names are end-truncated, hiding the version and extension (.pdf vs .key), so they look identical at every tested width."},
+  {"file": "c04-article.html", "category": "occlusion", "element": "body > main > h1", "description": "The fixed site header covers about 70% of the article heading at every tested width."},
+  {"file": "c05-hero.html", "category": "contrast", "element": "section.hero > p.hero-note", "description": "Near-white note text sits on the light end of the gradient, with a worst-case contrast of about 1.18:1."},
+  {"file": "c06-stats.html", "category": "spacing", "element": "section.panel > div.stats", "description": "A vertical gap of 18px between items is not on the spacing scale."},
+  {"file": "c07-form.html", "category": "alignment", "element": "body > form > div.field (one field)", "description": "One form field's left edge is 2px off its siblings."},
+  {"file": "c08-link-card.html", "category": "overflow", "element": "div.link-card > p.link-url", "description": "The long URL does not wrap and overflows the card by up to 287px at every tested width, causing horizontal page scroll at narrow widths."},
+  {"file": "c09-contacts.html", "category": "truncation", "element": "li.rtl-contact > span.contact-name", "description": "The Hebrew name is in an LTR box, so the ellipsis cuts off the beginning of the name."},
+  {"file": "c10-notice.html", "category": "contrast", "element": "div.notice > p.notice-meta", "description": "Grey #94a3b8 14px text on white has a contrast of 2.56:1, below the 4.5:1 AA minimum."}
+]
