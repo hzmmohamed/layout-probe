@@ -12,13 +12,14 @@ behind this text. Measure them; don't squint at pixels.
 
 ## Run the probes first
 
-`layout-probe` is the CLI (in this repo: `node bin/layout-probe.mjs`). It loads
+Run it as `layout-probe` (on PATH; from a checkout of this repo,
+`node bin/layout-probe.mjs`). It loads
 the page in headless Chromium and **prints JSON only for failures**. No output
 and exit 0 means clean. Exit 1 means failures were printed.
 
 ```bash
 # start here for any "find the layout bugs" task: 5 widths x content fixtures
-layout-probe matrix page.html --fixtures original     # the page as written
+layout-probe matrix site/*.html --fixtures original   # pages as written; several pages per call
 layout-probe matrix page.html                          # + stress content (needs [data-slot] elements)
 
 # one viewport, optionally scoped
@@ -45,7 +46,7 @@ nearest `layout-probe.config.json` above the page, or `--config FILE`.
 
 ## Reading the output
 
-Each failure has `probe`, `id` (stable node id for this page), `sel` (short CSS
+Each failure has `page` (when several pages were given), `probe`, `id` (stable node id for this page), `sel` (short CSS
 path), `vw` (viewport widths where it happens), `msg`, plus probe details.
 Report each distinct problem once: a page-level `html` overflow and the
 innermost overflowing element at the same widths are one bug. `fixture`

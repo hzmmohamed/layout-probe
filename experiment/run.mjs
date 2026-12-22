@@ -64,12 +64,12 @@ function setupSandbox(dir, setup) {
 function runOne({ setup, model, budget, runDir }) {
   const sb = join(runDir, 'sandbox');
   setupSandbox(sb, setup);
-  const prompt = readFileSync(join(HERE, 'prompt.md'), 'utf8');
+  const prompt = readFileSync(opt('prompt', join(HERE, 'prompt.md')), 'utf8');
   const tool = setup === 'A' ? 'screenshot' : 'layout-probe';
   const cli = ['-p', prompt, '--model', model, '--output-format', 'json', '--no-session-persistence',
     '--setting-sources', 'project', '--strict-mcp-config', '--max-budget-usd', String(budget),
-    '--tools', 'Bash,Read,Write,Skill',
-    '--allowedTools', `Bash(${tool}:*)`, `Bash(${tool} *)`, 'Read', 'Write', 'Skill',
+    '--tools', 'Bash,Read,Write,Skill,Glob',
+    '--allowedTools', `Bash(${tool}:*)`, `Bash(${tool} *)`, 'Bash(cat TOOLS.md)', 'Read', 'Write', 'Skill', 'Glob',
     '--disallowedTools', 'Read(./site/**)'];
   const t0 = Date.now();
   const r = spawnSync('claude', cli, { cwd: sb, encoding: 'utf8', env: { ...process.env, PATH: `${join(sb, 'bin')}:${process.env.PATH}` }, maxBuffer: 64 << 20, timeout: 30 * 60 * 1000 });
@@ -104,7 +104,7 @@ if (args[0] === '--grade-only') {
 } else if (import.meta.url === `file://${process.argv[1]}`) {
   const setup = opt('setup', 'B').toUpperCase();
   const model = opt('model', 'sonnet');
-  const runs = +opt('runs', 1), budget = +opt('budget', 3), it = opt('iteration', '1');
+  const runs = +opt('runs', 1), budget = +opt('budget', 3), it = opt('iteration', '1'); // --prompt FILE overrides prompt.md (smoke tests)
   const config = setup === 'B' ? 'with_skill' : 'without_skill';
   const base = join(HERE, 'runs', `iteration-${it}`, 'eval-0-testbed');
   mkdirSync(base, { recursive: true });

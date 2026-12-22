@@ -1,0 +1,134 @@
+# layout-probe
+
+A prototype that tests one idea: **for front-end layout checks, an agent should
+query the rendered DOM's geometry and computed styles with code, not take
+screenshots and read pixels.**
+
+It has four parts:
+
+- `bin/layout-probe.mjs`: a CLI that loads a page in headless Chromium
+  (Playwright) and runs probes. It prints JSON **only for failures** and is
+  silent with exit 0 when the page is clean.
+- `skill/SKILL.md`: an Agent Skill (also readable by Codex and OpenCode) that
+  tells an agent to run the probes first, and to take a cropped Set-of-Mark
+  screenshot only for compositing effects or "does it look good" questions.
+- `testbed/`: 10 small pages with planted bugs, 3 clean controls, and the
+  ground truth in `answers.json`.
+- `experiment/`: an A/B harness. Setup A has screenshots only. Setup B has the
+  probe skill, with screenshots allowed as a fallback.
+
+## Running it
+
+```bash
+npm install --offline          # playwright-core only; no browser download
+node bin/layout-probe.mjs matrix testbed/c01-toolbar.html --fixtures original
+node bin/layout-probe.mjs check  testbed/c04-article.html --width 375 --probes occluded
+node bin/layout-probe.mjs shot   testbed/c04-article.html --width 375 --ids 9,12 --out /tmp/s.png
+npm test                       # scores the CLI against testbed/answers.json
+```
+
+**Chromium.** The CLI never downloads a browser. It uses `$LAYOUT_PROBE_CHROMIUM`
+if that is set. Otherwise it uses a Nix-store `playwright-chromium-headless-shell`
+(Chrome for Testing 156 on this machine), and if there isn't one, `chromium` on
+PATH. `playwright-core@1.58.2` was installed from the local npm cache. The
+system `ungoogled-chromium` 158 also works, but it starts about 3× slower.
+
+### Probes
+
+| probe | how | fails when |
+|---|---|---|
+| `overflow` | `scrollWidth > clientWidth` (and height), skipping scroll containers and intentional ellipsis | content spills out of its box. It reports the innermost culprit and also flags `html` when the page scrolls sideways |
+| `lines` | a `Range.getClientRects()` rect for each character, grouped into line boxes | a title has more than `maxLines` lines. `breaks` lists the text of each line |
+| `truncated` | character rects compared with the clip box (and the ellipsis width). JS truncation is detected as `…` plus a `title` | the cut is harmful: the **start** is hidden (including RTL text in an LTR box), or the **end** is hidden while the tail carries identity (`.pdf`, `v7`, a number). `side` is start, middle or end |
+| `occluded` | a 7×3 grid of `elementsFromPoint` samples | something that is not the element, an ancestor or a descendant is on top. Reports the covering element (its nearest fixed, sticky or absolute ancestor) and the fraction covered |
+| `contrast` | text colour composited over the stack under the first glyph | WCAG ratio < 4.5 (< 3 for large text). If the walk hits a gradient, image, `opacity`, a blend mode or a filter, it switches to **pixels**: two cropped screenshots, with and without the text, give the glyph colour and the background under each glyph. These results are flagged `pixelBased: true` |
+| `lint` | **one CDP `DOMSnapshot.captureSnapshot`** call (bounds and computed styles for every node) | a gap between siblings is off the spacing scale, a left edge is 0.5–3px off its siblings' common edge, there are more than `maxFontSizes` distinct sizes, or a colour is not in `colorTokens` |
+| `matrix` | widths 320/375/768/1024/1440 × fixtures (empty, 1 char, long, 200-char URL, German compounds, CJK, RTL, emoji/ZWJ) injected into `[data-slot]` | reports failures only. Identical failures are merged across widths (`vw: [320,375]`) |
+
+The spacing scale, colour tokens and thresholds live in `layout-probe.config.json`
+(the nearest one above the page is used) or come from `--config`.
+
+**DOMSnapshot verdict.** It made the whole-page design lint simpler: one round
+trip returns flat arrays of bounds and styles, with no in-page traversal code.
+For the per-element probes, page JS was simpler because it needs
+`elementsFromPoint`, `Range` rects for each character, and live
+`scrollWidth`/`clientWidth`, none of which the snapshot gives directly. The
+snapshot's text boxes per line fragment could replace the character-rect walk
+in `lines`. That hasn't been tried.
+
+## Testbed result (CLI vs ground truth)
+
+`npm test` runs bug pages at all 5 widths with their original content, and runs
+the controls through the full 5 × 9 fixture matrix:
+
+```
+c01-toolbar.html       toolbar-overflow       FOUND
+c02-product-card.html  title-3-lines          FOUND
+c03-file-list.html     truncate-wrong-end     FOUND
+c04-article.html       header-covers-content  FOUND
+c05-hero.html          gradient-contrast      FOUND  compositing (pixel fallback)
+c06-stats.html         offscale-gap           FOUND
+c07-form.html          misaligned-field       FOUND
+c08-link-card.html     url-breaks-card        FOUND
+c09-contacts.html      rtl-truncation         FOUND
+c10-notice.html        low-contrast-meta      FOUND
+c11-profile-card.html  (control)              clean   (45 width×fixture combos)
+c12-settings.html      (control)              clean
+c13-nav.html           (control)              clean   (gradient nav: pixel path passes)
+PASS: every non-compositing planted bug found, controls clean
+```
+
+All 10 planted bugs were found, including the compositing one, and nothing
+extra was reported on any page. As a sanity check, the CLI was run on a copy of
+the profile-card control with `overflow-wrap` and `dir="auto"` stripped. The
+matrix flagged the URL and German fixtures overflowing at every width, and RTL
+truncation at 320px. On this machine a page takes about 0.25 s with original
+content and 2–3 s for the full matrix. The gradient control takes about 17 s
+because of the pixel fallback.
+
+## Experiment
+
+`node experiment/run.mjs --setup A|B --model <m> [--runs N] [--budget USD]`
+
+- Both setups get the same prompt (`experiment/prompt.md`, "find the layout
+  bugs"). They differ only in `TOOLS.md` and the tools they can use:
+  - **A**: `screenshot` (a plain PNG at any width) plus Read to view it.
+  - **B**: `layout-probe` plus the skill at `.claude/skills/layout-probe/`.
+    `layout-probe shot` covers screenshots.
+- Each run gets a fresh sandbox with the pages (no `answers.json`). Reading
+  `site/**` is denied in both setups, so neither can just read the CSS. Runs use
+  `--setting-sources project` and `--strict-mcp-config`, so user hooks,
+  plugins and MCP servers don't leak in.
+- Grading is deterministic: a planted bug counts as found if a finding has the
+  same file and category. Any other finding is a false alarm, and alarms on
+  control pages are counted separately. The harness records wall time, total
+  tokens, cost and turns.
+- Results follow skill-creator's layout
+  (`runs/iteration-N/eval-0-testbed/<config>/run-K/grading.json` and
+  `timing.json`). That means
+  `python -m scripts.aggregate_benchmark experiment/runs/iteration-1 --skill-name layout-probe`
+  from the skill-creator directory produces `benchmark.json` and `benchmark.md`.
+  Its description-trigger evals (`run_eval.py`) didn't fit, because this task
+  invokes the skill explicitly.
+
+### Pilot
+
+PILOT_RESULT
+
+## Next steps
+
+1. **Run the matrix** (Haiku/Sonnet/Opus/Fable × A/B, ≥3 runs each). It is
+   billed, so it needs a go-ahead. The main comparison is A vs B on recall,
+   false alarms, tokens and wall time.
+2. **Harder testbed.** Real pages are noisy. Add a few real-world pages with
+   unplanted and planted bugs, and measure how often the lint fires on
+   legitimate design (centered content, optical alignment, distributed flex
+   space).
+3. **Scroll and state.** Probes only see the page after `load`. Add scroll
+   positions (a sticky header over anchored sections) plus hover and focus
+   states.
+4. **Warm browser / MCP.** The CLI takes about 0.25–0.5 s per page and width
+   cold. Build an MCP server only if agents loop over many probe calls in a
+   session and startup shows up in wall time.
+5. **Contrast precision.** Sample several glyph points per element instead of
+   the first glyph, and handle `::before`/`::after` backgrounds.

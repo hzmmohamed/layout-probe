@@ -4,14 +4,14 @@
 import { writeFileSync } from 'node:fs';
 import { launch, openPage, probe, runMatrix, loadConfig, toUrl, merge, ALL_PROBES, WIDTHS, FIXTURES } from '../src/core.mjs';
 
-const USAGE = `layout-probe <command> <page> [options]
+const USAGE = `layout-probe <command> <page>... [options]
 
 commands
   check  <page>   run probes at one viewport
   matrix <page>   widths x content fixtures; reports only failures
   shot   <page>   cropped screenshot with Set-of-Mark node-id labels
 
-page   file path or URL
+page   file path or URL; check/matrix take several (failures then carry "page")
 
 options
   --selector CSS     scope probes to matches (and their descendants); default body
@@ -43,15 +43,31 @@ function parse(argv) {
 
 async function main() {
   const a = parse(process.argv.slice(2));
-  const [cmd, target] = a._;
-  if (a.help || !cmd || !target) { console.error(USAGE); process.exit(cmd ? 2 : 0); }
+  const [cmd, ...pages] = a._;
+  if (a.help || !cmd || !pages.length) { console.error(USAGE); process.exit(cmd ? 2 : 0); }
+  if (pages.length > 1 && cmd !== 'shot') {
+    // several pages: run each, tag failures with the page
+    let code = 0; const all = [];
+    for (const pg of pages) {
+      const r = await runPage(a, cmd, pg, true);
+      if (r.code === 2) return 2;
+      if (r.fails) all.push(...r.fails.map((f) => ({ page: pg, ...f })));
+      code = Math.max(code, r.code);
+    }
+    if (all.length) process.stdout.write(JSON.stringify(all).replace(/\},\{/g, '},\n{') + '\n');
+    return code;
+  }
+  return (await runPage(a, cmd, pages[0], false)).code;
+}
+
+async function runPage(a, cmd, target, collect) {
   const cfg = loadConfig(a.config, /^[a-z]+:\/\//i.test(target) ? null : target);
   if (a['max-lines']) cfg.maxLines = +a['max-lines'];
   if (a.slot) cfg.slot = a.slot;
   if (a.height) cfg.height = +a.height;
   const probes = a.probes ? a.probes.split(',') : ALL_PROBES;
   const bad = probes.filter((p) => !ALL_PROBES.includes(p));
-  if (bad.length) { console.error(`unknown probe(s): ${bad}`); process.exit(2); }
+  if (bad.length) { console.error(`unknown probe(s): ${bad}`); return { code: 2 }; }
   const url = toUrl(target);
   const browser = await launch();
   try {
@@ -72,7 +88,7 @@ async function main() {
         probes, selector: a.selector, all: a.all,
       });
     } else if (cmd === 'shot') {
-      if (!a.out) { console.error('shot needs --out FILE'); process.exit(2); }
+      if (!a.out) { console.error('shot needs --out FILE'); return { code: 2 }; }
       const page = await openPage(browser, url, +(a.width || 1280), cfg.height);
       if (a.fixture) await page.evaluate(([s, t]) => window.__lp.applyFixture(s, t), [cfg.slot, FIXTURES[a.fixture]]);
       const ids = a.ids ? a.ids.split(',').map(Number)
@@ -92,12 +108,13 @@ async function main() {
       const legend = await page.evaluate((ids) => ids.map((id) => [id, window.__lp.selOf(id)]), ids);
       console.log(JSON.stringify({ out: a.out, marks: a['no-som'] ? undefined : Object.fromEntries(legend) }));
       await page.context().close();
-      return 0;
-    } else { console.error(USAGE); return 2; }
-    if (!fails.length) return 0;
+      return { code: 0 };
+    } else { console.error(USAGE); return { code: 2 }; }
     const failing = a.all ? fails : fails.filter((f) => !f.ok);
-    process.stdout.write(JSON.stringify(failing, null, 0).replace(/\},\{/g, '},\n{') + '\n');
-    return failing.some((f) => !f.ok) ? 1 : 0;
+    const code = failing.some((f) => !f.ok) ? 1 : 0;
+    if (collect) return { code, fails: failing };
+    if (failing.length) process.stdout.write(JSON.stringify(failing, null, 0).replace(/\},\{/g, '},\n{') + '\n');
+    return { code };
   } finally {
     await browser.close();
   }
