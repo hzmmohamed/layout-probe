@@ -1,0 +1,15 @@
+{
+  "name": "layout-probe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "layout-probe": "bin/layout-probe.mjs"
+  },
+  "scripts": {
+    "test": "node test/run-testbed.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.58.2"
+  }
+}
