@@ -132,5 +132,11 @@ export function lint(nodes, scopeIds, cfg) {
   }
   // de-dup alignment reports: one per offending element
   const seen = new Set();
-  return out.filter((f) => { if (f.rule !== 'align') return true; if (seen.has(f.id)) return false; seen.add(f.id); return true; });
+  // one record per offending element (align) and per container + gap value (gap)
+  return out.filter((f) => {
+    const k = f.rule === 'align' ? `a${f.id}` : f.rule === 'gap' ? `g${f.id}:${f.axis}:${f.gap}` : null;
+    if (!k) return true;
+    if (seen.has(k)) return false;
+    seen.add(k); return true;
+  });
 }

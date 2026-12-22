@@ -337,7 +337,7 @@
   }
 
   // Set-of-Mark overlay: outline + numeric label for each id
-  function mark(ids) {
+  function mark(ids, labels = {}) {
     unmark();
     const layer = document.createElement('div');
     layer.setAttribute('data-lp-overlay', '');
@@ -351,7 +351,7 @@
       const b = document.createElement('div');
       b.style.cssText = `position:absolute;left:${x}px;top:${y}px;width:${r.width}px;height:${r.height}px;outline:2px solid #ff00aa;outline-offset:-1px`;
       const t = document.createElement('div');
-      t.textContent = id;
+      t.textContent = labels[id] || id;
       t.style.cssText = `position:absolute;left:${x}px;top:${Math.max(0, y - 14)}px;font:bold 11px/14px monospace;background:#ff00aa;color:#fff;padding:0 3px`;
       layer.append(b, t);
       boxes.push({ x, y, w: r.width, h: r.height });
