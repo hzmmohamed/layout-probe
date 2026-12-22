@@ -93,7 +93,8 @@ function gradeRun(runDir, meta) {
     const t = JSON.parse(readFileSync(join(runDir, 'timing.json'), 'utf8'));
     Object.assign(meta, { wall: t.total_duration_seconds, tokens: t.total_tokens, cost: t.total_cost_usd, turns: t.num_turns });
   }
-  const grading = { ...g, timing: { total_duration_seconds: meta.wall }, execution_metrics: { total_tool_calls: meta.turns || 0 }, run: meta };
+  // no timing block here: aggregate_benchmark then reads time + tokens from timing.json
+  const grading = { ...g, execution_metrics: { total_tool_calls: meta.turns || 0 }, run: meta };
   writeFileSync(join(runDir, 'grading.json'), JSON.stringify(grading, null, 2));
   return grading;
 }

@@ -1,0 +1,12 @@
+[
+{"file":"c01-toolbar.html","category":"overflow","element":"div.toolbar > button:nth-of-type(3)","description":"Toolbar content overflows its box by up to 262px, making the page scroll horizontally at 320-375px."},
+{"file":"c02-product-card.html","category":"wrapping","element":"article.card > h3.product-title","description":"Product title wraps to 3 lines at all widths."},
+{"file":"c03-file-list.html","category":"truncation","element":"section.files > div.file > span.file-name","description":"File names are ellipsized at the end, hiding the file extension."},
+{"file":"c04-article.html","category":"occlusion","element":"main > h1","description":"The fixed site header covers about 67% of the h1."},
+{"file":"c05-hero.html","category":"contrast","element":"section.hero > p.hero-note","description":"Near-white text on a light part of the gradient has a contrast ratio of about 1.18."},
+{"file":"c06-stats.html","category":"spacing","element":"section.panel > div.stats","description":"The 18px vertical gap is not on the spacing scale."},
+{"file":"c07-form.html","category":"alignment","element":"form > div.field","description":"A field's left edge is 2px off its siblings."},
+{"file":"c08-link-card.html","category":"overflow","element":"div.link-card > p.link-url","description":"The long URL overflows the card by up to 287px and makes the page scroll horizontally at narrow widths."},
+{"file":"c09-contacts.html","category":"truncation","element":"ul.contacts > li.rtl-contact > span.contact-name","description":"RTL name in an LTR box is cut at its beginning (missing dir=rtl/auto)."},
+{"file":"c10-notice.html","category":"contrast","element":"div.notice > p.notice-meta","description":"Text #94a3b8 on white has a contrast ratio of 2.56, below 4.5."}
+]

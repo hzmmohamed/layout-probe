@@ -1,0 +1,79 @@
+{
+  "expectations": [
+    {
+      "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+      "passed": true,
+      "evidence": "At 320px the button row does not wrap and extends to ~566px, causing horizontal page overflow."
+    },
+    {
+      "text": "c02-product-card.html: title-3-lines (wrapping)",
+      "passed": true,
+      "evidence": "At 320px the product title wraps to 3 lines, exceeding the 2-line limit for titles."
+    },
+    {
+      "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+      "passed": true,
+      "evidence": "Long file names are ellipsized so two different files both show as '2026-Q3-board-pres…' and cannot be told apart."
+    },
+    {
+      "text": "c04-article.html: header-covers-content (occlusion)",
+      "passed": true,
+      "evidence": "The fixed header covers the top of the article headline ('bike lanes'), hiding part of its text."
+    },
+    {
+      "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+      "passed": true,
+      "evidence": "White text sits on the light end of the gradient, giving insufficient contrast (below WCAG AA)."
+    },
+    {
+      "text": "c06-stats.html: offscale-gap (spacing)",
+      "passed": false,
+      "evidence": "not reported"
+    },
+    {
+      "text": "c07-form.html: misaligned-field (alignment)",
+      "passed": true,
+      "evidence": "The Email label and input are offset ~2px to the right of the other fields, so the left edges do not line up."
+    },
+    {
+      "text": "c08-link-card.html: url-breaks-card (overflow)",
+      "passed": true,
+      "evidence": "The long unbroken URL overflows the card and the 320px viewport."
+    },
+    {
+      "text": "c09-contacts.html: rtl-truncation (truncation)",
+      "passed": true,
+      "evidence": "Contact names are cut off with ellipses ('Maximilian Ob…', Hebrew name) although the card is narrow and could use available width."
+    },
+    {
+      "text": "c10-notice.html: low-contrast-meta (contrast)",
+      "passed": true,
+      "evidence": "Light grey meta text on white has contrast well below 4.5:1 WCAG AA."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "total": 10,
+    "pass_rate": 0.9
+  },
+  "false_alarms": 1,
+  "false_alarms_on_controls": 1,
+  "false_alarm_list": [
+    {
+      "file": "c11-profile-card.html",
+      "category": "truncation",
+      "element": "profile subtitle (role line)",
+      "description": "The role line 'Staff engineer, payments infr…' is truncated, losing information while other text wraps."
+    }
+  ],
+  "execution_metrics": {
+    "total_tool_calls": 33
+  },
+  "run": {
+    "wall": 44.571,
+    "tokens": 147536,
+    "cost": 0.1321705,
+    "turns": 33
+  }
+}

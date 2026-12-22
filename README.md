@@ -137,8 +137,7 @@ stream-json`.
 **Caveats.** The CLI was tuned on this testbed until it found exactly the
 planted bugs, so B mostly measures whether the agent reads probe output
 faithfully. It doesn't measure how well the probes generalise. That needs a
-held-out testbed (next steps). There is no A number yet, so the pilot shows B is
-cheap and accurate, not that it beats screenshots.
+held-out testbed (next steps).
 
 **First attempt was blocked** (`blocked-first-attempt.grading.json`: 0/10, 16 s,
 $0.07). The skill told the agent to run `node bin/layout-probe.mjs`, a repo
@@ -149,11 +148,44 @@ now names the `layout-probe` command, the CLI takes several pages per call, and
 checked the sandbox before the real rerun. For future harness changes, run a
 smoke test first.
 
+### Sonnet: A (screenshots) vs B (probe skill), 3 runs each
+
+`experiment/results/sonnet-A-vs-B/`. The summary table comes from
+skill-creator's `aggregate_benchmark`:
+
+| | B: probe skill | A: screenshots only |
+|---|---|---|
+| planted bugs found | **10, 10, 10** / 10 | 9, 9, 8 / 10 |
+| false alarms (all on controls) | **0, 0, 0** | 1, 1, 1 |
+| tokens | **73.8k** ± 0.1k | 153k ± 37k |
+| wall time | **26.6 s** ± 1.8 | 45.2 s ± 4.7 |
+| turns | 7 | 31–41 |
+| cost / run | **$0.07** | $0.12–0.18 |
+| screenshots taken | 0 | 13–18 |
+
+What A missed:
+- **The 18px off-scale gap, in all 3 runs.** A 2px spacing difference can't be
+  read from a screenshot.
+- **The RTL truncation, in 1 of 3 runs.**
+
+A did find the 2px misaligned field every time. It also caught both contrast
+bugs, the occlusion, the 3-line title and the wrong-end truncation.
+
+A's one false alarm was the same in every run: the control profile card cuts
+the job-title line with an ellipsis on purpose. That's arguably a judgement
+call, not a clear error. The ground truth counts it as intended, and the probe
+treats end-truncated prose as fine.
+
+So B was more accurate, about half the tokens, 40% faster, and its runs were
+nearly identical. A varied more (token σ ≈ 37k). The caveat above still
+applies: B was tested on the testbed the CLI was tuned on.
+
 ## Next steps
 
-1. **Run the matrix** (Haiku/Sonnet/Opus/Fable × A/B, ≥3 runs each). It is
-   billed, so it needs a go-ahead. The main comparison is A vs B on recall,
-   false alarms, tokens and wall time.
+1. **Run the rest of the matrix** (Haiku/Opus/Fable × A/B, 3 runs each; Sonnet
+   is done). It uses Claude usage, so it needs a go-ahead. Weaker models may
+   gain more from B (Haiku reading screenshots), and stronger ones may close
+   the gap.
 2. **Held-out testbed.** Write a second set of planted bugs *after* freezing
    the CLI, so B is tested on generalisation, not on the bugs it was tuned on.
 3. **Harder testbed.** Real pages are noisy. Add a few real-world pages with

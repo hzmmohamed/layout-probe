@@ -1,0 +1,12 @@
+[
+{"file":"c01-toolbar.html","category":"overflow","element":"toolbar button row","description":"At 320px the buttons don't wrap and the third (Duplicate) is clipped off the right edge of the viewport."},
+{"file":"c02-product-card.html","category":"wrapping","element":"product card title (h2)","description":"The product title wraps to 3 lines at 320px, exceeding the 2-line maximum for titles."},
+{"file":"c03-file-list.html","category":"truncation","element":"file list item names","description":"Long file names are ellipsized so two different files both read '2026-Q3-board-pres…' and cannot be told apart."},
+{"file":"c04-article.html","category":"occlusion","element":"fixed site header over article h1","description":"The fixed header covers the top of the article headline, so the first line of the title is hidden."},
+{"file":"c05-hero.html","category":"contrast","element":"hero subtitle text","description":"White text sits over the light end of the gradient and has far below AA contrast."},
+{"file":"c07-form.html","category":"alignment","element":"Email field group","description":"The Email label and input are indented about 2px relative to the Full name and Password fields."},
+{"file":"c08-link-card.html","category":"overflow","element":"card link (long URL)","description":"The long unbroken URL overflows the card and is clipped at the right edge of the viewport."},
+{"file":"c09-contacts.html","category":"truncation","element":"contact name labels","description":"Contact names such as 'Maximilian Ob…' and the Hebrew name are ellipsized even though the card is narrow with space available, hiding key content."},
+{"file":"c10-notice.html","category":"contrast","element":"notice meta line ('Posted by the platform team · 3 min read')","description":"Light grey meta text on white is about 2.5:1 contrast, below WCAG AA."},
+{"file":"c11-profile-card.html","category":"truncation","element":"role line ('Staff engineer, payments infr…')","description":"The role/title line is cut off with an ellipsis while the wrapped bio below it shows in full."}
+]

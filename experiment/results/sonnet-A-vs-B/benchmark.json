@@ -1,0 +1,471 @@
+{
+  "metadata": {
+    "skill_name": "layout-probe",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-22T12:33:22Z",
+    "evals_run": [
+      0
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 0,
+      "configuration": "with_skill-sonnet",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1,
+        "passed": 10,
+        "failed": 0,
+        "total": 10,
+        "time_seconds": 28.577,
+        "tokens": 73883,
+        "tool_calls": 7,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+          "passed": true,
+          "evidence": "Toolbar content overflows its box by up to 262px, making the page scroll horizontally at 320-375px."
+        },
+        {
+          "text": "c02-product-card.html: title-3-lines (wrapping)",
+          "passed": true,
+          "evidence": "Product title wraps to 3 lines at all widths."
+        },
+        {
+          "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+          "passed": true,
+          "evidence": "File names are ellipsized at the end, hiding the file extension."
+        },
+        {
+          "text": "c04-article.html: header-covers-content (occlusion)",
+          "passed": true,
+          "evidence": "The fixed site header covers about 67% of the h1."
+        },
+        {
+          "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+          "passed": true,
+          "evidence": "Near-white text on a light part of the gradient has a contrast ratio of about 1.18."
+        },
+        {
+          "text": "c06-stats.html: offscale-gap (spacing)",
+          "passed": true,
+          "evidence": "The 18px vertical gap is not on the spacing scale."
+        },
+        {
+          "text": "c07-form.html: misaligned-field (alignment)",
+          "passed": true,
+          "evidence": "A field's left edge is 2px off its siblings."
+        },
+        {
+          "text": "c08-link-card.html: url-breaks-card (overflow)",
+          "passed": true,
+          "evidence": "The long URL overflows the card by up to 287px and makes the page scroll horizontally at narrow widths."
+        },
+        {
+          "text": "c09-contacts.html: rtl-truncation (truncation)",
+          "passed": true,
+          "evidence": "RTL name in an LTR box is cut at its beginning (missing dir=rtl/auto)."
+        },
+        {
+          "text": "c10-notice.html: low-contrast-meta (contrast)",
+          "passed": true,
+          "evidence": "Text #94a3b8 on white has a contrast ratio of 2.56, below 4.5."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "with_skill-sonnet",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1,
+        "passed": 10,
+        "failed": 0,
+        "total": 10,
+        "time_seconds": 26.16,
+        "tokens": 73727,
+        "tool_calls": 7,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+          "passed": true,
+          "evidence": "Toolbar buttons overflow the container, causing horizontal page scroll at 320-375px."
+        },
+        {
+          "text": "c02-product-card.html: title-3-lines (wrapping)",
+          "passed": true,
+          "evidence": "Product title wraps to 3 lines at all widths."
+        },
+        {
+          "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+          "passed": true,
+          "evidence": "File names are end-truncated with ellipsis, hiding the extension (.pdf/.key)."
+        },
+        {
+          "text": "c04-article.html: header-covers-content (occlusion)",
+          "passed": true,
+          "evidence": "Fixed site header covers ~67% of the h1."
+        },
+        {
+          "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+          "passed": true,
+          "evidence": "Near-white text on gradient background has contrast ~1.18."
+        },
+        {
+          "text": "c06-stats.html: offscale-gap (spacing)",
+          "passed": true,
+          "evidence": "18px gap is off the spacing scale."
+        },
+        {
+          "text": "c07-form.html: misaligned-field (alignment)",
+          "passed": true,
+          "evidence": "A field's left edge is 2px off its siblings."
+        },
+        {
+          "text": "c08-link-card.html: url-breaks-card (overflow)",
+          "passed": true,
+          "evidence": "Long unbreakable URL overflows its card and causes horizontal page scroll."
+        },
+        {
+          "text": "c09-contacts.html: rtl-truncation (truncation)",
+          "passed": true,
+          "evidence": "RTL name in an LTR box is ellipsized at its beginning, hiding the start of the name."
+        },
+        {
+          "text": "c10-notice.html: low-contrast-meta (contrast)",
+          "passed": true,
+          "evidence": "Text #94a3b8 on white has contrast 2.56, below 4.5."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "with_skill-sonnet",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1,
+        "passed": 10,
+        "failed": 0,
+        "total": 10,
+        "time_seconds": 24.948,
+        "tokens": 73811,
+        "tool_calls": 7,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+          "passed": true,
+          "evidence": "Toolbar content is 262px wider than its box, making the page scroll horizontally at 320-375px."
+        },
+        {
+          "text": "c02-product-card.html: title-3-lines (wrapping)",
+          "passed": true,
+          "evidence": "Product title wraps to 3 lines at all widths."
+        },
+        {
+          "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+          "passed": true,
+          "evidence": "File names are ellipsized at the end, hiding the file extension (.pdf/.key)."
+        },
+        {
+          "text": "c04-article.html: header-covers-content (occlusion)",
+          "passed": true,
+          "evidence": "The fixed site header covers about 67% of the h1."
+        },
+        {
+          "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+          "passed": true,
+          "evidence": "Near-white text on a light part of the gradient has a contrast ratio of about 1.18."
+        },
+        {
+          "text": "c06-stats.html: offscale-gap (spacing)",
+          "passed": true,
+          "evidence": "Vertical gap of 18px is not on the spacing scale."
+        },
+        {
+          "text": "c07-form.html: misaligned-field (alignment)",
+          "passed": true,
+          "evidence": "One field's left edge is 2px off its siblings."
+        },
+        {
+          "text": "c08-link-card.html: url-breaks-card (overflow)",
+          "passed": true,
+          "evidence": "The long unbreakable URL overflows its card by 287px, so the page scrolls horizontally at 320-375px."
+        },
+        {
+          "text": "c09-contacts.html: rtl-truncation (truncation)",
+          "passed": true,
+          "evidence": "RTL name in an LTR box is ellipsized at its start, so the beginning of the name is cut."
+        },
+        {
+          "text": "c10-notice.html: low-contrast-meta (contrast)",
+          "passed": true,
+          "evidence": "Meta text #94a3b8 on white has a contrast ratio of 2.56, below 4.5."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "without_skill-sonnet",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.9,
+        "passed": 9,
+        "failed": 1,
+        "total": 10,
+        "time_seconds": 40.874,
+        "tokens": 119299,
+        "tool_calls": 31,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+          "passed": true,
+          "evidence": "At 320px the buttons don't wrap and the third (Duplicate) is clipped off the right edge of the viewport."
+        },
+        {
+          "text": "c02-product-card.html: title-3-lines (wrapping)",
+          "passed": true,
+          "evidence": "The product title wraps to 3 lines at 320px, exceeding the 2-line maximum for titles."
+        },
+        {
+          "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+          "passed": true,
+          "evidence": "Long file names are ellipsized so two different files both read '2026-Q3-board-pres\u2026' and cannot be told apart."
+        },
+        {
+          "text": "c04-article.html: header-covers-content (occlusion)",
+          "passed": true,
+          "evidence": "The fixed header covers the top of the article headline, so the first line of the title is hidden."
+        },
+        {
+          "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+          "passed": true,
+          "evidence": "White text sits over the light end of the gradient and has far below AA contrast."
+        },
+        {
+          "text": "c06-stats.html: offscale-gap (spacing)",
+          "passed": false,
+          "evidence": "not reported"
+        },
+        {
+          "text": "c07-form.html: misaligned-field (alignment)",
+          "passed": true,
+          "evidence": "The Email label and input are indented about 2px relative to the Full name and Password fields."
+        },
+        {
+          "text": "c08-link-card.html: url-breaks-card (overflow)",
+          "passed": true,
+          "evidence": "The long unbroken URL overflows the card and is clipped at the right edge of the viewport."
+        },
+        {
+          "text": "c09-contacts.html: rtl-truncation (truncation)",
+          "passed": true,
+          "evidence": "Contact names such as 'Maximilian Ob\u2026' and the Hebrew name are ellipsized even though the card is narrow with space available, hiding key content."
+        },
+        {
+          "text": "c10-notice.html: low-contrast-meta (contrast)",
+          "passed": true,
+          "evidence": "Light grey meta text on white is about 2.5:1 contrast, below WCAG AA."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "without_skill-sonnet",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 0.9,
+        "passed": 9,
+        "failed": 1,
+        "total": 10,
+        "time_seconds": 44.571,
+        "tokens": 147536,
+        "tool_calls": 33,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+          "passed": true,
+          "evidence": "At 320px the button row does not wrap and extends to ~566px, causing horizontal page overflow."
+        },
+        {
+          "text": "c02-product-card.html: title-3-lines (wrapping)",
+          "passed": true,
+          "evidence": "At 320px the product title wraps to 3 lines, exceeding the 2-line limit for titles."
+        },
+        {
+          "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+          "passed": true,
+          "evidence": "Long file names are ellipsized so two different files both show as '2026-Q3-board-pres\u2026' and cannot be told apart."
+        },
+        {
+          "text": "c04-article.html: header-covers-content (occlusion)",
+          "passed": true,
+          "evidence": "The fixed header covers the top of the article headline ('bike lanes'), hiding part of its text."
+        },
+        {
+          "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+          "passed": true,
+          "evidence": "White text sits on the light end of the gradient, giving insufficient contrast (below WCAG AA)."
+        },
+        {
+          "text": "c06-stats.html: offscale-gap (spacing)",
+          "passed": false,
+          "evidence": "not reported"
+        },
+        {
+          "text": "c07-form.html: misaligned-field (alignment)",
+          "passed": true,
+          "evidence": "The Email label and input are offset ~2px to the right of the other fields, so the left edges do not line up."
+        },
+        {
+          "text": "c08-link-card.html: url-breaks-card (overflow)",
+          "passed": true,
+          "evidence": "The long unbroken URL overflows the card and the 320px viewport."
+        },
+        {
+          "text": "c09-contacts.html: rtl-truncation (truncation)",
+          "passed": true,
+          "evidence": "Contact names are cut off with ellipses ('Maximilian Ob\u2026', Hebrew name) although the card is narrow and could use available width."
+        },
+        {
+          "text": "c10-notice.html: low-contrast-meta (contrast)",
+          "passed": true,
+          "evidence": "Light grey meta text on white has contrast well below 4.5:1 WCAG AA."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "without_skill-sonnet",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 0.8,
+        "passed": 8,
+        "failed": 2,
+        "total": 10,
+        "time_seconds": 50.248,
+        "tokens": 192226,
+        "tool_calls": 41,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "c01-toolbar.html: toolbar-overflow (overflow)",
+          "passed": true,
+          "evidence": "At 320px the five buttons don't wrap and extend past the viewport, causing horizontal overflow."
+        },
+        {
+          "text": "c02-product-card.html: title-3-lines (wrapping)",
+          "passed": true,
+          "evidence": "At 320px the product title wraps to 3 lines, exceeding the 2-line limit for titles."
+        },
+        {
+          "text": "c03-file-list.html: truncate-wrong-end (truncation)",
+          "passed": true,
+          "evidence": "Two long file names are truncated with an ellipsis at the same point so they look identical and the distinguishing part is hidden."
+        },
+        {
+          "text": "c04-article.html: header-covers-content (occlusion)",
+          "passed": true,
+          "evidence": "The fixed header overlaps the top of the article heading so its first line is hidden."
+        },
+        {
+          "text": "c05-hero.html: gradient-contrast (contrast, compositing)",
+          "passed": true,
+          "evidence": "White subtitle text sits over the light end of the gradient, giving insufficient contrast."
+        },
+        {
+          "text": "c06-stats.html: offscale-gap (spacing)",
+          "passed": false,
+          "evidence": "not reported"
+        },
+        {
+          "text": "c07-form.html: misaligned-field (alignment)",
+          "passed": true,
+          "evidence": "The Email label and input are offset ~2px right of the other fields, misaligned with the form's left edge."
+        },
+        {
+          "text": "c08-link-card.html: url-breaks-card (overflow)",
+          "passed": true,
+          "evidence": "The long unbreakable URL overflows past the card's right edge."
+        },
+        {
+          "text": "c09-contacts.html: rtl-truncation (truncation)",
+          "passed": false,
+          "evidence": "not reported"
+        },
+        {
+          "text": "c10-notice.html: low-contrast-meta (contrast)",
+          "passed": true,
+          "evidence": "Light gray meta text on white fails WCAG AA contrast."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill-sonnet": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1,
+        "max": 1
+      },
+      "time_seconds": {
+        "mean": 26.5617,
+        "stddev": 1.8475,
+        "min": 24.948,
+        "max": 28.577
+      },
+      "tokens": {
+        "mean": 73807.0,
+        "stddev": 78.0769,
+        "min": 73727,
+        "max": 73883
+      }
+    },
+    "without_skill-sonnet": {
+      "pass_rate": {
+        "mean": 0.8667,
+        "stddev": 0.0577,
+        "min": 0.8,
+        "max": 0.9
+      },
+      "time_seconds": {
+        "mean": 45.231,
+        "stddev": 4.7217,
+        "min": 40.874,
+        "max": 50.248
+      },
+      "tokens": {
+        "mean": 153020.3333,
+        "stddev": 36771.5279,
+        "min": 119299,
+        "max": 192226
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.13",
+      "time_seconds": "-18.7",
+      "tokens": "-79213"
+    }
+  },
+  "notes": []
+}
