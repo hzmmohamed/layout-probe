@@ -26,8 +26,28 @@ Details and caveats are in [Experiment](#full-matrix-4-models--ab--3-runs).
 
 ## Running it
 
+### With Nix (recommended)
+
 ```bash
-npm install --offline          # playwright-core only; no browser download
+nix develop --command npm test        # or: direnv allow, then npm test
+```
+
+The flake (Linux, x86_64 and aarch64) provides Node 22 and nixpkgs' Playwright
+**headless shell** only, not full Chromium, Firefox or WebKit. It points
+`LAYOUT_PROBE_CHROMIUM` at that shell, pins fonts to DejaVu so line counts and
+widths are the same on every machine, and runs `npm ci` on first entry. CI
+(`.github/workflows/test.yml`) runs the same command.
+
+### Without Nix
+
+Install `playwright-core`, then point the CLI at any Chrome or Chromium
+binary. The testbed was written against DejaVu Sans, so with other fonts the
+line counts on the title pages can differ.
+
+
+```bash
+npm ci                         # playwright-core only; no browser download
+export LAYOUT_PROBE_CHROMIUM=/path/to/chrome   # skip when inside the Nix dev shell
 node bin/layout-probe.mjs matrix testbed/c01-toolbar.html --fixtures original
 node bin/layout-probe.mjs check  testbed/c04-article.html --width 375 --probes occluded
 node bin/layout-probe.mjs shot   testbed/c04-article.html --width 375 --ids 9,12 --out /tmp/s.png
@@ -35,11 +55,11 @@ node bin/layout-probe.mjs matrix testbed/*.html --fixtures original   # several 
 npm test                       # scores the CLI against testbed/answers.json
 ```
 
-**Chromium.** The CLI never downloads a browser. It uses `$LAYOUT_PROBE_CHROMIUM`
-if that is set. Otherwise it uses a Nix-store `playwright-chromium-headless-shell`
-(Chrome for Testing 156 on this machine), and if there isn't one, `chromium` on
-PATH. `playwright-core@1.58.2` was installed from the local npm cache. The
-system `ungoogled-chromium` 158 also works, but it starts about 3× slower.
+**Chromium.** The CLI never downloads a browser. If `$LAYOUT_PROBE_CHROMIUM` is
+set (the Nix dev shell sets it), it uses that. Otherwise it looks for a
+Nix-store `playwright-chromium-headless-shell`, then for `chromium` on PATH.
+The testbed passes on Chrome for Testing 156 and 159 and on ungoogled-chromium
+158. The headless shell starts about 3× faster than full Chromium.
 
 ### Probes
 
@@ -232,3 +252,7 @@ the means. The other two Haiku A runs used the same sandbox without problems.
    role line is a bug. If it is, make the probe flag end truncation that hides
    text at every width. If not, give the control room to show the text at
    wide widths.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
