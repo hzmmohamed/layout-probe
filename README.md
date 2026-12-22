@@ -24,6 +24,7 @@ npm install --offline          # playwright-core only; no browser download
 node bin/layout-probe.mjs matrix testbed/c01-toolbar.html --fixtures original
 node bin/layout-probe.mjs check  testbed/c04-article.html --width 375 --probes occluded
 node bin/layout-probe.mjs shot   testbed/c04-article.html --width 375 --ids 9,12 --out /tmp/s.png
+node bin/layout-probe.mjs matrix testbed/*.html --fixtures original   # several pages; failures carry "page"
 npm test                       # scores the CLI against testbed/answers.json
 ```
 
@@ -113,22 +114,57 @@ because of the pixel fallback.
 
 ### Pilot
 
-PILOT_RESULT
+Sonnet on setup B, 1 run, $3 budget cap (`experiment/results/pilot-B-sonnet/`):
+
+| metric | result |
+|---|---|
+| planted bugs found | **10 / 10** (including the compositing gradient one) |
+| false alarms | **0** (0 on controls) |
+| tokens (in + cache + out) | 73,499 (2,408 output) |
+| wall time | 26 s |
+| turns | 7 |
+| cost | $0.096 |
+| screenshots taken | 0 |
+
+The findings repeat the probe output almost word for word: the same
+selectors and the same numbers (1.18 and 2.56 contrast, 18px gap, 67%
+covered). Each page-level `html` overflow was merged with its innermost
+culprit, as the skill says, and the `shots/` directory was empty. The JSON
+output doesn't record which commands ran, so this comes from reading the
+artifacts. To keep transcripts, switch the harness to `--output-format
+stream-json`.
+
+**Caveats.** The CLI was tuned on this testbed until it found exactly the
+planted bugs, so B mostly measures whether the agent reads probe output
+faithfully. It doesn't measure how well the probes generalise. That needs a
+held-out testbed (next steps). There is no A number yet, so the pilot shows B is
+cheap and accurate, not that it beats screenshots.
+
+**First attempt was blocked** (`blocked-first-attempt.grading.json`: 0/10, 16 s,
+$0.07). The skill told the agent to run `node bin/layout-probe.mjs`, a repo
+path that doesn't exist in the sandbox, and the sandbox denied `ls` and shell
+loops, so the agent gave up without findings. Three fixes followed: the skill
+now names the `layout-probe` command, the CLI takes several pages per call, and
+`TOOLS.md` lists the pages. A Haiku smoke test (`--prompt`, about $0.01)
+checked the sandbox before the real rerun. For future harness changes, run a
+smoke test first.
 
 ## Next steps
 
 1. **Run the matrix** (Haiku/Sonnet/Opus/Fable × A/B, ≥3 runs each). It is
    billed, so it needs a go-ahead. The main comparison is A vs B on recall,
    false alarms, tokens and wall time.
-2. **Harder testbed.** Real pages are noisy. Add a few real-world pages with
+2. **Held-out testbed.** Write a second set of planted bugs *after* freezing
+   the CLI, so B is tested on generalisation, not on the bugs it was tuned on.
+3. **Harder testbed.** Real pages are noisy. Add a few real-world pages with
    unplanted and planted bugs, and measure how often the lint fires on
    legitimate design (centered content, optical alignment, distributed flex
    space).
-3. **Scroll and state.** Probes only see the page after `load`. Add scroll
+4. **Scroll and state.** Probes only see the page after `load`. Add scroll
    positions (a sticky header over anchored sections) plus hover and focus
    states.
-4. **Warm browser / MCP.** The CLI takes about 0.25–0.5 s per page and width
+5. **Warm browser / MCP.** The CLI takes about 0.25–0.5 s per page and width
    cold. Build an MCP server only if agents loop over many probe calls in a
    session and startup shows up in wall time.
-5. **Contrast precision.** Sample several glyph points per element instead of
+6. **Contrast precision.** Sample several glyph points per element instead of
    the first glyph, and handle `::before`/`::after` backgrounds.
