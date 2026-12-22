@@ -52,6 +52,40 @@ version reported 2,614 findings. After three rounds of fixes it reports 134,
 and **about 1 in 5 is a real problem**. 27 of the 28 real problems were
 contrast failures. The layout checks found **1 real issue in 57 findings**.
 
+### Why trust this, and where not to
+
+**It's a fair fight.** Both setups got the same pages, the same models and
+the same one-line prompt. The only difference was the tool: a camera, or a
+ruler. Neither could read the page's source code, so both had to judge the
+page as rendered. The answer key was written before any run, kept out of the
+agents' reach, and scoring was automatic. Each setup ran 3 times per model,
+on four models, so one lucky or unlucky run can't carry the result.
+
+**The result makes sense.** Most layout bugs are small numbers: 2 pixels off,
+18 instead of 16, a contrast of 2.56 when 4.5 is required. A screenshot turns
+those numbers into an image, and the model has to guess them back. A probe
+just reports the number. That's why the probes were more accurate and cheaper:
+the agents took 15–37 screenshots each, and every image costs far more tokens
+than a few lines of JSON.
+
+**We tried to prove ourselves wrong.** We wrote both the probes and the test
+pages, which is an easy way to fool yourself. So we also ran the probes on 10
+real websites with no answer key and checked every finding. That's where the
+limits showed up. The contrast check held up; the layout checks mostly flagged
+things that were deliberate.
+
+**What it doesn't prove:**
+- The test is small: 13 pages, 3 runs per setup.
+- The test pages suit the probes, because the probes were tuned on them.
+- A finding counts if it names the right page and kind of bug, so a vague
+  answer scores the same as a precise one.
+- The real-site findings were checked by AI agents with a fixed rubric, not
+  by the sites' own developers.
+
+**So, in plain terms:** for questions with a measurable answer, a ruler beats
+a camera, and this experiment shows that clearly. How much better it is on
+your own app, day to day, hasn't been tested yet.
+
 ### Does it replace screenshots? No.
 
 It replaces them for one large class of question, not all of them.
