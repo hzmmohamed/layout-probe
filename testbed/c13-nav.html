@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Navigation</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/24px "DejaVu Sans",Arial,sans-serif;color:#0f172a;background:#ffffff;padding:16px}
+button{font:inherit;border:1px solid #e2e8f0;background:#f8fafc;color:#0f172a;border-radius:4px}
+input{font:inherit;border:1px solid #e2e8f0;background:#ffffff;color:#0f172a;border-radius:4px}
+
+body{padding:0}
+.nav{position:sticky;top:0;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#ffffff;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+.brand{font-weight:700;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;list-style:none;min-width:0}
+.links a{color:#ffffff;text-decoration:none;overflow-wrap:anywhere}
+.content{padding:16px;max-width:720px}
+.content h1{font-size:24px;line-height:32px;margin-bottom:8px;overflow-wrap:anywhere}
+.content p{color:#334155;overflow-wrap:anywhere}
+</style></head>
+<body>
+<nav class="nav"><span class="brand">Northwind</span>
+  <ul class="links"><li><a href="#" dir="auto" data-slot>Products</a></li><li><a href="#">Pricing</a></li><li><a href="#">Docs</a></li><li><a href="#">Contact</a></li></ul>
+</nav>
+<main class="content">
+  <h1 dir="auto" data-slot>Welcome back</h1>
+  <p dir="auto" data-slot>Here is what changed in your projects since your last visit.</p>
+</main>
+</body></html>

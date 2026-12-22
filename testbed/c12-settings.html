@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Settings</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/24px "DejaVu Sans",Arial,sans-serif;color:#0f172a;background:#ffffff;padding:16px}
+button{font:inherit;border:1px solid #e2e8f0;background:#f8fafc;color:#0f172a;border-radius:4px}
+input{font:inherit;border:1px solid #e2e8f0;background:#ffffff;color:#0f172a;border-radius:4px}
+
+.settings{max-width:420px;display:flex;flex-direction:column;gap:16px}
+.settings h2{font-size:20px;line-height:28px}
+.row{display:flex;flex-direction:column;gap:4px}
+.row label{font-size:14px;line-height:20px;color:#334155;overflow-wrap:anywhere}
+.row input{padding:8px;min-width:0;width:100%}
+.hint{font-size:14px;line-height:20px;color:#64748b;overflow-wrap:anywhere}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.actions button{padding:8px 16px}
+.actions .primary{background:#2563eb;color:#ffffff;border-color:#2563eb}
+</style></head>
+<body>
+<form class="settings">
+  <h2>Workspace settings</h2>
+  <div class="row"><label for="w" dir="auto" data-slot>Workspace name</label><input id="w" value="Acme"></div>
+  <div class="row"><label for="d">Default timezone</label><input id="d" value="Europe/Berlin"></div>
+  <p class="hint" dir="auto" data-slot>Changes apply to everyone in the workspace.</p>
+  <div class="actions"><button type="button">Cancel</button><button type="button" class="primary">Save changes</button></div>
+</form>
+</body></html>

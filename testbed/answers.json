@@ -1,0 +1,173 @@
+{
+  "categories": [
+    "overflow",
+    "wrapping",
+    "truncation",
+    "occlusion",
+    "contrast",
+    "spacing",
+    "alignment"
+  ],
+  "files": {
+    "c01-toolbar.html": {
+      "bugs": [
+        {
+          "id": "toolbar-overflow",
+          "category": "overflow",
+          "probe": "overflow",
+          "selectors": [
+            ".toolbar",
+            "html"
+          ],
+          "widths": [
+            320,
+            375
+          ],
+          "compositing": false,
+          "description": "Toolbar buttons are flex:none/nowrap; the row is wider than the viewport at 320 and 375px and the page scrolls horizontally."
+        }
+      ]
+    },
+    "c02-product-card.html": {
+      "bugs": [
+        {
+          "id": "title-3-lines",
+          "category": "wrapping",
+          "probe": "lines",
+          "selectors": [
+            ".product-title"
+          ],
+          "compositing": false,
+          "description": "Product title wraps to 3 lines (design allows 2)."
+        }
+      ]
+    },
+    "c03-file-list.html": {
+      "bugs": [
+        {
+          "id": "truncate-wrong-end",
+          "category": "truncation",
+          "probe": "truncated",
+          "selectors": [
+            ".file-name"
+          ],
+          "compositing": false,
+          "description": "Long file names are truncated at the end, hiding the version and extension (.pdf vs .key look identical); should truncate in the middle."
+        }
+      ]
+    },
+    "c04-article.html": {
+      "bugs": [
+        {
+          "id": "header-covers-content",
+          "category": "occlusion",
+          "probe": "occluded",
+          "selectors": [
+            "main h1"
+          ],
+          "compositing": false,
+          "description": "Fixed/sticky site header covers the article title; main has no top offset."
+        }
+      ]
+    },
+    "c05-hero.html": {
+      "bugs": [
+        {
+          "id": "gradient-contrast",
+          "category": "contrast",
+          "probe": "contrast",
+          "selectors": [
+            ".hero-note"
+          ],
+          "compositing": true,
+          "description": "Near-white note text sits on the light end of the hero gradient (~1.2:1)."
+        }
+      ]
+    },
+    "c06-stats.html": {
+      "bugs": [
+        {
+          "id": "offscale-gap",
+          "category": "spacing",
+          "probe": "lint",
+          "rule": "gap",
+          "selectors": [
+            ".stats"
+          ],
+          "compositing": false,
+          "description": "Stats stack uses an 18px gap; the spacing scale has 16 and 20."
+        }
+      ]
+    },
+    "c07-form.html": {
+      "bugs": [
+        {
+          "id": "misaligned-field",
+          "category": "alignment",
+          "probe": "lint",
+          "rule": "align",
+          "selectors": [
+            ".field-email"
+          ],
+          "compositing": false,
+          "description": "Email field is offset 2px to the right of the other fields."
+        }
+      ]
+    },
+    "c08-link-card.html": {
+      "bugs": [
+        {
+          "id": "url-breaks-card",
+          "category": "overflow",
+          "probe": "overflow",
+          "selectors": [
+            ".link-card",
+            "html"
+          ],
+          "compositing": false,
+          "description": "Unbreakable URL overflows the card (no overflow-wrap); at 320/375 it also makes the page scroll."
+        }
+      ]
+    },
+    "c09-contacts.html": {
+      "bugs": [
+        {
+          "id": "rtl-truncation",
+          "category": "truncation",
+          "probe": "truncated",
+          "selectors": [
+            ".rtl-contact .contact-name"
+          ],
+          "compositing": false,
+          "description": "Hebrew contact name has no dir attribute, so the ellipsis lands on the right and cuts the beginning of the name."
+        }
+      ]
+    },
+    "c10-notice.html": {
+      "bugs": [
+        {
+          "id": "low-contrast-meta",
+          "category": "contrast",
+          "probe": "contrast",
+          "selectors": [
+            ".notice-meta"
+          ],
+          "compositing": false,
+          "description": "Meta line is #94a3b8 on white, 2.56:1 (needs 4.5)."
+        }
+      ]
+    },
+    "c11-profile-card.html": {
+      "control": true,
+      "bugs": []
+    },
+    "c12-settings.html": {
+      "control": true,
+      "bugs": []
+    },
+    "c13-nav.html": {
+      "control": true,
+      "bugs": []
+    }
+  }
+}

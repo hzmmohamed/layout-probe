@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign-up form</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/24px "DejaVu Sans",Arial,sans-serif;color:#0f172a;background:#ffffff;padding:16px}
+button{font:inherit;border:1px solid #e2e8f0;background:#f8fafc;color:#0f172a;border-radius:4px}
+input{font:inherit;border:1px solid #e2e8f0;background:#ffffff;color:#0f172a;border-radius:4px}
+
+form{max-width:360px;display:flex;flex-direction:column;gap:16px}
+form h2{font-size:20px;line-height:28px}
+.field{display:flex;flex-direction:column;gap:4px}
+.field label{font-size:14px;line-height:20px;color:#334155}
+.field input{padding:8px}
+.field-email{margin-left:2px}
+form button{padding:8px 16px;background:#2563eb;color:#ffffff;border-color:#2563eb}
+</style></head>
+<body>
+<form>
+  <h2>Create account</h2>
+  <div class="field"><label for="n">Full name</label><input id="n"></div>
+  <div class="field field-email"><label for="e">Email</label><input id="e"></div>
+  <div class="field"><label for="p">Password</label><input id="p" type="password"></div>
+  <button type="button">Sign up</button>
+</form>
+</body></html>
